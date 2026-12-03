@@ -1,0 +1,152 @@
+{
+  "id": "ws-pest-privilege-1244",
+  "title": "The liberties of Pest, renewed after the Mongols, 1244",
+  "short_title": "Pest privilege, 1244",
+  "layer": "written source",
+  "fact_summary": "In 1244 King Béla IV renewed the liberties of the guests of Pest, whose charter had been lost “in the time of the persecution of the Tartars”: they could choose their own mayor and priest, were free of tolls, and owed the king ten armed soldiers.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1244,
+    "to": 1244,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Béla says that “in the time of the persecution of the Tartars”, whose onslaught did great harm to the kingdom, “our guests of Pest” lost the charter of their liberty, and that since it was well known he renews it.",
+      "sources": [
+        {
+          "id": "pest-privilege-1244",
+          "locator": "Endlicher ed., p. 466"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "They are to send ten well-armed soldiers with the king when he goes to war in person, and are free of all tolls inside the kingdom, except the thirtieth and the church of Buda's right to the salt toll.",
+      "sources": [
+        {
+          "id": "pest-privilege-1244",
+          "locator": "Endlicher ed., p. 466–467"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "They may freely elect their parish priest, and “elect as mayor of the town whom they wish” and present him to the king; he judges all their worldly cases.",
+      "sources": [
+        {
+          "id": "pest-privilege-1244",
+          "locator": "Endlicher ed., p. 467"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "No judicial duel is to be fought among them; a stranger may bring as witnesses against them only people of Pest or others with the same liberty; ships and carts passing must stop with them, and they keep their daily market. “Lesser Pest, lying beyond the Danube”, has the same freedom for ships.",
+      "sources": [
+        {
+          "id": "pest-privilege-1244",
+          "locator": "Endlicher ed., p. 468"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Everything given to them “after the Tartars left” is theirs to keep.",
+      "sources": [
+        {
+          "id": "pest-privilege-1244",
+          "locator": "Endlicher ed., p. 467"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Dated 1244, “in the ninth year of our reign”, on the eighth day before the Kalends of December (24 November, Claude's reckoning), given by Benedict, archbishop of Kalocsa and chancellor.",
+      "sources": [
+        {
+          "id": "pest-privilege-1244",
+          "locator": "Endlicher ed., p. 468–469"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "What did the lost first charter of Pest say, and when was it given? This renewal does not say."
+    },
+    {
+      "text": "Is “Lesser Pest beyond the Danube” the place later called Buda? The charter does not say."
+    }
+  ],
+  "links": [
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "entry": "ws-rogerius-sajo"
+    },
+    {
+      "entry": "ws-constitutions-1298"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

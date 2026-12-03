@@ -130,6 +130,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c8",
+      "kind": "evidence",
+      "text": "In 1279 King Ladislaus swore that the Cumans would be baptised, leave their felt tents for houses, and settle between the Danube and the Tisza and by the Körös, Maros and Temes, with the liberty of the kingdom's nobles.",
+      "sources": [
+        {
+          "id": "cuman-laws-1279",
+          "locator": "Endlicher ed., p. 556–564"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
@@ -155,6 +172,12 @@
     },
     {
       "concept": "pechenegs"
+    },
+    {
+      "entry": "ws-cuman-laws-1279"
+    },
+    {
+      "concept": "philip-of-fermo"
     }
   ],
   "review": {
@@ -162,5 +185,12 @@
     "by": "Claude",
     "on": "2026-12-03",
     "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
-  }
+  },
+  "change_notes": [
+    {
+      "on": "2026-12-03",
+      "by": "Claude",
+      "note": "Added the Cuman laws of 1279."
+    }
+  ]
 }

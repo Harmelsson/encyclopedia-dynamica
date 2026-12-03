@@ -1,0 +1,59 @@
+{
+  "id": "golden-bull",
+  "title": "The Golden Bull of 1222",
+  "kind": "document",
+  "aliases": [
+    "Golden Bull"
+  ],
+  "fact_summary": "A decree of King Andrew II, dated 1222 and sealed with gold, which restored the nobles' liberties and gave them the right to resist a king who broke it.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "It is dated 1222 and is written “in seven copies” under the king's gold seal (aureo sigillo nostro).",
+      "sources": [
+        {
+          "id": "golden-bull-1222",
+          "locator": "Endlicher ed., p. 416"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "It gives bishops and nobles “the free right to resist and contradict” any king who goes against it, “without any mark of disloyalty”.",
+      "sources": [
+        {
+          "id": "golden-bull-1222",
+          "locator": "Endlicher ed., p. 416"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-golden-bull-1222"
+    },
+    {
+      "concept": "andrew-ii"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

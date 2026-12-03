@@ -1,0 +1,155 @@
+{
+  "id": "ws-andreanum-1224",
+  "title": "The Saxons' privilege of 1224: one people under one judge",
+  "short_title": "Saxons' privilege, 1224",
+  "layer": "written source",
+  "fact_summary": "In 1224 King Andrew II restored to the German guests of Transylvania the liberty first given by King Géza II: from Broos to Draas they were to be one people under one judge, choose their own priests, pay 500 marks of silver a year and send 500 soldiers to the king's wars.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1224,
+    "to": 1224,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The king says his “faithful German guests beyond the forest” (hospites Teutonici Ultrasilvani) complained that they had fallen from the liberty “with which they had been called by the most pious King Géza, our grandfather”, and that he restores it.",
+      "sources": [
+        {
+          "id": "andreanum-1224",
+          "locator": "Endlicher ed., p. 420–421"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "“The whole people from Waross to Baralt, with the land of the Siculi, the land of Szebus and the land of Daraus, shall be one people and be judged under one judge”, all counties except that of Sibiu (Cibiniensem) being abolished.",
+      "sources": [
+        {
+          "id": "andreanum-1224",
+          "locator": "Endlicher ed., p. 421"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. The place names are as the scan prints them; it reads “P.ajraus”, which Claude takes to be Daraus. Matching them to modern places has not been checked.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "They are to pay the royal chamber 500 marks of silver every year, and to provide 500 soldiers for wars inside the kingdom, 100 outside it if the king goes in person, and 50 if he sends someone else.",
+      "sources": [
+        {
+          "id": "andreanum-1224",
+          "locator": "Endlicher ed., p. 421–422"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "They may freely elect their own priests and pay them the tithes; no one may judge them except the king or the count of Sibiu; they may have one seal of their own; and their merchants may travel through the kingdom without tolls.",
+      "sources": [
+        {
+          "id": "andreanum-1224",
+          "locator": "Endlicher ed., p. 422–423"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "The king grants them “the forest of the Vlachs and the Bissenians” (siluam Blacorum et Bissenorum) with its waters, to use in common with the Vlachs and Bissenians.",
+      "sources": [
+        {
+          "id": "andreanum-1224",
+          "locator": "Endlicher ed., p. 422"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The privilege is dated 1224, “in the twenty-first year of our reign”. Endlicher prints it from a confirmation of King Charles I of 1317.",
+      "sources": [
+        {
+          "id": "andreanum-1224",
+          "locator": "Endlicher ed., p. 420, 423"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Where exactly were Waross and Baralt, the two ends of the Saxons' land? The charter gives only the names."
+    },
+    {
+      "text": "Who were the Bissenians who shared the forest? Other cards on this map know a people called Bessi or Pechenegs; the charter does not say if they are the same."
+    }
+  ],
+  "links": [
+    {
+      "concept": "transylvanian-saxons"
+    },
+    {
+      "concept": "andrew-ii"
+    },
+    {
+      "concept": "szekelys"
+    },
+    {
+      "concept": "pechenegs"
+    },
+    {
+      "entry": "ws-golden-bull-1222"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

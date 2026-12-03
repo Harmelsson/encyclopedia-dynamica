@@ -1,0 +1,176 @@
+{
+  "id": "ws-jews-privilege-1251",
+  "title": "Béla IV's privilege for the Jews, 1251",
+  "short_title": "Jews privilege, 1251",
+  "layer": "written source",
+  "fact_summary": "In 1251 King Béla IV gave “all the Jews in our kingdom” a charter of rights: cases between Christians and Jews needed witnesses of both faiths, Jewish lending on pledges was regulated, the killing or wounding of Jews was punished, and Jews had their own judge.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1251,
+    "to": 1251,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Béla says he wants people of every condition in his kingdom to find his grace, and “for all the Jews established in our kingdom we have ordained these rights”.",
+      "sources": [
+        {
+          "id": "jews-privilege-1251",
+          "locator": "Endlicher ed., p. 473"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Chapter 1: in cases about money, goods or persons, no Christian may testify against a Jew “unless together with a Christian and a Jew”.",
+      "sources": [
+        {
+          "id": "jews-privilege-1251",
+          "locator": "Endlicher ed., p. 473–474"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Several chapters regulate lending on pledges: a Jew may take any pledge except church vestments (unless pledged by a prelate) and “bloody and wet clothes”, and after a year and a day an unredeemed pledge may be sold.",
+      "sources": [
+        {
+          "id": "jews-privilege-1251",
+          "locator": "Endlicher ed., p. 474, 476"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "A Christian who lays violent hands on a Jew is to be punished with a penalty matching the cutting off of a hand; if a Jew is killed secretly and a suspect is found, the case is to be settled by judicial duel. Whoever throws things at the synagogues (scholas Iudeorum) pays the judge of the Jews a mark and a half.",
+      "sources": [
+        {
+          "id": "jews-privilege-1251",
+          "locator": "Endlicher ed., p. 475–476"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "No one is to be made to swear on the Torah (the “book of Moses”) for small matters, and no Jew is to be forced to redeem pledges on his holy day.",
+      "sources": [
+        {
+          "id": "jews-privilege-1251",
+          "locator": "Endlicher ed., p. 475, 477"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "In the Bereg oath of 1233 Andrew II swore that Jews, Saracens and Ismaelites would be set apart from Christians “by certain signs”, and that those living with Christians would lose their goods.",
+      "sources": [
+        {
+          "id": "bereg-oath-1233",
+          "locator": "Endlicher ed., p. 437"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Dated 1251, on the Nones of December (5 December), “in the sixteenth year of our reign”. Endlicher prints it from a confirmation by King Matthias.",
+      "sources": [
+        {
+          "id": "jews-privilege-1251",
+          "locator": "Endlicher ed., p. 473, 477"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c2",
+        "c6"
+      ],
+      "what_differs": "How royal documents treat Jews within twenty years. In 1233 Andrew II swore that Jews would wear distinguishing signs and lose all goods if living with Christians; in 1251 Béla IV's charter protects Jews' persons, synagogues and lending. The documents serve different purposes, and neither mentions the other."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Did the 1233 promise of distinguishing signs ever take effect? The 1251 charter does not mention it."
+    }
+  ],
+  "links": [
+    {
+      "concept": "jews-in-hungary"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "entry": "ws-bereg-oath-1233"
+    },
+    {
+      "entry": "ws-coloman-albricus"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

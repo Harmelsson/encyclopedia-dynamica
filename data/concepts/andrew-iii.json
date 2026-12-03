@@ -1,0 +1,60 @@
+{
+  "id": "andrew-iii",
+  "title": "Andrew III, last king of the Árpád line",
+  "kind": "person",
+  "aliases": [
+    "Andrew III",
+    "Andreas III"
+  ],
+  "fact_summary": "King of Hungary in 1298, when an assembly at Pest called him the kingdom's natural lord. A genetic study says his death in 1301 ended the Árpád dynasty.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The assembly of 1298 resolved “that we revere the lord Andrew, descended from the royal stock, as the natural lord of the kingdom”.",
+      "sources": [
+        {
+          "id": "constitutions-1298",
+          "locator": "Endlicher ed., p. 632"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "A 2021 genetic study, in its introduction, says the paternal line ran from Álmos “to King Andrew III of Hungary, who died in 1301 AD, signing the dynasty's end”.",
+      "sources": [
+        {
+          "id": "wang-2021",
+          "locator": "Introduction"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The study's summary of the history, not its own finding.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-constitutions-1298"
+    },
+    {
+      "concept": "arpad-dynasty"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

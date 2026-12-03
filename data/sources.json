@@ -754,6 +754,159 @@
         "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
         "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). English renderings on this map are Claude's own."
       }
+    },
+    {
+      "id": "golden-bull-1222",
+      "type": "primary text",
+      "reference": "King Andrew II of Hungary, decree of 1222, known as the Golden Bull. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 412–417, printed from a parchment in the archive of the cathedral chapter of Esztergom.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "A dated royal document: it gives the year 1222 and the seventeenth year of the reign (Endlicher ed., pp. 416–417).",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "andreanum-1224",
+      "type": "primary text",
+      "reference": "King Andrew II of Hungary, privilege for the German guests (Saxons) of Transylvania, 1224. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 420–423, printed from a confirmation by King Charles I of 1317.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "A dated royal document (1224, the twenty-first year of the reign; Endlicher ed., p. 423). The text survives in a later king's confirmation, which copies it.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "bereg-oath-1233",
+      "type": "primary text",
+      "reference": "King Andrew II of Hungary, oath sworn to the papal legate James, bishop-elect of Palestrina, in the forest of Bereg. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 436–442, printed from the Vatican register.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "The text dates itself to 1233, the seventh year of Pope Gregory IX, and says it was done in the forest called Bereg (Endlicher ed., p. 442). Endlicher's own heading and running title give 1232.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "pest-privilege-1244",
+      "type": "primary text",
+      "reference": "King Béla IV of Hungary, renewal of the liberties of the guests of Pest, 1244. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 466–469, printed from the formulary of Thomas of Nyírkálló (1466).",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "A dated royal document (1244, the ninth year of the reign, eight days before the Kalends of December; Endlicher ed., pp. 468–469). It survives in a fifteenth-century collection of model documents.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "jews-privilege-1251",
+      "type": "primary text",
+      "reference": "King Béla IV of Hungary, privilege for the Jews of his kingdom (Iura Iudaeorum), 1251. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 473–477, printed from a confirmation by King Matthias.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "A dated royal document (the Nones of December 1251, the sixteenth year of the reign; Endlicher ed., p. 477). It survives in a later king's confirmation.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "cuman-laws-1279",
+      "type": "primary text",
+      "reference": "King Ladislaus of Hungary (numbered Ladislaus III in the edition), the Articles of the Cumans (June 1279) and the Constitution on the Cumans (August 1279). Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 554–564; the Articles printed from Farlati's Illyricum sacrum.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "Both documents are dated: the Articles “at Buda” on the ninth day before the Kalends of July 1279, the Constitution on the fourth day before the Ides of August 1279, both in the seventh year of the reign (Endlicher ed., pp. 558, 565).",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "synod-buda-1279",
+      "type": "primary text",
+      "reference": "Constitutions of the synod held at the castle of Buda in 1279 by Philip, bishop of Fermo, papal legate. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 565–601.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "The opening says the council ended on 14 September 1279, in the second year of Pope Nicholas III (Endlicher ed., pp. 565–566).",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "constitutions-1298",
+      "type": "primary text",
+      "reference": "Constitutions of the prelates and nobles of Hungary, agreed at an assembly at the church of the Friars Minor in Pest in 1298, under King Andrew III. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 630–639.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "The opening gives the place and the year 1298 (Endlicher ed., p. 631).",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "regestrum-varad",
+      "type": "primary text",
+      "reference": "Regestrum Varadiense: the record book of ordeals by hot iron held at Várad (Oradea), 1201–1235. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 640 onwards (Appendix).",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "Short records written at the time of each case; the edition dates the book 1201–1235, and some entries carry their own year (Endlicher ed., p. 640).",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened. Endlicher prints only part of the book; how much is left out has not been checked.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
     }
   ]
 }

@@ -1,0 +1,189 @@
+{
+  "id": "ws-cuman-laws-1279",
+  "title": "The Cuman laws of 1279: baptism, houses and land between the rivers",
+  "short_title": "Cuman laws, 1279",
+  "layer": "written source",
+  "fact_summary": "In 1279, under pressure from the papal legate Philip, King Ladislaus swore that the Cumans would be baptised, leave their felt tents for houses in villages, stop killing Christians, and settle between the Danube and the Tisza and by the Körös, Maros and Temes rivers, with the liberties of the kingdom's nobles.",
+  "place": {
+    "lon": 19.035,
+    "lat": 47.497,
+    "precision": "approximate",
+    "role": "issued at",
+    "label": "Buda",
+    "note": "Pinned by Claude at Buda, because the Articles of June 1279 are “given at Buda”. The later Constitution of August 1279 names no place. The pin is approximate."
+  },
+  "time": {
+    "from": 1279,
+    "to": 1279,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 5,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "In the Articles the king says that, following Saint Stephen, he wants to bring the Cumans, part of whom are baptised “though still wandering in their ways”, to the Christian faith through the legate Philip, bishop of Fermo, and has sworn so before the legate and the prelates.",
+      "sources": [
+        {
+          "id": "cuman-laws-1279",
+          "locator": "Endlicher ed., p. 554–555"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The articles were accepted, it says, by “Uzacus and Tolon, chief men of the Cumans”, on behalf of all: all not yet baptised will be baptised and give up idols and pagan rites; they will leave “their tents and felt houses” (tabernaculis suis et domibus filtrinis) and live in villages “in buildings and houses fixed to the ground”.",
+      "sources": [
+        {
+          "id": "cuman-laws-1279",
+          "locator": "Endlicher ed., p. 556"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "They are to refrain from killing Christians and shedding their blood, and to give back the monasteries, churches and lands they have occupied. If they refuse, the king swears to call out a general army against them.",
+      "sources": [
+        {
+          "id": "cuman-laws-1279",
+          "locator": "Endlicher ed., p. 557–558"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "The Constitution of August names “the lords of the Cumans, Alpar and Uzur”, and says seven hostages were taken from their seven clans (generaciones). The legate, at the king's request, did not force them to shave their beards, cut their hair or change their dress.",
+      "sources": [
+        {
+          "id": "cuman-laws-1279",
+          "locator": "Endlicher ed., p. 559–560"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Those who had lived with their clan “between the Danube and the Tisza, or by the river Körös, or between the Maros and the Körös, or between the Temes and the Maros”, where King Béla “our grandfather” had first settled each clan with its tents, are to settle there now as nobles of the kingdom, and are given lands empty “since the time of the Tartars”.",
+      "sources": [
+        {
+          "id": "cuman-laws-1279",
+          "locator": "Endlicher ed., p. 561"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "The lords and nobles of the Cumans “shall enjoy one and the same liberty with the nobles of the kingdom”.",
+      "sources": [
+        {
+          "id": "cuman-laws-1279",
+          "locator": "Endlicher ed., p. 564"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The Articles are dated at Buda, 1279, on the ninth day before the Kalends of July (23 June), in the king's seventh year; the Constitution on the fourth day before the Ides of August (10 August) 1279.",
+      "sources": [
+        {
+          "id": "cuman-laws-1279",
+          "locator": "Endlicher ed., p. 558, 565"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c2",
+        "c4"
+      ],
+      "what_differs": "Who spoke for the Cumans. The Articles of June name Uzacus and Tolon as their chief men; the Constitution of August names Alpar and Uzur as their lords. They may be different men for different groups, or different spellings; the documents do not say."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Did the Cumans actually move into villages? Other documents read so far do not say."
+    },
+    {
+      "text": "Master Roger says King Kuthen brought the Cumans into Hungary under Béla IV. Are the clans of 1279 his people?"
+    }
+  ],
+  "links": [
+    {
+      "concept": "cumans"
+    },
+    {
+      "concept": "philip-of-fermo"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "kuthen"
+    },
+    {
+      "entry": "ws-rogerius-cumans"
+    },
+    {
+      "entry": "ws-synod-buda-1279"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "jews-in-hungary",
+  "title": "Jews in Árpád-age Hungary, in the laws",
+  "kind": "people",
+  "aliases": [
+    "Jews"
+  ],
+  "fact_summary": "The laws read for this map mention Jews from Ladislaus I to Béla IV: rules on Christian slaves and wives, on loans, on offices, and in 1251 a charter of protection.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Ladislaus's synod of 1092: Christian wives or servants of Jews are to be taken from them and set free.",
+      "sources": [
+        {
+          "id": "ladislaus-decrees",
+          "locator": "Endlicher ed., p. 328"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Coloman's law: Jews may not keep Christian slaves; loans between Christians and Jews need pledges, witnesses of both faiths, and above three pensae a sealed charter.",
+      "sources": [
+        {
+          "id": "coloman-decrees",
+          "locator": "Endlicher ed., p. 371"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "The Golden Bull of 1222 bars Jews and Ismaelites from running the mint, salt and tolls; the Bereg oath of 1233 repeats this and adds distinguishing signs.",
+      "sources": [
+        {
+          "id": "golden-bull-1222",
+          "locator": "Endlicher ed., p. 415"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Béla IV's charter of 1251 protects Jews' persons and synagogues, regulates pledges and gives them their own judge.",
+      "sources": [
+        {
+          "id": "jews-privilege-1251",
+          "locator": "Endlicher ed., p. 473–477"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c3",
+        "c4"
+      ],
+      "what_differs": "The documents of 1222–1233 restrict Jews; the charter of 1251 protects them. They were issued by different kings for different purposes."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-jews-privilege-1251"
+    },
+    {
+      "entry": "ws-bereg-oath-1233"
+    },
+    {
+      "entry": "ws-golden-bull-1222"
+    },
+    {
+      "entry": "ws-coloman-albricus"
+    },
+    {
+      "entry": "ws-ladislaus-szabolcs"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

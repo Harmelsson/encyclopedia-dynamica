@@ -1,0 +1,133 @@
+{
+  "id": "ws-regestrum-varad",
+  "title": "The ordeal records of Várad: carrying the hot iron, 1201–1235",
+  "short_title": "Ordeal records of Várad",
+  "layer": "written source",
+  "fact_summary": "A record book kept at Várad lists hundreds of lawsuits in which the accused carried a red-hot iron to prove their innocence. Short entries name the accuser, the judge and the result: “justified” or “burned”.",
+  "place": {
+    "lon": 21.93,
+    "lat": 47.06,
+    "precision": "approximate",
+    "role": "written at",
+    "label": "Várad (Oradea), where the ordeals were held",
+    "note": "Pinned by Claude at Oradea, because the record says the accused were sent “to Várad” (Uaradinum) for the ordeal, and it speaks of the hearing as made “to us”, the keepers of the record there. The pin is approximate."
+  },
+  "time": {
+    "from": 1201,
+    "to": 1235,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Case 2: Yrgolin of the village of Fon accused a fellow villager, Cheka's wife, of poisoning (de veneficio). The judge sent her to Várad “for the examination of the hot iron”; because she seemed too old to carry it, he let her son Moda carry the iron for his mother, “and having carried the iron he was justified”.",
+      "sources": [
+        {
+          "id": "regestrum-varad",
+          "locator": "Endlicher ed., p. 640–641"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Case 3: Choma accused two fellow villagers of damaging his goods worth eight marks; “having carried the iron, they were burned” (portato ferro combusti sunt), that is, found guilty.",
+      "sources": [
+        {
+          "id": "regestrum-varad",
+          "locator": "Endlicher ed., p. 641"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. That “burned” means found guilty is Claude's reading of how the entries are worded.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Case 5: Reynold of the village of Sucta accused four men of killing his son; one of the judges was “Gipolt, a German guest of the queen”; all four carried the iron and were justified.",
+      "sources": [
+        {
+          "id": "regestrum-varad",
+          "locator": "Endlicher ed., p. 641"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Case 1 is dated: “in the year of the Lord's incarnation 1209”, a royal officer testified “to us” about how a piece of land had been divided.",
+      "sources": [
+        {
+          "id": "regestrum-varad",
+          "locator": "Endlicher ed., p. 640"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Endlicher dates the book 1201–1235; some entries give their own year, such as 1209 in case 1.",
+      "sources": [
+        {
+          "id": "regestrum-varad",
+          "locator": "Endlicher ed., p. 640"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The range is the editor's heading; only single entries carry years.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "How often did people pass the ordeal? The entries read so far show both results, but only a few cases have been read."
+    }
+  ],
+  "links": [
+    {
+      "concept": "ordeal-of-hot-iron"
+    },
+    {
+      "entry": "ws-rogerius-varad"
+    },
+    {
+      "concept": "strigae-in-the-laws"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "transylvanian-saxons",
+  "title": "The Saxons of Transylvania",
+  "kind": "people",
+  "aliases": [
+    "Transylvanian Saxons",
+    "Saxons of Transylvania",
+    "German guests"
+  ],
+  "fact_summary": "German settlers in Transylvania. A charter of 1224 calls them “German guests beyond the forest”, says King Géza II first called them, and makes them one people under one judge.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Andrew II's charter of 1224 speaks of “our faithful German guests beyond the forest”, called by “the most pious King Géza, our grandfather”.",
+      "sources": [
+        {
+          "id": "andreanum-1224",
+          "locator": "Endlicher ed., p. 420–421"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The state of the kingdom under Béla III lists 15,000 marks a year “from the king's foreign guests of Transylvania”.",
+      "sources": [
+        {
+          "id": "status-regni-bela-iii",
+          "locator": "Endlicher ed., p. 246"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "In 1298 “each of the Saxons and Cumans” joined the assembly of nobles at Pest.",
+      "sources": [
+        {
+          "id": "constitutions-1298",
+          "locator": "Endlicher ed., p. 631"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Where in Germany did they come from? The charter calls them only Teutonici."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-andreanum-1224"
+    },
+    {
+      "entry": "ws-status-regni"
+    },
+    {
+      "entry": "ws-constitutions-1298"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

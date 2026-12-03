@@ -1,0 +1,96 @@
+{
+  "id": "ws-synod-buda-1279",
+  "title": "The synod of Buda, 1279: the legate Philip's rules for the clergy",
+  "short_title": "Synod of Buda, 1279",
+  "layer": "written source",
+  "fact_summary": "In September 1279 the papal legate Philip, bishop of Fermo, held a council of the bishops, abbots and clergy of Hungary at the castle of Buda, and issued long rules for the clergy, among them that clergy must not take part in wars, riots or plunder.",
+  "place": {
+    "lon": 19.035,
+    "lat": 47.497,
+    "precision": "approximate",
+    "role": "issued at",
+    "label": "Buda",
+    "note": "Pinned by Claude at the castle hill of Buda, because the text says the council was held “in the castle of Buda, in the diocese of Veszprém”. The pin is approximate."
+  },
+  "time": {
+    "from": 1279,
+    "to": 1279,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The opening says these constitutions were issued by Philip, bishop of Fermo, legate of the apostolic see in Hungary, Poland, Dalmatia, Croatia, Rama, Serbia, Lodomeria, Galicia and Cumania, with the advice of the archbishops, bishops, abbots and clergy, “in the council held in the castle of Buda, of the diocese of Veszprém” (in castro Budensi, Uesprimiensis diecesis).",
+      "sources": [
+        {
+          "id": "synod-buda-1279",
+          "locator": "Endlicher ed., p. 565"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Chapter 6: prelates and clergy of every rank must not mix in “riots, battles, plunder, robbery, arson and other cruel deeds”, nor in acts of war, except to defend their churches and homeland, and even then not fight in person.",
+      "sources": [
+        {
+          "id": "synod-buda-1279",
+          "locator": "Endlicher ed., p. 568"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The opening dates the council to 1279, the seventh indiction, ending on the fourteenth day of September, in the second year of Pope Nicholas III.",
+      "sources": [
+        {
+          "id": "synod-buda-1279",
+          "locator": "Endlicher ed., p. 565–566"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "The synod's rules run to over thirty pages. Which of them concern lay people, Cumans or Jews? Only the opening chapters have been read for this card."
+    }
+  ],
+  "links": [
+    {
+      "concept": "philip-of-fermo"
+    },
+    {
+      "entry": "ws-cuman-laws-1279"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}
