@@ -191,6 +191,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c11",
+      "kind": "evidence",
+      "text": "The Illuminated Chronicle says he died in 1270 on the Isle of Buda and was buried at Esztergom with the Friars Minor, beside his wife Maria, “daughter of the emperor of the Greeks”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 224–225"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
@@ -270,6 +287,9 @@
     },
     {
       "entry": "ws-bela-iv-decree-1267"
+    },
+    {
+      "entry": "ws-pictum-stephen-v"
     }
   ],
   "review": {

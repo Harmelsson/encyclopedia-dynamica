@@ -1,0 +1,167 @@
+{
+  "id": "ws-pictum-wenceslaus-otto",
+  "title": "Two kings after 1301: Wenceslaus of Bohemia and Otto of Bavaria, and the crown lost in a flask",
+  "short_title": "Chronicle: Wenceslaus and Otto of Bavaria",
+  "layer": "written source",
+  "fact_summary": "The Illuminated Chronicle says the young Wenceslaus of Bohemia was crowned at Alba as “Ladislaus”, but held no power, and his father took him home with the crown in 1303. Then Otto, duke of Bavaria, was crowned in 1305, lost the holy crown from his saddle one night and found it the next evening, and was later captured in the land of Erdelw and driven out.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1301,
+    "to": 1307,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "King Wenceslaus would not come himself, but handed over his son, also Wenceslaus, born of a daughter of the emperor Rudolf, “in a village called Godin near the Morava”, as “natural king” to the Hungarians, who crowned him at Alba; John, archbishop of Kalocsa, crowned him, “for the see of the archbishopric of Esztergom was then vacant”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 230–231"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "“The Hungarians called him Ladislaus.” But no castle, power or royal right was restored to him, nor to the boy Charles: one part of the kingdom called Charles king, the other Ladislaus, “in name only, but not in fact”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 231"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "In 1303 King Wenceslaus the father came with a large army, camped by the Danube near Pest, and went home in peace taking his son Ladislaus “with the crown of the kingdom”, and Ladislaus, son of Werner, judge of Buda.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 231"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "The sons of Henry and other nobles brought in “Otto, duke of Bavaria”, who obtained the crown taken by Wenceslaus and in 1305 was anointed and crowned at Alba by Benedict, bishop of Veszprém, and Brother Anthony, bishop of Csanád, then rode through every street of Buda wearing “the holy crown” to show he was lawful king.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 232"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "While Otto of Bavaria was bringing the crown into Hungary, he had it shut up in a turned wooden flask for fear of enemies. Riding at night, the flask came loose from the saddle and fell unseen on the public road; it was found the next evening, by the same men who had carried it, lying in the middle of the road.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 233"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Otto of Bavaria soon went to the land of Erdelw (Transylvania, in Claude's reading of the name), where Ladislaus the voivode captured him and held him in chains for many days, “and by this wretched fortune he was expelled from the kingdom of the Hungarians”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 232"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The chronicle gives the years 1303 and 1305 for these events.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 231–232"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Dates given by a later chronicle.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "concept": "holy-crown"
+    },
+    {
+      "concept": "charles-robert"
+    },
+    {
+      "concept": "ottokar"
+    },
+    {
+      "entry": "ws-pictum-end-of-line"
+    },
+    {
+      "entry": "ws-hartvic-crown"
+    },
+    {
+      "concept": "otto-of-bavaria"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

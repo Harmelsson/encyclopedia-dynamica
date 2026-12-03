@@ -1,0 +1,245 @@
+{
+  "id": "ws-pictum-ladislaus",
+  "title": "The Illuminated Chronicle on Ladislaus: the Cumans, the legate and the king's murder, 1290",
+  "short_title": "Chronicle: King Ladislaus",
+  "layer": "written source",
+  "fact_summary": "The Illuminated Chronicle says Ladislaus, son of Stephen V, killed King Ottokar in battle, beat the Cumans at Lake Hood in 1282, faced a second Tartar invasion in 1285, left his wife for Cuman women, was excommunicated by the legate Philip, and was killed by Cumans near Kereszeg in 1290.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1272,
+    "to": 1290,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Ladislaus, son of Stephen, “was crowned in the same year in which his father died, namely in the year of the Lord 1273”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 225–226"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. A footnote records that another copy reads 1272.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "“With the emperor's help he killed in battle, near the Morava, King Othocarus” of Bohemia.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 226"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "In 1282 Oldamir, duke of Cumania, gathered an army of Cumans “near the lake called Hood” to invade the kingdom. Ladislaus went against him; Lorandus, son of Thomas, fought bravely; and a sudden heavy rain in the faces of the pagans, who trusted in bows and arrows, gave the king the victory.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 226"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "The few Cumans who escaped fled to the Tartars, “at whose urging the Tartars, in the year of the Lord 1285, entered Hungary a second time, and burned everything wretchedly as far as Pesth”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 226"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Ladislaus had as wife “the daughter of King Charles of Apulia”, but scorned the marriage bed and kept Cuman girls called Cydua, Cupchech and Mandula, and many others, as concubines, “for which he was hated by his barons and the nobles of the kingdom”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 226"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Philip of Fermo, legate of the apostolic see, came against him because he lived “in the Cuman and not the Catholic way”. The legate ordered men to shave their beards, cut their hair and throw away Cuman caps, and bound the king with excommunication, “but achieving nothing with the king, went home”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 227"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "“In the year of the Lord 1290, on the Monday next before the feast of St Margaret”, the king was “wretchedly killed near the castle of Kereszeg by the Cumans themselves, to whom he had attached himself”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 227"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c8",
+      "kind": "evidence",
+      "text": "“In the time of this King Ladislaus Hungary began to fall from its great glory”: civil wars broke out, towns were broken, villages burned, nobles reduced to peasants, and because the draught animals had been plundered, men were yoked to two-wheeled carts.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 227"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c9",
+      "kind": "evidence",
+      "text": "Ladislaus's own charters call 1277 the sixth year of his reign, June 1287 the sixteenth and March 1288 the sixteenth.",
+      "sources": [
+        {
+          "id": "sopron-1277",
+          "locator": "Endlicher ed., p. 548"
+        },
+        {
+          "id": "buda-fair-1287",
+          "locator": "Endlicher ed., p. 605"
+        },
+        {
+          "id": "esztergom-toll-1288",
+          "locator": "Endlicher ed., p. 609"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The chronicle gives the years 1273 (or 1272), 1282, 1285 and 1290. They come from a chronicle finished after 1330.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 226–227"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Dates given by a later chronicle.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c9"
+      ],
+      "what_differs": "The year Ladislaus was crowned. The chronicle's main text says 1273 (one copy reads 1272). By Claude's reckoning, his charters' regnal years (sixth year in 1277, sixteenth in June 1287 and in March 1288) all fit a reign beginning in 1272, which agrees with the variant reading but not with the main text."
+    }
+  ],
+  "links": [
+    {
+      "concept": "ladislaus-1270s"
+    },
+    {
+      "concept": "cumans"
+    },
+    {
+      "concept": "philip-of-fermo"
+    },
+    {
+      "concept": "ottokar"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "entry": "ws-cuman-laws-1279"
+    },
+    {
+      "entry": "ws-synod-buda-1279"
+    },
+    {
+      "entry": "ws-sopron-1277"
+    },
+    {
+      "entry": "ws-pictum-andrew-iii"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

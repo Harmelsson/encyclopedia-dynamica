@@ -1,0 +1,60 @@
+{
+  "id": "otto-of-bavaria",
+  "title": "Otto, duke of Bavaria, crowned in 1305",
+  "kind": "person",
+  "aliases": [
+    "Otto, duke of Bavaria",
+    "Otto of Bavaria"
+  ],
+  "fact_summary": "A duke of Bavaria whom, according to the Illuminated Chronicle, some Hungarian nobles brought in as king after 1301. He was crowned at Alba in 1305, lost the crown on a road one night, and was later captured in the land of Erdelw and driven out.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The chronicle says the sons of Henry and other nobles brought in “Otto, duke of Bavaria”, who was anointed and crowned at Alba in 1305 by the bishops of Veszprém and Csanád.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 232"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "It says the voivode Ladislaus captured him in the land of Erdelw and held him in chains, and that he was then expelled from the kingdom.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 232"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-pictum-wenceslaus-otto"
+    },
+    {
+      "concept": "holy-crown"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

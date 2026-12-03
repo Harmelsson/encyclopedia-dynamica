@@ -92,6 +92,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "The Illuminated Chronicle says he died “in the castle of Buda” on the feast of St Felix in Pincis, 1301, and was buried at the Friars Minor in the church of St John the Evangelist.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 230"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "links": [
@@ -118,6 +135,15 @@
     },
     {
       "concept": "venice"
+    },
+    {
+      "entry": "ws-pictum-andrew-iii"
+    },
+    {
+      "entry": "ws-pictum-end-of-line"
+    },
+    {
+      "concept": "charles-robert"
     }
   ],
   "review": {

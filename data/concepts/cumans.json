@@ -147,6 +147,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c9",
+      "kind": "evidence",
+      "text": "The Illuminated Chronicle says Ladislaus beat an army of Cumans under Oldamir at Lake Hood in 1282, and that in 1290 he was killed “by the Cumans themselves, to whom he had attached himself”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 226–227"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
@@ -178,6 +195,9 @@
     },
     {
       "concept": "philip-of-fermo"
+    },
+    {
+      "entry": "ws-pictum-ladislaus"
     }
   ],
   "review": {

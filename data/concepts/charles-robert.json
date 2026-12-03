@@ -1,0 +1,84 @@
+{
+  "id": "charles-robert",
+  "title": "Charles (Carobertus), the pope's candidate",
+  "kind": "person",
+  "aliases": [
+    "Carobertus",
+    "Charles Robert",
+    "boy Charles"
+  ],
+  "fact_summary": "Great-grandson of Béla IV through Stephen V's daughter Mary. The Illuminated Chronicle says Pope Boniface VIII sent him to Hungary in 1299, aged eleven, while Andrew III still reigned, and that after 1301 part of the barons called him king.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The chronicle says the pope sent “a boy of eleven years named Charles” into Hungary in 1299, while Andrew was still alive.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 229"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "It traces him from Stephen V's daughter Mary and Charles the Lame, king of Sicily, through their son Charles Martel and Clementia, daughter of the emperor Rudolf; he was called Carobertus, “as if Charles Robert”, and in Hungary Charles.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 229"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "After 1301, it says, Matthew, Omodeus and Ugrinus and many nobles held to him “and called him king in word, not in deed”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 230"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-pictum-andrew-iii"
+    },
+    {
+      "entry": "ws-pictum-end-of-line"
+    },
+    {
+      "entry": "ws-pictum-wenceslaus-otto"
+    },
+    {
+      "concept": "stephen-v"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

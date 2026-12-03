@@ -1,0 +1,104 @@
+{
+  "id": "ottokar",
+  "title": "Ottokar, king of Bohemia",
+  "kind": "person",
+  "aliases": [
+    "Ottokar",
+    "Othocarus",
+    "Othacarus"
+  ],
+  "fact_summary": "King of Bohemia. The Illuminated Chronicle says he beat Béla IV in 1260, was beaten by Stephen V on the Rabcha, and was killed in battle by Ladislaus with the emperor's help. A charter of 1277 speaks of an unnamed king of Bohemia who seized Hungarian castles in Ladislaus's childhood.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The chronicle says that in 1260 Béla IV and his son Stephen fought “Othocarus, king of the Bohemians” near the Morava and were beaten.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 224"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "It says Stephen V beat him “before the river Rapcha”, and that Ladislaus, “with the emperor's help”, killed him in battle near the Morava.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 225–226"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "It says he had married a daughter of Anna, daughter of Béla IV, and that their son was King Wenceslaus of Bohemia.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 230"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Ladislaus's charter for Sopron (1277) speaks of “the king of the Bohemians, the chief enemy of our kingdom”, who seized castles “in our tender age”, but does not name him.",
+      "sources": [
+        {
+          "id": "sopron-1277",
+          "locator": "Endlicher ed., p. 545"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-pictum-stephen-v"
+    },
+    {
+      "entry": "ws-pictum-ladislaus"
+    },
+    {
+      "entry": "ws-sopron-1277"
+    },
+    {
+      "entry": "ws-pictum-end-of-line"
+    },
+    {
+      "concept": "ladislaus-1270s"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

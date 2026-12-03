@@ -5,7 +5,7 @@
   "aliases": [
     "Ladislaus III"
   ],
-  "fact_summary": "King of Hungary after his father Stephen V; the 1849 edition numbers him Ladislaus III. His charters count 1277 as the sixth year of his reign and 1287–1288 as the sixteenth. He issued the laws on the Cumans in 1279, said the king of Bohemia had seized castles in his childhood, and in 1288 said he had repented of his past wrongs at Esztergom.",
+  "fact_summary": "King of Hungary after his father Stephen V; the 1849 edition numbers him Ladislaus III. His charters count 1277 as the sixth year of his reign and 1287–1288 as the sixteenth. He issued the laws on the Cumans in 1279, said the king of Bohemia had seized castles in his childhood, and in 1288 said he had repented of his past wrongs at Esztergom. The Illuminated Chronicle says Cumans killed him in 1290.",
   "claims": [
     {
       "id": "c1",
@@ -116,6 +116,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "The Illuminated Chronicle says he was crowned in 1273 (one copy: 1272), killed King Ottokar, beat the Cumans at Lake Hood in 1282, kept Cuman concubines, and was killed by Cumans near the castle of Kereszeg in 1290.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 225–227"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
@@ -156,6 +173,12 @@
     },
     {
       "entry": "ws-zagreb-castle-1279"
+    },
+    {
+      "entry": "ws-pictum-ladislaus"
+    },
+    {
+      "concept": "ottokar"
     }
   ],
   "review": {

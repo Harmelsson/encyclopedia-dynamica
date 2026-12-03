@@ -909,6 +909,33 @@
         "height": 579,
         "read_on": "2026-12-03"
       }
+    },
+    {
+      "id": "illuminated-chronicle-ladislaus-killed",
+      "for": [
+        "ws-pictum-ladislaus",
+        "ladislaus-1270s",
+        "cumans"
+      ],
+      "file": "File:Képes krónika - 129.oldal - A megölt Kun László és gyilkosai.jpg",
+      "kind": "the text itself",
+      "shows": "A page of the Illuminated Chronicle itself, the manuscript quoted on this card. Inside a large gold initial P, a crowned man in red lies dead and bleeding in front of a tent marked with a double cross, while two men in tall pointed caps walk away with swords. The red heading reads “Rex Ladizlaus interficitur” (King Ladislaus is killed), and the text below begins “Post hec in breui ipse rex. Anno domini M.CC.XC …” and names the castle of Kereseg.",
+      "shows_basis": "Claude read the red heading and the first lines of text in the picture, which match the printed Latin on page 227 of Florianus's edition. The Commons description says this is page 129 of the Illuminated Chronicle, about 1360, showing the murdered King Ladislaus IV and his Cuman killers. That the painting was made about seventy years after the event comes from that description, not from the chronicle.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "note": "Claude looked at the picture and read its Commons description page."
+      },
+      "commons": {
+        "page": "https://commons.wikimedia.org/wiki/File:K%C3%A9pes_kr%C3%B3nika_-_129.oldal_-_A_meg%C3%B6lt_Kun_L%C3%A1szl%C3%B3_%C3%A9s_gyilkosai.jpg",
+        "author": "Márk Kálti",
+        "credit": "Self-photographed",
+        "licence": "Public domain",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/K%C3%A9pes_kr%C3%B3nika_-_129.oldal_-_A_meg%C3%B6lt_Kun_L%C3%A1szl%C3%B3_%C3%A9s_gyilkosai.jpg/960px-K%C3%A9pes_kr%C3%B3nika_-_129.oldal_-_A_meg%C3%B6lt_Kun_L%C3%A1szl%C3%B3_%C3%A9s_gyilkosai.jpg",
+        "width": 800,
+        "height": 1174,
+        "read_on": "2026-12-03"
+      }
     }
   ]
 }
