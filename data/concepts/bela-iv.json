@@ -1,0 +1,170 @@
+{
+  "id": "bela-iv",
+  "title": "Béla IV",
+  "kind": "person",
+  "aliases": [
+    "Béla IV",
+    "Bela IV",
+    "King Béla IV",
+    "Bela IV."
+  ],
+  "fact_summary": "King of Hungary at the time of the Mongol invasion of 1241. He took in the Cumans, lost his army on the river Sajó, fled to the Adriatic coast, and came back after the Tartars left.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Master Roger writes that when Béla's father, King Andrew, died, Béla was crowned at Fehérvár (Alba) by the archbishop of Esztergom “as is the custom”, exiled or imprisoned barons who had sided with his father against him, had the palatine Denis blinded, and had the barons' chairs burned so that none would dare sit in his presence.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 258–259"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Roger says Béla took back estates his forebears had given away, made nobles petition him in writing through his chancellors, and received Kuthen and the Cumans into Hungary; Roger sets out the nobles' complaints and the king's defenders' replies side by side.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 257–263"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Ricardus' report says the second journey to find the eastern Hungarians was made “with the guidance and at the expense of lord Béla, now king of Hungary”.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 249"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "After his army was destroyed at the Sajó, Roger says, Béla fled towards Poland and then to the queen at the Austrian border. The duke of Austria received him “under the name of friendship”, then made him pay back money and pledge three counties of his kingdom.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 279–280"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Roger says Béla later fled to the islands of the coast when Cadan pursued him, and returned to Hungary after the Tartars left, helped by the Knights of Rhodes and the Frangipani.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 291, 296"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Simon of Kéza says Béla, son of King Andrew, was defeated by the Mongols at the Sajó in 1241, fled to the sea, and was buried with the Friars Minor in Esztergom.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 119"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "Beazley's notes to Carpini say that Béla reigned from 1235.",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Notes, on “Once the kings of Hungaria”"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "An editor's note of 1903. The year his reign ended is unreadable in the scan, and the same note calls his father “Andrew IV”, which does not match Roger's “King Andrew”.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "When did Béla die, and what did he do to rebuild the kingdom? The sources read so far stop at his return."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-rogerius-cumans"
+    },
+    {
+      "entry": "ws-rogerius-sajo"
+    },
+    {
+      "entry": "ws-rogerius-varad"
+    },
+    {
+      "entry": "ws-ricardus-magna-hungaria"
+    },
+    {
+      "concept": "cumans"
+    },
+    {
+      "concept": "duke-coloman"
+    },
+    {
+      "concept": "arpad-dynasty"
+    },
+    {
+      "concept": "battle-on-the-sajo"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

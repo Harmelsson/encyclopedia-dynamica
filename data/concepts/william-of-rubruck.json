@@ -1,0 +1,104 @@
+{
+  "id": "william-of-rubruck",
+  "title": "William of Rubruck",
+  "kind": "person",
+  "aliases": [
+    "William of Rubruck",
+    "Rubruck",
+    "Rubruquis"
+  ],
+  "fact_summary": "A Franciscan from Flanders who travelled from Constantinople to the Mongol capital and back in 1253–1255 and wrote a report for King Louis IX of France.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Rockhill's introduction calls him “a Franciscan called William, a native of the village of Rubruck in French Flanders”, at the court of King Louis IX, and says that “we know absolutely nothing about him save his own statement” that he was “a very heavy man”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Introduction, pp. xxvi, xxxv"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "An editor's statement of 1900, read in the scanned copy linked under Sources. The documents behind it have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Rockhill's itinerary says he left Constantinople on 7 May 1253, reached the Etilia (Volga) on 5 August, and left Batu's camp for the Great Khan on 16 September.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Itinerary, p. xlv"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The editor's reckoning from the feast days the report names.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Rubruck writes that the language of Pascatir “is the same as that of the Hungarians”, and that the Huns, “afterward the Hungarians”, came from there.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "pp. 129–130"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Rockhill's English translation in the scanned copy linked under Sources.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Rockhill says Rubruck sent his report to the king from Acre after reaching Cyprus in 1255.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Introduction, pp. xxxviii–xxxix"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "An editor's statement of 1900, read in the scanned copy linked under Sources. The documents behind it have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-rubruck-pascatir"
+    },
+    {
+      "entry": "ws-rubruck-hungarians"
+    },
+    {
+      "concept": "john-of-plano-carpini"
+    },
+    {
+      "concept": "magna-hungaria"
+    },
+    {
+      "concept": "mongols"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

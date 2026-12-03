@@ -1,0 +1,191 @@
+{
+  "id": "ws-rubruck-hungarians",
+  "title": "William of Rubruck: Hungarians and a baptised Cuman in Batu's camp",
+  "short_title": "Hungarians in Batu's camp",
+  "layer": "written source",
+  "fact_summary": "While following the camp of the Mongol ruler Batu along the Etilia in 1253, Rubruck met Hungarians who had once been clerks and who looked after him, and a Cuman who greeted him in Latin and said he had been baptised in Hungary.",
+  "place": {
+    "lon": 35.07,
+    "lat": 32.93,
+    "precision": "approximate",
+    "role": "sent from",
+    "label": "Acre, from where Rubruck sent his report to King Louis",
+    "note": "Pinned by Claude at the city of Acre. Rockhill's introduction says Rubruck's superior took him to Acre and told him to send his report to the king from there (pp. xxxviii–xxxix). The pin marks where the text comes from, not the places it describes."
+  },
+  "time": {
+    "from": 1253,
+    "to": 1253,
+    "precision": "approximate"
+  },
+  "min_zoom": 3,
+  "importance": 3,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Rubruck writes that, when he and his companion were short of food in Batu's camp, “some Hungarians who had been clerks found us out”. One of them “still knew how to sing with much expression” and was looked on by the other Hungarians “almost as a priest”, and was called to bury their dead; another understood accurately everything said to him in Latin, “though he could not reply”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 127"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Rockhill's English translation in the scanned copy linked under Sources.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "These Hungarians brought them cosmos (fermented mare's milk) to drink and sometimes meat. They asked for books; Rubruck had only a Bible and a breviary, so he wrote out for them on tablets the hours of the Blessed Virgin and the office for the dead.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 127"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Rockhill's English translation in the scanned copy linked under Sources.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "A Cuman (Coman) greeted them in Latin with “Salvete, domini!” and said “he had been baptized in Hungary by the brethren of our order”, the Franciscans, who had taught him the greeting. He added that Batu had asked him a great deal about the friars.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "pp. 127–128"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Rockhill's English translation in the scanned copy linked under Sources.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Carpini, describing Batu's camp, says that Batu had “handsome and large tents of linen cloth, which had belonged to the king of Hungary” (Tentoria quoque de panno lineo habet pulchra & magna satis, quae fuerunt Hungariae regis).",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text, p. 96"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what Carpini's text says, read in Latin in Hakluyt's text as reprinted by Beazley; the English is Claude's own.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Rockhill notes that he could not find when the Franciscans first settled in Hungary, but that “the Dominicans were there as early as 1221, working at the conversion of the Comans”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 127, note 3"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The editor's note, citing an eighteenth-century history of the Dominicans that has not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "i1",
+      "kind": "interpretation",
+      "text": "The tents in Batu's camp were those of Béla IV: Beazley's note on Hakluyt's words “once the kings of Hungaria” reads “i.e. Bela IV.'s”.",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Notes, on “Once the kings of Hungaria”"
+        }
+      ],
+      "held_by": [
+        {
+          "who": "C. R. Beazley (editor, 1903)",
+          "source": "carpini-beazley"
+        }
+      ],
+      "rests_on": [
+        "c4"
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The editor's reading. Carpini says only “the king of Hungary”, but Béla was the king whose army the Tartars defeated in 1241, according to Master Roger.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Rockhill's itinerary puts Rubruck with Batu's camp until 16 September 1253, the day he left for the court of the Great Khan; Rubruck tells of the Hungarians just before that departure.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Itinerary, p. xlv; pp. 127–128"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The editor's reckoning from the feast days Rubruck names.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "How had these Hungarian clerks come to Batu's camp? Rubruck does not say; Master Roger describes Hungarians taken away by the Tartars in 1242."
+    }
+  ],
+  "links": [
+    {
+      "concept": "william-of-rubruck"
+    },
+    {
+      "concept": "batu"
+    },
+    {
+      "concept": "cumans"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "john-of-plano-carpini"
+    },
+    {
+      "entry": "ws-rubruck-pascatir"
+    },
+    {
+      "entry": "ws-rogerius-varad"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

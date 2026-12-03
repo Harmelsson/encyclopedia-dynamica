@@ -1,0 +1,290 @@
+{
+  "id": "ws-rogerius-varad",
+  "title": "Master Roger: the fall of Várad, a year under the Tartars, and their departure",
+  "short_title": "Roger at Várad and among the Tartars",
+  "layer": "written source",
+  "fact_summary": "Master Roger tells how the Tartars took Várad, where he was, how he hid, was captured and lived among them, how they crossed the frozen Danube and stormed Esztergom, and how he escaped when they left Hungary.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where Master Roger wrote is not stated in the text read"
+  },
+  "time": {
+    "from": 1241,
+    "to": 1242,
+    "precision": "range"
+  },
+  "min_zoom": 2,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Roger says he was in Várad when Cadan's army, guided through the forests by six hundred Germans from Rodna, arrived. The bishop and some canons had left; Roger stayed, but did not go into the castle, and fled into the forest, where he hid.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 281–282"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "He describes how the Tartars took the town, pretended to withdraw, came back when the defenders left the castle, battered the new wall with seven siege engines, took the castle, burned the cathedral with the women inside, and killed nobles, townspeople, soldiers and canons outside the city.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 282–283"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Roger fled to “Pons Thome”, a large German village on the river Körös (Crisius), then to a fortified island, and tried to reach Csanád on the Maros, which the Tartars had taken the day before. His servants ran away with his money and were killed.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 284–285"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "When the Tartars stormed the island, Roger was hiding in the forest. He lived for weeks by searching the bodies of the dead for flour and meat at night.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 285–286"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "He says the Tartars then promised safety to those who came out of the woods. Villages each received a Tartar lord, and “bailiffs” (canesii) kept order; Roger's own host governed almost a thousand villages. Later the bailiffs summoned the people of certain villages with gifts and killed them in a valley.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 287–288"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Roger put himself in the service of a Hungarian who had joined the Tartars. That summer, he writes, the Tartars destroyed everything “as far as the borders of Austria, Bohemia, Moravia, Poland, Silesia and Comania, up to the Danube”.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 288, 290"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "In winter, Roger says, the Danube froze, which had not happened for a long time. The Tartars left horses and cattle unguarded on the bank; when the Hungarians crossed the ice to take them, the Tartars knew the ice would bear horses, and crossed.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 290"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c8",
+      "kind": "evidence",
+      "text": "Cadan pursued the king to the coast; Béla fled to the islands, and Cadan went on through Bosnia, the kingdom of Rascia and into Bulgaria.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 291"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c9",
+      "kind": "evidence",
+      "text": "At Esztergom, Roger writes, the Tartars set up thirty siege engines behind a wall of brushwood. The defenders burned the suburbs and their own goods, and the Tartars, angered, killed almost everyone: “I do not believe, to tell the truth, that fifteen remained from the whole city.” The castle, held by the Spanish count Simeon with crossbowmen, was not taken.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 291–292"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c10",
+      "kind": "evidence",
+      "text": "Three places, Roger says, were never taken in those parts: the castle of Esztergom, the royal city of Fehérvár (Alba), protected by marshes in the thaw, and the castle of Saint Martin of Pannonia, defended by its abbot.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 292"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c11",
+      "kind": "evidence",
+      "text": "When the Tartars withdrew through Hungary into Comania with their captives, Roger feared they would kill the prisoners and hid with one servant in a stream bed for two days. Walking back, he reached Fehérvár on the eighth day and found nothing but bones. After a month hiding on a hill near a village called Frata, he says, King Béla returned from the coast with the help of the Knights of Rhodes and the Frangipani.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 292–296"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Roger counts seasons, not years: the fall of Várad after the battle on the Sajó, a summer of destruction, a winter when the Danube froze, and the Tartars' departure after the thaw.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 281–296"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Read in Latin. Placed on the timeline as 1241–1242 by counting on from the year 1241 given for the battle by Simon of Kéza.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "d2",
+      "kind": "evidence",
+      "text": "Rockhill's introduction to Rubruck says that “the Mongols remained in Hungary till 1243”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Introduction, p. xx"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "An editor's statement of 1900, without a source given at this point. It does not agree with Roger's account of a departure after one winter.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "d1",
+        "d2"
+      ],
+      "what_differs": "How long the Tartars stayed. Roger, who lived among them, tells of one winter and a departure after the thaw. Rockhill writes that they remained in Hungary until 1243. The sources Rockhill relied on are not named at this point."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Which Tartar leader drew the army away from Hungary, and why? Roger says only that they were “suddenly recalled”."
+    },
+    {
+      "text": "Roger says the Tartars held both banks of the Danube. How many people died? He gives no count, and says none could be made."
+    }
+  ],
+  "links": [
+    {
+      "concept": "master-roger"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "cumans"
+    },
+    {
+      "entry": "ws-rogerius-sajo"
+    },
+    {
+      "entry": "ws-rogerius-cumans"
+    },
+    {
+      "entry": "ws-rubruck-hungarians"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

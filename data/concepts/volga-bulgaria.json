@@ -1,0 +1,95 @@
+{
+  "id": "volga-bulgaria",
+  "title": "Great Bulgaria on the Volga",
+  "kind": "region",
+  "aliases": [
+    "Great Bulgaria",
+    "Greater Bulgaria",
+    "magna Bulgaria",
+    "Bileri"
+  ],
+  "fact_summary": "A kingdom with towns on the middle Volga, which 13th-century travellers called Great Bulgaria. Friar Julian found the eastern Hungarians two days' journey from one of its cities.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Ricardus' report calls “magna Bulgaria” “a great and powerful kingdom with rich cities”, all pagan, and says that one of its cities was said to send out fifty thousand fighting men.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 252"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Rubruck says the Etilia comes “from Greater Bulgaria, which is in the north”, that Greater Bulgaria is “the last country with towns”, and that Pascatir borders it on the west; he calls its people Saracens who keep the law of Muhammad strictly.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "pp. 118, 122, 129"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Rockhill's English translation in the scanned copy linked under Sources.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Carpini says the Tartars, after Hungary, destroyed the Bileri, “that is, Great Bulgaria”, entirely.",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text, p. 60"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "Read in Latin in Hakluyt's text as reprinted by Beazley.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c2"
+      ],
+      "what_differs": "Its religion. Ricardus' report (1230s) says all the people of Great Bulgaria were pagans, though they expected to become Christians; Rubruck (1253) says they were Muslims. The two reports are about twenty years apart, and Ricardus may use “pagan” for any non-Christian."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-ricardus-magna-hungaria"
+    },
+    {
+      "entry": "ws-rubruck-pascatir"
+    },
+    {
+      "concept": "magna-hungaria"
+    },
+    {
+      "concept": "bulgars"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

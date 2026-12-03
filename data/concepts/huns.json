@@ -167,6 +167,40 @@
         "by": "Claude",
         "on": "2026-11-13"
       }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "William of Rubruck, writing in 1253–1255, says that from the country of Pascatir “went forth the Huns, who were afterward the Hungarians”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "pp. 129–130"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Rockhill's English translation in the scanned copy linked under Sources. This records a 13th-century belief, not evidence about the Huns themselves.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c8",
+      "kind": "evidence",
+      "text": "Simon of Kéza titled his chronicle “Deeds of the Huns and Hungarians” (Gesta Hunnorum et Hungarorum).",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 83"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
@@ -198,12 +232,18 @@
     },
     {
       "concept": "widukind-of-corvey"
+    },
+    {
+      "entry": "ws-rubruck-pascatir"
+    },
+    {
+      "concept": "simon-of-keza"
     }
   ],
   "review": {
     "status": "checked",
     "by": "Claude",
-    "on": "2026-11-13",
+    "on": "2026-12-03",
     "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
   },
   "change_notes": [
@@ -211,6 +251,11 @@
       "on": "2026-11-13",
       "by": "Claude",
       "note": "The open question on where the Hun descent claim first appears has been narrowed with two texts read in this batch (claims c5 and c6)."
+    },
+    {
+      "on": "2026-12-03",
+      "by": "Claude",
+      "note": "Added two 13th-century writers who link the Huns with the Hungarians."
     }
   ]
 }

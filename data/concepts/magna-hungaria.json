@@ -2,7 +2,7 @@
   "id": "magna-hungaria",
   "title": "Magna Hungaria",
   "kind": "concept",
-  "fact_summary": "The name for an area in the Volga-Ural region where Hungarians who had not migrated west were reported in the 13th century.",
+  "fact_summary": "“Greater Hungary”: the name 13th-century travellers gave to a land in the Volga-Ural region where, they reported, people still spoke Hungarian.",
   "claims": [
     {
       "id": "i1",
@@ -94,11 +94,66 @@
         "by": "Claude",
         "on": "2026-11-13"
       }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The report of Friar Ricardus says that “in the deeds of the Christian Hungarians” it was found “that there was another, greater Hungary” (alia Ungaria maior), from which seven leaders had set out, and that the Hungarians who stayed there were still pagans.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 248"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "The same report says Friar Julian found these Hungarians “beside the great river Etil”, two days' journey from a city of Great Bulgaria, and that “they had the Hungarian language entirely, and they understood him and he them”.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 252"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Carpini (1245–1247) calls the land of the Bascarts “Great Hungary” (Hungaria magna) and says the Tartars defeated them after their campaign in Hungary; Rubruck (1253) writes of “Pascatir, which is Greater Hungary”, whose language “is the same as that of the Hungarians”.",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text, p. 60"
+        },
+        {
+          "id": "rubruck-rockhill",
+          "locator": "pp. 70, 129"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "Read in Latin in Hakluyt's text (Carpini) and in Rockhill's English (Rubruck).",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
     {
-      "text": "A 2025 study names Friar Julian as the 13th-century reporter. What exactly did he write, and where does his report survive? It has not been read yet."
+      "text": "Where exactly was the Etil, and where did Julian meet the eastern Hungarians? The report gives no distances that fix the place."
     }
   ],
   "links": [
@@ -116,15 +171,37 @@
     },
     {
       "concept": "bashkirs"
+    },
+    {
+      "entry": "ws-ricardus-magna-hungaria"
+    },
+    {
+      "entry": "ws-rubruck-pascatir"
+    },
+    {
+      "entry": "ws-carpini-hungary"
+    },
+    {
+      "concept": "friar-julian"
+    },
+    {
+      "concept": "volga-bulgaria"
     }
   ],
   "review": {
     "status": "checked",
     "by": "Claude",
-    "on": "2026-11-13",
+    "on": "2026-12-03",
     "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
   },
   "aliases": [
     "Magna Hungaria"
+  ],
+  "change_notes": [
+    {
+      "on": "2026-12-03",
+      "by": "Claude",
+      "note": "An earlier open question asked what Friar Julian actually reported. The report written by Friar Ricardus has now been read in Latin (claims c2 and c3), together with Carpini and Rubruck, who use the same name (c4)."
+    }
   ]
 }

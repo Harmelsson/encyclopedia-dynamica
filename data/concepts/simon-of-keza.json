@@ -1,0 +1,112 @@
+{
+  "id": "simon-of-keza",
+  "title": "Simon of Kéza",
+  "kind": "person",
+  "aliases": [
+    "Simon of Kéza",
+    "Kézai",
+    "Simon de Keza"
+  ],
+  "fact_summary": "A Hungarian writer, styled Master, who wrote the Deeds of the Huns and Hungarians for a King Ladislaus, telling the Hungarians' history from the Huns onwards.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "He calls himself “Magister Simon de Keza” and dedicates his work to “the most invincible and powerful lord Ladislaus the third”, king of Hungary. The scan reads “tenio”; Claude takes it to be “tercio” (third).",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 83"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. The numeral is a reading of a damaged word in the scan.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "He says he gathered the histories of the Hungarians scattered across Italy, France and Germany into one volume, and rejects the story, which he attributes to Orosius writing to please an emperor (the name is garbled in the scan; it may read Otto), that the Hungarians were born of demons and exiled women: “spirits have not flesh and bones”.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 83–84"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "He tells the defeat of King Béla IV by the Mongols at the Sajó in one sentence and dates it to 1241.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 119"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "The edition says its text comes from a fifteenth-century paper manuscript in the Palatine library in Vienna.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 83"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Read in the heading of the edition; the scan is partly garbled here.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "In which years did Kézai write? No source giving the date has been read yet."
+    },
+    {
+      "text": "The story of demon ancestors that Kézai rejects is usually traced to other writers than Orosius. Which text did he mean?"
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-rogerius-sajo"
+    },
+    {
+      "concept": "huns"
+    },
+    {
+      "concept": "attila"
+    },
+    {
+      "concept": "gesta-hungarorum"
+    },
+    {
+      "concept": "bela-iv"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "master-roger",
+  "title": "Master Roger (Rogerius)",
+  "kind": "person",
+  "aliases": [
+    "Master Roger",
+    "Rogerius",
+    "Carmen miserabile"
+  ],
+  "fact_summary": "A canon of Várad who lived through the Mongol invasion of Hungary, was a captive among the Tartars, escaped, and wrote the “Sorrowful lament” (Carmen miserabile) about it.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The heading in the edition calls him “Magister Rogerius”, canon of Várad (canonicus Varadiensis), and the work a lament on the destruction of Hungary by the Tartars in the time of King Béla IV.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 255"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "He writes as a letter to a bishop named John, and says he saw much himself, “touched much with his own hands”, and learned the rest from trustworthy people. He adds that he lived among the Tartars “for a time and half a time”.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 255–256"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "He says he was in Várad when the Tartars came, hid in the forests, served a Hungarian who had joined the Tartars, and escaped with one servant when they left Hungary.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 282–296"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "On contested questions he twice refuses to decide: on whether the king or his nobles were to blame for their quarrel, and on who ordered the killing of Kuthen.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 263, 271"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "When and where did he write, and what became of him afterwards? Endlicher's edition gives no introduction on this."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-rogerius-cumans"
+    },
+    {
+      "entry": "ws-rogerius-sajo"
+    },
+    {
+      "entry": "ws-rogerius-varad"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "concept": "bela-iv"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}
