@@ -477,6 +477,96 @@
         "copy": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11892651/",
         "read_in": "English original, full text of the open-access copy on PubMed Central (read through Europe PMC, which serves the same text). The supplementary tables and data files were not opened."
       }
+    },
+    {
+      "id": "ricardus-ungaria-magna",
+      "type": "primary text",
+      "reference": "Ricardus, a Dominican friar, report “De facto Ungarie magne a fratre Ricardo ordinis fratrum Predicatorum invento tempore domini Gregorii pape noni” (On the matter of Greater Hungary, found by Friar Ricardus of the Order of Preachers in the time of Pope Gregory IX). Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 248–254, printed from a thirteenth-century manuscript in the Vatican Library.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "The report tells of journeys made in the years just before it was written: it calls Béla “now king of Hungary” and is headed as belonging to the time of Pope Gregory IX. It gives no year of its own.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "rogerius-carmen",
+      "type": "primary text",
+      "reference": "Master Roger (Rogerius), canon of Várad, Carmen miserabile super destructione regni Hungarie temporibus Bele IV. regis per Tartaros facta (Sorrowful lament on the destruction of the kingdom of Hungary by the Tartars in the time of King Béla IV), written as a letter to a bishop named John. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 255–296, printed from Thuróczy's Augsburg edition of 1488.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "An eyewitness account. Roger says he saw much of what he describes himself, learned the rest from trustworthy people, and lived among the Tartars “for a time and half a time” (Endlicher ed., p. 256). He gives no year of writing.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Endlicher printed the text from a book of 1488, not from a manuscript; newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "kezai-gesta",
+      "type": "primary text",
+      "reference": "Simon of Kéza (Magister Simon de Keza), Gesta Hunnorum et Hungarorum (Deeds of the Huns and Hungarians), dedicated to a King Ladislaus of Hungary. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 83–130.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "later",
+      "distance_note": "The author addresses a King Ladislaus and carries his list of kings down to Béla IV and his son Stephen. No source read so far gives the year of writing, so how far it stands from the events is not yet fixed; for the battle of 1241 it is at least a generation later.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "rubruck-rockhill",
+      "type": "primary text",
+      "reference": "William of Rubruck, report to King Louis IX of France on his journey of 1253–1255. English translation with notes: W. W. Rockhill (trans. and ed.), The Journey of William of Rubruck to the Eastern Parts of the World, 1253–55, as Narrated by Himself, with Two Accounts of the Earlier Journey of John of Pian de Carpine (London: Hakluyt Society, 1900). Rockhill's introduction is dated March 1900.",
+      "link": "https://archive.org/details/in.ernet.dli.2015.181658",
+      "language": "Latin (read in English translation)",
+      "status": "current",
+      "written": {
+        "from": 1255,
+        "to": 1255,
+        "precision": "approximate"
+      },
+      "distance": "contemporary",
+      "distance_note": "Rockhill's introduction says Rubruck arrived in Cyprus in 1255 and was sent to Acre, from where he sent his report to the king (pp. xxxviii–xxxix). He writes about what he saw on the journey a year or two before.",
+      "edition_used": "Rockhill's translation and notes, in the Internet Archive scan of the copy in the Asiatic Society, Kolkata (Digital Library of India). Before Rubruck (who begins on p. 40), Rockhill translates John of Plano Carpini's account of his own journey and the shorter account of Friar Benedict the Pole.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/in.ernet.dli.2015.181658",
+        "read_in": "Rockhill's English translation and his notes, in the machine-read text of the scan. The Latin was not compared, except where noted on a card. Rockhill's notes are his own views of 1900 and are shown as such."
+      }
+    },
+    {
+      "id": "carpini-beazley",
+      "type": "primary text",
+      "reference": "John of Plano Carpini, Historia Mongalorum (History of the Mongols), written after his journey to the Mongol court in 1245–1247. Latin text and English translation as printed by Richard Hakluyt in 1598, in C. R. Beazley (ed.), The Texts and Versions of John de Plano Carpini and William de Rubruquis (London: Hakluyt Society, 1903). Beazley's preface is dated July 1903.",
+      "link": "https://archive.org/details/textsversionsofj00hakluoft",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "Carpini describes the Mongol campaigns of the years before his journey from what he learned at the Mongol courts, and his own journey of 1245–1247. Beazley dates the journey to 1245–1247 in the essay bound at the front of the volume.",
+      "edition_used": "Hakluyt's text of 1598 as reprinted by Beazley, in the Internet Archive scan of the University of Toronto copy. Beazley himself calls Hakluyt's text “truncated and corrupt” compared with the Paris edition of 1839, which has not been opened. Page numbers are those printed at the head of the pages in the scan.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/textsversionsofj00hakluoft",
+        "read_in": "Latin text, in the machine-read text of the scan, with Hakluyt's English of 1598 alongside. English renderings on this map are Claude's own unless marked as Hakluyt's."
+      }
     }
   ]
 }

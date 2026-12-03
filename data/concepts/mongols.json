@@ -1,0 +1,155 @@
+{
+  "id": "mongols",
+  "title": "Mongols (“Tartars”)",
+  "kind": "people",
+  "aliases": [
+    "Mongols",
+    "Tartars",
+    "Tatars",
+    "Mongol invasion"
+  ],
+  "fact_summary": "The people whose armies conquered much of Asia and eastern Europe in the 13th century and invaded Hungary in 1241. Latin writers of the time usually called them Tartars.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Rockhill's introduction says that in 1222 the Mongols, “already masters of all northern Asia”, broke through the Caucasus and spread ruin over southern Russia, and that they were known as “the Tartars”, as “the Mongols and their allies were to be called for ages to come”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Introduction, p. xiii"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "An editor's statement of 1900, read in the scanned copy linked under Sources. The documents behind it have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The Hungarian writers read so far call them “Tartari”. Simon of Kéza uses both names in one passage: the Tartars came into Hungary, and the king was defeated “by the Mongols” (a Mongalis). Carpini's book is titled Historia Mongalorum.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 255"
+        },
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 119"
+        },
+        {
+          "id": "carpini-beazley",
+          "locator": "Essay at the front of the volume, p. 1"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Ricardus' report on Friar Julian, written a few years before 1241, already places the Tartars next to the Hungarians of the East and has a Tartar envoy say that their army meant to go against Germany.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 252–253"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Master Roger says the army that invaded Hungary was led by “Bathus”, “king of kings”, with Bochetor, Cadan and other leaders, and numbered five hundred thousand armed men. Simon of Kéza gives the same figure.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 266–267"
+        },
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 119"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Both writers give this number; neither says how it was known, and Kézai may have taken it from Roger.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Rockhill writes that the death of the Mongol emperor Ögödei in December 1241 required Batu and the other chiefs to attend the assembly that would choose his successor, and that this “put an end to the invasion of Europe”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Introduction, p. xx"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "An editor's statement of 1900, read in the scanned copy linked under Sources. The documents behind it have not been opened. Master Roger, who was with the Tartars, says only that they were “suddenly recalled”.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c5",
+        "c4"
+      ],
+      "what_differs": "Why the Tartars left. Rockhill, writing in 1900, ties their withdrawal to the death of the emperor Ögödei. Master Roger, an eyewitness, gives no reason. This is not a direct disagreement, but the explanation shown here comes from a modern editor, not from the witness."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Why did Latin writers call them Tartars? Rockhill links the name to a pun on Tartarus, the underworld, used by Emperor Frederick II and others, but this has not been followed up."
+    }
+  ],
+  "links": [
+    {
+      "concept": "batu"
+    },
+    {
+      "entry": "ws-rogerius-sajo"
+    },
+    {
+      "entry": "ws-rogerius-varad"
+    },
+    {
+      "entry": "ws-carpini-hungary"
+    },
+    {
+      "entry": "ws-ricardus-magna-hungaria"
+    },
+    {
+      "concept": "battle-on-the-sajo"
+    },
+    {
+      "concept": "cumans"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

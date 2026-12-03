@@ -107,6 +107,53 @@
         "by": "Claude",
         "on": "2026-11-13"
       }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Carpini calls the land of the “Bascart” “Great Hungary”, and Rubruck writes that the language of Pascatir “is the same as that of the Hungarians”. Rockhill, Rubruck's editor, identifies Pascatir with the land of the Bashkirs and says Carpini uses the Russian form of the name.",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text, p. 60"
+        },
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 12, note; p. 129, note 3"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The 13th-century statements were read in Latin and in English; the link to the Bashkirs is the editor's identification from the names.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "i3",
+      "kind": "interpretation",
+      "text": "The Bashkirs “are of Finnish stock, and now speak a Turkish dialect”, though Henry Yule thought it possible they had once spoken “a language akin to Magyar”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 129, note 3"
+        }
+      ],
+      "held_by": [
+        {
+          "who": "W. W. Rockhill (editor, 1900), reporting Henry Yule",
+          "source": "rubruck-rockhill"
+        }
+      ],
+      "rests_on": [
+        "c4"
+      ],
+      "certainty": "speculative",
+      "certainty_reason": "Views of about 1900 given without evidence, and partly second-hand; the scan is hard to read at this point.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
@@ -129,12 +176,25 @@
     },
     {
       "concept": "arpad-dynasty"
+    },
+    {
+      "entry": "ws-rubruck-pascatir"
+    },
+    {
+      "entry": "ws-carpini-hungary"
     }
   ],
   "review": {
     "status": "checked",
     "by": "Claude",
-    "on": "2026-11-13",
+    "on": "2026-12-03",
     "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
-  }
+  },
+  "change_notes": [
+    {
+      "on": "2026-12-03",
+      "by": "Claude",
+      "note": "Added what 13th-century travellers wrote about the land they called Greater Hungary, which Rubruck's editor identifies with the Bashkirs."
+    }
+  ]
 }

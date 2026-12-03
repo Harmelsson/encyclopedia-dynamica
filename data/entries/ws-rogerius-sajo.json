@@ -1,0 +1,298 @@
+{
+  "id": "ws-rogerius-sajo",
+  "title": "Master Roger: the Tartars enter Hungary and the battle on the Sajó",
+  "short_title": "Roger on the battle on the Sajó",
+  "layer": "written source",
+  "fact_summary": "Master Roger describes how the Tartars broke through the “Russian gate” in March, burned Vác, drew King Béla IV's army out of Pest, and destroyed it at the river Sajó, and how they then used the king's seal to send false letters across Hungary.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where Master Roger wrote is not stated in the text read"
+  },
+  "time": {
+    "from": 1241,
+    "to": 1241,
+    "precision": "approximate"
+  },
+  "min_zoom": 2,
+  "importance": 5,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Around Christmas, Roger says, came word that the Tartars were laying waste the borders next to Russia. The king sent the palatine with an army to guard the “Russian gate” (porta Ruscie), and many Hungarians did not believe the news, saying such rumours had often come to nothing.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 264"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "In the middle of Lent, at Buda, the king learned from the palatine himself that on “the twelfth day of March” (duodecimo die intrante Marcio) he had fought the Tartars at the gate and escaped with a few men, almost all the rest having been killed.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 265–266"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Roger names the Tartar leaders: “Bathus” was “king of kings”; under him “Bochetor” was the most powerful in war and “Cadan” the best in prowess; with them came others, “with five hundred thousand armed men” (cum quinquies centenis millibus armatorum).",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 266–267"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. Five hundred thousand is Roger's figure; he does not say how he knew it.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "He says the Tartars came in by several roads: Batu through the Russian gate; “Peta” through Poland, where he killed one of the Polish dukes and destroyed the city of Wrocław (Uratislavia); Cadan to the rich German mining village of Rodna (Rudana); and Bochetor across the river Zerech into the land of the bishop of the Cumans.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 267–268"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "On Passion Sunday, Roger says, part of Batu's army took the town of Vác on the Danube, half a day from Pest, and burned the canons, women and girls who had fled into the church.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 269"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "The king's army followed the Tartars from Pest to “a water called Sayo, which flows not far from the city of Eger and enters the Tisza” (aquam, que Sayo dicitur, et non multum longe de Agriensi ciuitate fluit, et intrat Ticiam). The Hungarians crossed by a bridge and camped, guarding the bridge.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 273–274"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "The Tartars found a ford far from the camp, crossed in the night, and at dawn surrounded the army and shot arrows into it “like hail”. Only Duke Coloman, the king's brother, fought hard; many Hungarians slipped out through a gap the Tartars left open, and the king escaped with a few men towards a forest.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 274–275"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c8",
+      "kind": "evidence",
+      "text": "Among the dead Roger names Matthias, archbishop of Esztergom, Ugolin, archbishop of Kalocsa, Bishop Reynold of Transylvania, the bishop of Nyitra, a bishop George (the name of his see is unclear in the scan), and Nicholas, provost of “Scibinium” and the king's chancellor or vice-chancellor (the scan is unclear here too). The dead laymen, he says, could not be counted, and the bodies lay along two days' journey.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 276–277"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c9",
+      "kind": "evidence",
+      "text": "Finding the royal seal on the body of the chancellor, the Tartars had captured Hungarian clerics write letters in the king's name telling people across Hungary not to fear and not to leave their homes. Roger says he and all Hungary believed these letters, and so could not flee.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 278–279"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c10",
+      "kind": "evidence",
+      "text": "Simon of Kéza tells the same battle in one sentence: the Tartars came into Hungary from three sides “with five hundred thousand armed men”, and the king met them “at the Sajó” (in Soio) and was defeated “in the year of the Lord 1241, where almost the whole army of the kingdom was destroyed”; Béla fled to the sea.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 119"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. The scan reads “Hong Lisiue Tartari”; Claude takes this to be “Mongali siue Tartari” (Mongols or Tartars), because the next line says the king was defeated “a Mongalis”.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "i1",
+      "kind": "interpretation",
+      "text": "Many Hungarians fought half-heartedly on purpose: they “wanted the king to lose, so that they would be held dearer afterwards”, thinking the blow would fall on some and not all.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 274"
+        }
+      ],
+      "held_by": [
+        {
+          "who": "Master Roger",
+          "source": "rogerius-carmen"
+        }
+      ],
+      "rests_on": [
+        "c7"
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The author's explanation of other people's motives, which he could not observe directly.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Roger gives day-dates within the year: the battle at the Russian gate on 12 March, the burning of Vác on Passion Sunday. He gives no year for the battle on the Sajó.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 265–269"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Read in Latin. The year comes from other sources (next line).",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "d2",
+      "kind": "evidence",
+      "text": "Simon of Kéza dates the defeat at the Sajó to 1241.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 119"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "One later chronicle, written at least a generation after the battle. Rockhill's introduction to Rubruck also puts the Mongol invasion of Hungary in 1241.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Where exactly was the battle? Roger and Kézai name only the river Sajó, and Roger adds that it flows not far from Eger."
+    },
+    {
+      "text": "Carpini says that many Tartars were killed and that they nearly fled. Roger, who does not say he was at the battle himself, says nothing of this. What do other witnesses say?"
+    }
+  ],
+  "links": [
+    {
+      "concept": "battle-on-the-sajo"
+    },
+    {
+      "concept": "master-roger"
+    },
+    {
+      "concept": "batu"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "duke-coloman"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "concept": "simon-of-keza"
+    },
+    {
+      "entry": "ws-rogerius-cumans"
+    },
+    {
+      "entry": "ws-rogerius-varad"
+    },
+    {
+      "entry": "ws-carpini-hungary"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

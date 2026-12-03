@@ -1,0 +1,113 @@
+{
+  "id": "batu",
+  "title": "Batu",
+  "kind": "person",
+  "aliases": [
+    "Batu",
+    "Bathus",
+    "Baatu"
+  ],
+  "fact_summary": "The Mongol prince who led the invasion of Hungary in 1241 and whose camp on the Volga William of Rubruck visited in 1253.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Master Roger calls him “Bathus”, the “king of kings and lord of the Tartars” who invaded Hungary, and says he broke through the Russian gate and defeated the palatine's army there.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 266–268"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Carpini names “Bati” as a son of “Tossuch can” and says he “is richer and more powerful after the emperor”, and lists him among the leaders who “were in Hungary”.",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text, p. 59"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "Read in Latin in Hakluyt's text as reprinted by Beazley; the English is Claude's own.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Carpini tells that when the Tartars were about to flee in Hungary, Bati stood against them sword in hand and said: “Do not flee, because if you flee none will escape.”",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text, p. 60"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Carpini was not in Hungary and does not say where he heard the story. The printed Latin says the sword was “vaginato” (sheathed); Claude reads it as drawn.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Rubruck stayed at the court of “Baatu” in 1253, saw him riding with his horde, and met Hungarians there; Carpini says Batu kept tents that had belonged to the king of Hungary.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "pp. 127–128"
+        },
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text, p. 96"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Rockhill's English translation in the scanned copy linked under Sources.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Is “Bochetor”, whom Roger names as the strongest commander under Batu, known from other sources?"
+    }
+  ],
+  "links": [
+    {
+      "concept": "mongols"
+    },
+    {
+      "entry": "ws-rogerius-sajo"
+    },
+    {
+      "entry": "ws-carpini-hungary"
+    },
+    {
+      "entry": "ws-rubruck-hungarians"
+    },
+    {
+      "concept": "battle-on-the-sajo"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

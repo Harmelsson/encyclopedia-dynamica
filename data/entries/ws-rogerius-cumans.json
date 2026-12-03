@@ -1,0 +1,273 @@
+{
+  "id": "ws-rogerius-cumans",
+  "title": "Master Roger: King Kuthen and the Cumans come to Hungary",
+  "short_title": "Roger on the Cumans",
+  "layer": "written source",
+  "fact_summary": "Master Roger, canon of Várad, tells how Kuthen, king of the Cumans, fled from the Tartars into Hungary with his people, how the Hungarians came to resent both the Cumans and King Béla IV, and how Kuthen was killed by a crowd as the Tartars arrived.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where Master Roger wrote is not stated in the text read"
+  },
+  "time": {
+    "from": 1240,
+    "to": 1242,
+    "precision": "range"
+  },
+  "min_zoom": 2,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Roger writes that Kuthen, king of the Cumans, sent envoys to King Béla saying he had fought the Tartars for many years and beaten them twice, but the third time they had entered his land before he could gather an army, and he had had to flee. If Béla would receive him and keep him free, he would submit to him and come into Hungary with his kin, friends and goods, and follow him in the Catholic faith.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 257"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Béla, Roger says, was overjoyed, sent Dominican friars with his own envoys, and went to meet Kuthen at the border with great honour. The Cumans were said to number about forty thousand, “besides their families” (preter ipsorum familias, circa quadraginta milia dicebantur).",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 257–258"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. Forty thousand is a figure Roger reports as hearsay (dicebantur, “were said”).",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Roger lists the Hungarians' grievances. The Cumans' herds damaged pastures, crops, gardens and vineyards, and Cuman men assaulted Hungarian women; a Hungarian who harmed a Cuman was punished at once, but a Cuman who harmed a Hungarian was not. Nobles also complained that Béla took back estates earlier kings had given away, made them petition him through his chancellors, and preferred the Cumans to them.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 258–260"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "He then gives the king's defenders' answers: the Cumans were spread out across the provinces after an assembly “near the monastery of Kew by the Tisza”, the king only took back what was rightly the crown's, and he brought in the Cumans to spread the faith and to have them as fighters. Kuthen had been baptised by the king himself, and Cumans were already marrying Hungarians.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 260–263"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Having set out both sides, Roger declines to judge: “the writer does not put an end to this matter; let the reader settle the case, if he can” (scriptor finem huius negocii non imponit, lector si valeat causam terminet).",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 263"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "When the Tartars came near, Roger says, many Hungarians believed the invaders were Cumans and that Kuthen was in league with them. A crowd of Hungarians and Germans broke into the palace where Kuthen was held near the king, killed him and his men, cut off their heads, and threw them out of the windows.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 270–271"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "Roger reports that some blamed the duke of Austria and others the king, then refuses to decide: “I will not settle how this was done; let him settle it who knows” (nolo quidem ego, qualiter hoc actum est, diffinire).",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 271"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c8",
+      "kind": "evidence",
+      "text": "After Kuthen's death, Roger says, Hungarian villagers turned on the Cumans; the Cumans killed the escort of Bishop Bulzo of Csanád, crossed the Danube, plundered the land to the frontier, and passed into Bulgaria.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 271–272"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "i1",
+      "kind": "interpretation",
+      "text": "Roger holds that this quarrel between the king and his people was the main reason Hungary fell so quickly: “this discord was the chief kindling why Hungary was destroyed so swiftly”.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 263–264"
+        }
+      ],
+      "held_by": [
+        {
+          "who": "Master Roger",
+          "source": "rogerius-carmen"
+        }
+      ],
+      "rests_on": [
+        "c3",
+        "c4"
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The author's own explanation, given in his own words. He was a canon of the Hungarian church and wrote after the disaster.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Roger dates Kuthen's embassy “in the year 1242 from the Lord's incarnation” (anno MCCXLII ab incarnacione domini), and then says that “after the year had passed” the rumour of the Tartars spread around Christmas.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 257, 264"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "Read in Latin in Endlicher's edition, which reprints a book of 1488. The figure clashes with other dates (see the contradiction below).",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "d2",
+      "kind": "evidence",
+      "text": "Simon of Kéza dates the defeat of King Béla's army at the river Sajó to 1241 (Anno Domini MCCXLI); Rockhill's introduction to Rubruck also dates the Mongol entry into Hungary to 1241.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 119"
+        },
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Introduction, p. xviii"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Two independent statements agree on 1241. Kézai wrote at least a generation later; Rockhill is an editor of 1900.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "d1",
+        "d2"
+      ],
+      "what_differs": "The year. Read as printed, Roger puts the Cumans' arrival in 1242 and the Tartar invasion a year later, which would be 1243. Simon of Kéza and Rockhill both put the battle in 1241. The figure in Roger's text may be a slip in the copy that was printed in 1488, but the edition read does not say so. The timeline shows 1240–1242."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Do the manuscripts or newer editions of Roger's work give a different year for Kuthen's embassy?"
+    },
+    {
+      "text": "Who ordered Kuthen's death, if anyone? Roger, who was in Hungary at the time, refuses to say."
+    }
+  ],
+  "links": [
+    {
+      "concept": "master-roger"
+    },
+    {
+      "concept": "cumans"
+    },
+    {
+      "concept": "kuthen"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "entry": "ws-rogerius-sajo"
+    },
+    {
+      "entry": "ws-rogerius-varad"
+    },
+    {
+      "entry": "ws-rubruck-hungarians"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "john-of-plano-carpini",
+  "title": "John of Plano Carpini",
+  "kind": "person",
+  "aliases": [
+    "John of Plano Carpini",
+    "Plano Carpini",
+    "Pian de Carpine",
+    "Carpini"
+  ],
+  "fact_summary": "A Franciscan sent by the Pope to the Mongols in 1245. He reached the Great Khan's court, returned in 1247, and wrote a History of the Mongols.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Rockhill's introduction says he came from near Perugia, was then provincial of his order at Cologne, and was sent by the Pope to the Mongols in Russia, with letters dated 9 March 1245.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Introduction, p. xxii"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "An editor's statement of 1900, read in the scanned copy linked under Sources. The documents behind it have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Rockhill says he left Lyons on 16 April 1245, delivered the Pope's letter to Kuyuk Khan himself near Karakorum, was back in Kiev on 9 June 1247 with his companion Benedict the Pole, and reached Lyons again that autumn.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Introduction, p. xxiii"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "An editor's statement of 1900, read in the scanned copy linked under Sources. The documents behind it have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "His History of the Mongols tells of the Tartar campaign in Hungary and calls the land of the Bascarts “Great Hungary”.",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text, p. 60"
+        },
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Carpini's journey, p. 12"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "Read in Latin in Hakluyt's text and in Rockhill's English.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Where did Carpini hear the story of Batu stopping his men from fleeing in Hungary?"
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-carpini-hungary"
+    },
+    {
+      "entry": "ws-rubruck-hungarians"
+    },
+    {
+      "concept": "william-of-rubruck"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "concept": "batu"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

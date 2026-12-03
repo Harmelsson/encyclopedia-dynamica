@@ -1,0 +1,122 @@
+{
+  "id": "battle-on-the-sajo",
+  "title": "Battle on the Sajó (1241)",
+  "kind": "concept",
+  "aliases": [
+    "battle on the Sajó",
+    "Sajó",
+    "river Sajó"
+  ],
+  "fact_summary": "The battle in which the Tartars destroyed the army of King Béla IV beside the river Sajó, dated by Simon of Kéza to 1241.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Master Roger places the battle at “a water called Sayo, which flows not far from the city of Eger and enters the Tisza”, and describes a night crossing by the Tartars and an attack at dawn on the Hungarian camp.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 273–275"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Simon of Kéza says the king met the Tartars “in Soio” and was defeated in 1241, “where almost the whole army of the kingdom was destroyed”.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 119"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Carpini, who was not there, says many Tartars were killed in Hungary and that they would have fled had the Hungarians stood firm.",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text, p. 60"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "Read in Latin in Hakluyt's text as reprinted by Beazley.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Rockhill's introduction, summarising a letter of Emperor Frederick II, speaks of “the defeat of King Bela IV at Pesth”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Introduction, p. xix"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "Rockhill's summary of a letter whose text has not been opened. Roger says the king's army set out from Pest and was destroyed at the Sajó.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c4"
+      ],
+      "what_differs": "Where the king was defeated. Roger and Kézai name the river Sajó; Rockhill, summarising Frederick II's letter, says Pest. Roger's account makes Pest the starting point of the campaign, so the difference may lie in the letter or in Rockhill's summary."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Where along the Sajó was the camp? The sources read do not name a village."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-rogerius-sajo"
+    },
+    {
+      "entry": "ws-carpini-hungary"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "duke-coloman"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "concept": "batu"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

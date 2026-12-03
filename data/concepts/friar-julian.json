@@ -1,0 +1,102 @@
+{
+  "id": "friar-julian",
+  "title": "Friar Julian",
+  "kind": "person",
+  "aliases": [
+    "Friar Julian",
+    "Julianus"
+  ],
+  "fact_summary": "A Hungarian Dominican who, according to a report written by a fellow friar named Ricardus, travelled east in the 1230s and found people beside the river Etil who spoke Hungarian.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Ricardus' report calls him “frater Iulianus”, the only one of four friars to reach the eastern Hungarians, after one companion died and two turned back.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 249–252"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The report says he travelled as a servant of a Saracen priest to Great Bulgaria, and from there was guided by a Hungarian woman to the Hungarians “beside the great river Etil”, who understood him and he them.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 252"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "It says he came back through Russia and Poland and entered Hungary on the second day after Christmas.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 253"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "A 2025 genetic study refers to Magna Hungaria as the area “called Magna Hungaria by Friar Julian in the 13th century”.",
+      "sources": [
+        {
+          "id": "gyuris-2025",
+          "locator": "Discussion"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "A modern study's passing reference to him.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Is there a second report by Julian himself? The report read here is told by Ricardus in the third person."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-ricardus-magna-hungaria"
+    },
+    {
+      "concept": "magna-hungaria"
+    },
+    {
+      "concept": "volga-bulgaria"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

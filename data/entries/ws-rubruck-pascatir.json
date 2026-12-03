@@ -1,0 +1,308 @@
+{
+  "id": "ws-rubruck-pascatir",
+  "title": "William of Rubruck: Pascatir, whose language is that of the Hungarians",
+  "short_title": "Rubruck on Pascatir",
+  "layer": "written source",
+  "fact_summary": "The Franciscan William of Rubruck, crossing the steppe in September 1253, wrote that the country of Pascatir to the north was “Greater Hungary”, that its language was the same as the Hungarians', and that the Huns, later called Hungarians, had come from there.",
+  "place": {
+    "lon": 35.07,
+    "lat": 32.93,
+    "precision": "approximate",
+    "role": "sent from",
+    "label": "Acre, from where Rubruck sent his report to King Louis",
+    "note": "Pinned by Claude at the city of Acre. Rockhill's introduction says Rubruck's superior took him to Acre and told him to send his report to the king from there (pp. xxxviii–xxxix). The pin marks where the text comes from, not the places it describes."
+  },
+  "time": {
+    "from": 1253,
+    "to": 1255,
+    "precision": "range"
+  },
+  "min_zoom": 2,
+  "importance": 5,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Twelve days after leaving the Etilia, Rubruck reached “a great river which they call Jagac”, which “comes from the country of Pascatir in the north” and flows into the Caspian.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 129"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Rockhill's English translation in the scanned copy linked under Sources.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "He writes: “The language of Pascatir is the same as that of the Hungarians, and they are shepherds without any towns whatever.” The Latin printed by Hakluyt reads: “Idioma Pascatir & Hungarorum idem est.”",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 129"
+        },
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text of Rubruck, ch. 21"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read both in Rockhill's English and in the Latin printed by Hakluyt and Beazley.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "He continues: “'Twas from this country of Pascatir that went forth the Huns, who were afterward the Hungarians; hence it is the same as Greater Bulgaria.” With the Huns, he adds, came the Blacs, the Bulgars and the Wandals.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "pp. 129–130"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Rockhill's English translation in the scanned copy linked under Sources.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "He says he knows about Pascatir “from the preaching friars who went there before the advent of the Tartars”, and that since then it has been subjugated by the neighbouring Saracen Bulgars, and some of its people have become Saracens.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 131"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Rockhill's English translation in the scanned copy linked under Sources.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Elsewhere, listing where the Tartars get their furs, he names “Greater Bulgaria and Pascatir, which is Greater Hungary”, among countries to the north that obey them.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 70"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Rockhill's English translation in the scanned copy linked under Sources.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "i1",
+      "kind": "interpretation",
+      "text": "The Jagac is the river Ural: Rockhill notes that earlier Byzantine writers already used forms of this name, and that Carpini writes it Jaic.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 129, note 2"
+        }
+      ],
+      "held_by": [
+        {
+          "who": "W. W. Rockhill (editor, 1900)",
+          "source": "rubruck-rockhill"
+        }
+      ],
+      "rests_on": [
+        "c1"
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The editor's identification. It fits Rubruck's own description of the route, but the river is not named Ural in the text.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "i2",
+      "kind": "interpretation",
+      "text": "Pascatir is the land of the Bashkirs (“Bashkirds”). Rockhill adds that Carpini calls it “Bascart, which is Great Hungary”, that Benedict the Pole speaks of “the Bascarts, who are the ancient Ungari”, and that “Mussulman historians of that period identified the Bashkirds with the Hungarians”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 129, note 3"
+        }
+      ],
+      "held_by": [
+        {
+          "who": "W. W. Rockhill (editor, 1900)",
+          "source": "rubruck-rockhill"
+        }
+      ],
+      "rests_on": [
+        "c2",
+        "c5"
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The editor's identification, supported by the similar names he lists. The Muslim historians he mentions have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "i3",
+      "kind": "interpretation",
+      "text": "The Bashkirs “are of Finnish stock, and now speak a Turkish dialect”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 129, note 3"
+        }
+      ],
+      "held_by": [
+        {
+          "who": "W. W. Rockhill (editor, 1900)",
+          "source": "rubruck-rockhill"
+        }
+      ],
+      "rests_on": [
+        "c2"
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "A statement of 1900 that gives no evidence. It describes Rockhill's own time, not the 13th century.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "i4",
+      "kind": "interpretation",
+      "text": "The Bashkirs may once have spoken a language related to Hungarian: Rockhill reports that Henry Yule thought it quite possible that they had spoken “a language akin to Magyar”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 129, note 3"
+        }
+      ],
+      "held_by": [
+        {
+          "who": "Henry Yule, in the Encyclopaedia Britannica, as reported by Rockhill",
+          "source": "rubruck-rockhill"
+        }
+      ],
+      "rests_on": [
+        "c2"
+      ],
+      "certainty": "speculative",
+      "certainty_reason": "Second-hand: Yule's article has not been opened, and the scan is hard to read at this point, so the exact wording of Yule's view is not certain.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Rockhill's itinerary of the journey says Rubruck left Batu's camp on 16 September 1253 and reached the Jaic (Ural) on 27 September; his note to the passage gives 26 September.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Itinerary, p. xlv; p. 129, note 1"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The editor's reckoning from the feast days Rubruck names. His itinerary and his note differ by one day.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "d2",
+      "kind": "evidence",
+      "text": "Rubruck sent the report from Acre after arriving in Cyprus in 1255, according to Rockhill's introduction.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Introduction, pp. xxxviii–xxxix"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The editor's account of how the report was sent; the report itself has not been searched for a date.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c2",
+        "i3",
+        "i4"
+      ],
+      "what_differs": "What language the people of Pascatir spoke. Rubruck says it was the same as Hungarian. Rockhill, writing in 1900, says the Bashkirs speak a Turkish dialect; Yule, as Rockhill reports, thought they may once have spoken a language like Hungarian. These may describe different times, since several centuries separate Rubruck from his editors."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Rubruck heard about Pascatir from friars, not from his own visit. Were these the friars of Ricardus' report?"
+    },
+    {
+      "text": "Which Muslim historians identified the Bashkirs with the Hungarians, and what exactly did they write?"
+    }
+  ],
+  "links": [
+    {
+      "concept": "william-of-rubruck"
+    },
+    {
+      "concept": "magna-hungaria"
+    },
+    {
+      "concept": "bashkirs"
+    },
+    {
+      "concept": "volga-bulgaria"
+    },
+    {
+      "concept": "huns"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "entry": "ws-ricardus-magna-hungaria"
+    },
+    {
+      "entry": "ws-rubruck-hungarians"
+    },
+    {
+      "entry": "ws-carpini-hungary"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

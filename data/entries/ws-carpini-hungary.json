@@ -1,0 +1,193 @@
+{
+  "id": "ws-carpini-hungary",
+  "title": "John of Plano Carpini: the Tartars in Hungary and in Great Hungary",
+  "short_title": "Carpini on Hungary",
+  "layer": "written source",
+  "fact_summary": "The papal envoy John of Plano Carpini, who travelled to the Mongol court in 1245–1247, wrote that many Tartars fell in Hungary, that they nearly fled until Batu stopped them, and that afterwards they conquered “Bascart, that is, Great Hungary”.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where Carpini wrote is not stated in the pages read"
+  },
+  "time": {
+    "from": 1245,
+    "to": 1247,
+    "precision": "range"
+  },
+  "min_zoom": 2,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Carpini lists the Mongol leaders who were in Hungary: “Ordu: he was in Poland and in Hungary; Bati, Cathan, Syban, Bureth: all these were in Hungary.”",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text, p. 59"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what Carpini's text says, read in Latin in Hakluyt's text as reprinted by Beazley; the English is Claude's own.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "He writes that from Russia and Comania the leaders “fought against the Hungarians and the Poles”, and that “many of these Tartars were killed in Poland and in Hungary”.",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text, p. 60"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "Read in Latin in Hakluyt's text as reprinted by Beazley; the English is Claude's own.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "He goes on: if the Hungarians had not fled but resisted manfully, the Tartars would have left their lands, “because then they were afraid, so that all were trying to flee. But Bati stood against them, sword in hand, face to face” and said: “Do not flee, because if you flee none will escape.” So they stayed “and destroyed Hungary”.",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text, p. 60; Hakluyt's English, p. 122"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "Read in Latin. The printed Latin says “vaginato gladio”, which literally means “with sword sheathed”; Claude takes it to mean a drawn sword; that reading is Claude's own. Hakluyt's English of 1598 leaves out Batu's speech altogether.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "After Hungary, he says, they went back against the Mordvins, then against the Bileri, “that is, Great Bulgaria”, which they destroyed entirely, and then north “against Bascart, that is, Great Hungary, and defeated them too”.",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text, p. 60"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "Read in Latin in Hakluyt's text as reprinted by Beazley; the English is Claude's own.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Describing his route, Carpini writes that Comania “hath to the north of it, immediately after Ruscia, the Morduins, the Bilers, or great Bulgaria, the Bascarts or great Hungary”, and that “to the west it has Hungary and Ruscia”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Carpini's journey, p. 12"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Rockhill's English translation of Carpini's account of his journey.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "i1",
+      "kind": "interpretation",
+      "text": "Carpini's Bascarts are the same as Rubruck's Pascatir: “Friar John uses the Russian form of the name, Bashkurt.”",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 12, note"
+        }
+      ],
+      "held_by": [
+        {
+          "who": "W. W. Rockhill (editor, 1900)",
+          "source": "rubruck-rockhill"
+        }
+      ],
+      "rests_on": [
+        "c5"
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The editor's identification, based on the names. The two friars describe the same region north of the Cuman steppe.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Beazley dates Carpini's journey to the Mongol court to 1245–1247. Carpini's account of the wars in Hungary is told from what he learned on that journey.",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Essay at the front of the volume, p. 1"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "An editor's date for the journey. The account itself gives no year for the campaign in Hungary.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Master Roger, an eyewitness, says it was the Hungarians who broke and fled at the river Sajó. Did the Tartars nearly flee too, as Carpini says, and where did he hear it?"
+    },
+    {
+      "text": "Beazley warns that Hakluyt's text is incomplete. Does the fuller Paris edition of 1839 say the same about Hungary?"
+    }
+  ],
+  "links": [
+    {
+      "concept": "john-of-plano-carpini"
+    },
+    {
+      "concept": "batu"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "concept": "magna-hungaria"
+    },
+    {
+      "concept": "volga-bulgaria"
+    },
+    {
+      "concept": "cumans"
+    },
+    {
+      "entry": "ws-ricardus-magna-hungaria"
+    },
+    {
+      "entry": "ws-rogerius-sajo"
+    },
+    {
+      "entry": "ws-rubruck-pascatir"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

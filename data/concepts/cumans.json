@@ -1,0 +1,166 @@
+{
+  "id": "cumans",
+  "title": "Cumans",
+  "kind": "people",
+  "aliases": [
+    "Cumans",
+    "Cuman",
+    "Comans",
+    "Coman",
+    "Comania",
+    "Comani"
+  ],
+  "fact_summary": "A steppe people north of the Black Sea. Part of them, under King Kuthen, fled from the Tartars into Hungary shortly before 1241.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Master Roger says Kuthen, king of the Cumans, came into Hungary after losing to the Tartars, with about forty thousand people “besides their families”, and that Kuthen and many others were baptised.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 257–258, 263"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Roger describes them as herders who travelled with felt tents and great herds and roamed the empty lands of Hungary, and says many poor Cumans served Hungarians “almost for nothing”.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 258, 261"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "After Kuthen was killed, Roger says, the Cumans fought their way out of Hungary into Bulgaria; later he describes “Cumans without number” with the Tartars, bringing back carts loaded with plunder.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 271–272, 288"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Carpini describes Comania as a very large land, with the Mordvins, Great Bulgaria and “the Bascarts or great Hungary” to its north, and Hungary and Russia to its west.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Carpini's journey, p. 12"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Rockhill's English translation in the scanned copy linked under Sources.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Rubruck met a Cuman in Batu's camp who greeted him in Latin and said he had been baptised in Hungary by Franciscans.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "pp. 127–128"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Rockhill's English translation in the scanned copy linked under Sources.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Rockhill notes that Dominicans were in Hungary “as early as 1221, working at the conversion of the Comans”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 127, note 3"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "An editor's statement of 1900, read in the scanned copy linked under Sources. The documents behind it have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "Roger says that before the Cumans came, they and the Hungarians used to raid each other: the Cumans would burst in and destroy part of the land before the Hungarians could gather, and the Hungarians did the same in Comania.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 274"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "What became of the Cumans who left Hungary in 1241, and did any return? The sources read so far do not say."
+    }
+  ],
+  "links": [
+    {
+      "concept": "kuthen"
+    },
+    {
+      "entry": "ws-rogerius-cumans"
+    },
+    {
+      "entry": "ws-rubruck-hungarians"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "concept": "pechenegs"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

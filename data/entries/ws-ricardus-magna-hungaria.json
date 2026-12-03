@@ -1,0 +1,370 @@
+{
+  "id": "ws-ricardus-magna-hungaria",
+  "title": "Friar Ricardus: Friar Julian finds Hungarians in the East",
+  "short_title": "Julian finds the eastern Hungarians",
+  "layer": "written source",
+  "fact_summary": "A short Latin report tells how Dominican friars from Hungary went looking for the Hungarians who had stayed in the East, and how one of them, Friar Julian, found people beside the great river Etil who spoke Hungarian and knew that the western Hungarians had come from them.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where the report was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1235,
+    "to": 1241,
+    "precision": "range"
+  },
+  "min_zoom": 2,
+  "importance": 5,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The report opens: “It was found in the deeds of the Christian Hungarians that there was another, greater Hungary” (alia Ungaria maior), from which seven leaders had set out with their peoples to look for a place to live, because their land could not support so many inhabitants.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 248"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "It says these leaders crossed and laid waste many kingdoms and came at last to the land “now called Hungary, then called the pastures of the Romans” (pascua Romanorum). There, under Saint Stephen, “their first king”, they turned to the Catholic faith, while the earlier Hungarians from whom they descended stayed pagan, “as they are even today”.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 248"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "A first group of four friars searched for these Hungarians for three years by sea and by land. Only one, a priest travelling as a merchant, met some people of that language in a pagan kingdom and learned where they lived. He went back to Hungary to fetch more friars and died eight days after his return.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 248–249"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "A second group of four friars changed their habits for lay clothes and let their beards and hair grow “in the manner of pagans”. They travelled through Bulgaria and Romania to Constantinople “with the guidance and at the expense of lord Béla, now king of Hungary” (cum ducatu et expensis domini Bele nunc regis Ungarie), then 33 days by sea to a land called Sichia and its city Matrica.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 249"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "From there they crossed a desert to Alania, where, the report says, every village had its own lord and village fought village. Two friars turned back. The other two crossed a desert for 37 days to a city called Bunda in a Saracen land called Veda, where one of them, a priest named Bernard, died.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 249–252"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Friar Julian, left alone, became the servant of a Saracen priest and his wife and went with them to “Great Bulgaria” (magna Bulgaria), “a great and powerful kingdom with rich cities”. In one of its cities he met a Hungarian woman who had been married into that country. She told him he would find the Hungarians he was looking for two days' journey away, and he found them “beside the great river Etil” (iuxta fluvium magnum Ethil).",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 252"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "The report says these people were overjoyed to learn he was a Hungarian, asked him about the king and kingdom of “their Christian brothers”, and listened to everything he told them, “because they had the Hungarian language entirely, and they understood him and he them” (omnino habebant Ungaricum idioma et intelligebant eum et ipse eos).",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 252"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c8",
+      "kind": "evidence",
+      "text": "It describes them as pagans with no knowledge of God who did not worship idols either, did not till the land, ate horse and wolf meat, and drank mare's milk and blood. It says they knew “from the accounts of the ancients” that the western Hungarians had come from them, but did not know where those Hungarians were.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 252"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. The judgement that they lived “like beasts” is the report's own.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c9",
+      "kind": "evidence",
+      "text": "According to the report, the Tartars were their neighbours but could not defeat them in war and were beaten by them in the first battle; so the Tartars chose them as allies, and together they “laid waste fifteen kingdoms”.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 252–253"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c10",
+      "kind": "evidence",
+      "text": "In that land Julian met Tartars and an envoy of the Tartar leader who knew Hungarian, Russian, Cuman, German, Saracen and Tartar. The envoy said the Tartar army, then five days' journey away, meant to go against “Alamannia” (Germany), but was waiting for another army it had sent to destroy the Persians.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 253"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c11",
+      "kind": "evidence",
+      "text": "Julian refused to stay, the report says, fearing that the kingdoms between would block the road if they heard the eastern Hungarians were being invited to the faith, and that his discovery would be lost if he died. He set out three days before the feast of the birth of John the Baptist, rode through Russia and Poland, and entered Hungary on the second day after Christmas. On the way back he crossed the land of the Mordvins (Morduani).",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 253–254"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c12",
+      "kind": "evidence",
+      "text": "John of Plano Carpini, who travelled to the Mongols in 1245–1247, tells a different order of events: after their campaign in Hungary the Tartars went against the Mordvins and Great Bulgaria, and then north “against Bascart, that is, Great Hungary” (contra Bascart, id est, Hungariam magnam), “and defeated them too”.",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Latin text, p. 60"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what Carpini's text says, read in Latin in Hakluyt's text as reprinted by Beazley; the English is Claude's own. Beazley warns that Hakluyt's text is incomplete.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c13",
+      "kind": "evidence",
+      "text": "Rockhill, in his notes to William of Rubruck, quotes the chronicler Alberic of Trois-Fontaines under the year 1237: “four preaching friars travelled for an hundred days as far as Old Hungary, and they on their return stated that the Tartars had already invaded Old Hungary and reduced it to their rule”.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "p. 131, note 1"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Rockhill's English rendering of Alberic's chronicle, which has not itself been opened. Rockhill says he found no other mention of this mission; he does not mention Ricardus' report.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "i1",
+      "kind": "interpretation",
+      "text": "Magna Hungaria lay on the lower Kama: “We assume that the Low Kama region near the Belaya-Kama confluence was the area that was called Magna Hungaria by Friar Julian in the 13th century.”",
+      "sources": [
+        {
+          "id": "gyuris-2025",
+          "locator": "Discussion"
+        }
+      ],
+      "held_by": [
+        {
+          "who": "Gyuris et al. (2025)",
+          "source": "gyuris-2025"
+        }
+      ],
+      "rests_on": [
+        "c6"
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The authors word this as an assumption, based on archaeology and genetics. The report itself names only the river Etil and Great Bulgaria and gives no distances that fix the spot.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The report gives no year. Its heading says the matter was found “in the time of lord Gregory IX” (tempore domini Gregorii IX), and the text calls Béla “now king of Hungary”.",
+      "sources": [
+        {
+          "id": "ricardus-ungaria-magna",
+          "locator": "Endlicher ed., p. 248–249"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Read in Latin. Which years these two clues point to depends on other sources (see the next two lines).",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "d2",
+      "kind": "evidence",
+      "text": "Beazley's notes to Carpini say that Béla IV reigned from 1235; Rockhill's introduction to Rubruck says Pope Gregory IX died on 21 August 1241. The timeline shows the report between these two years.",
+      "sources": [
+        {
+          "id": "carpini-beazley",
+          "locator": "Notes, on “Once the kings of Hungaria”"
+        },
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Introduction, p. xx"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "Both are editors' notes from about 1900, not sources for the journey itself. The end of Beazley's reign dates is unreadable in the scan. “Now king” may refer to the time of writing rather than the journey, so the journey itself could be earlier.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c9",
+        "c12",
+        "c13"
+      ],
+      "what_differs": "Whether and when the Tartars overcame the Hungarians of the East. Ricardus' report says the Tartars could not defeat them and made them allies. Alberic, as quoted by Rockhill under 1237, says returning friars reported that the Tartars had already conquered “Old Hungary”. Carpini, writing about ten years later, places the defeat of “Bascart, that is, Great Hungary” after the Tartar campaign in Hungary. The accounts may describe different moments or different groups; the sources read do not settle it."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "In which years did the two journeys take place? The report gives no year, and the dates on the timeline rest on editors' notes."
+    },
+    {
+      "text": "Which “deeds of the Christian Hungarians” did the friars read? The report does not name the book."
+    },
+    {
+      "text": "Is the Etil the Volga? William of Rubruck calls the greatest river of the region the Etilia, and his editor identifies it with the Volga (Rockhill, p. xlv), but the report itself does not say."
+    },
+    {
+      "text": "Did anyone follow Julian back to these Hungarians? The report ends with his return."
+    }
+  ],
+  "links": [
+    {
+      "concept": "magna-hungaria"
+    },
+    {
+      "concept": "friar-julian"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "concept": "volga-bulgaria"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "bashkirs"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "entry": "ws-rubruck-pascatir"
+    },
+    {
+      "entry": "ws-carpini-hungary"
+    },
+    {
+      "entry": "dna-volga-ural"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

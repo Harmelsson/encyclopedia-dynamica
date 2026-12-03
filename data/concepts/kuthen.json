@@ -1,0 +1,85 @@
+{
+  "id": "kuthen",
+  "title": "Kuthen, king of the Cumans",
+  "kind": "person",
+  "aliases": [
+    "Kuthen",
+    "Köten"
+  ],
+  "fact_summary": "The Cuman ruler who, according to Master Roger, brought his people into Hungary after defeats by the Tartars and was killed by a crowd when the Tartars invaded.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Master Roger calls him “Kuthen Comanorum rex” and says he had fought the Tartars for many years, winning twice and losing the third time.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 257"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Roger says King Béla lifted him “from the holy font”, that is, was his godfather at baptism, and had sworn to protect him.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 263, 271"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "When the Tartars came, Roger writes, Kuthen was held under guard with his wife, children and leading men; a crowd of Hungarians and Germans killed him, and afterwards it was “found for certain” that he had no part in the Tartars' coming.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 265, 270–271"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Roger records that some blamed the duke of Austria and others the king for his death, and refuses to decide. Do other sources say more?"
+    }
+  ],
+  "links": [
+    {
+      "concept": "cumans"
+    },
+    {
+      "entry": "ws-rogerius-cumans"
+    },
+    {
+      "concept": "bela-iv"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

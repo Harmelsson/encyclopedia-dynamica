@@ -1,0 +1,79 @@
+{
+  "id": "duke-coloman",
+  "title": "Duke Coloman, brother of Béla IV",
+  "kind": "person",
+  "aliases": [
+    "Duke Coloman"
+  ],
+  "fact_summary": "The younger brother of King Béla IV, who according to Master Roger fought hardest of all at the Sajó and then fled across the Danube.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Master Roger says “Duke Coloman, the king's brother”, fought a very hard fight with his men on one side of the army for a large part of the day, and was let down when the rest did not join in.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 275"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Roger says Coloman then rode day and night to Pest, refused the townspeople's pleas to wait until boats were ready for their wives, crossed the Danube alone and fled into Somogy, to a place called “Fegusd”.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 275"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Rockhill says Pope Gregory IX wrote to “Coloman, brother of Bela”, encouraging resistance to the Mongols.",
+      "sources": [
+        {
+          "id": "rubruck-rockhill",
+          "locator": "Introduction, p. xx"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "An editor's statement of 1900, read in the scanned copy linked under Sources. The documents behind it have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-rogerius-sajo"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "battle-on-the-sajo"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}
