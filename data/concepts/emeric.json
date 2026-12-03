@@ -41,11 +41,31 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "The Legend of Saint Emeric says Stephen composed the book of good conduct for him, that he vowed virginity in St George's church at Veszprém, and that King Ladislaus raised his body as a saint on 5 November.",
+      "sources": [
+        {
+          "id": "legenda-emerici",
+          "locator": "Endlicher ed., p. 193–201"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
     {
       "text": "Is the “Henry” of the annals the same son as “Emeric” of the Admonitions? The names differ in the texts read."
+    },
+    {
+      "text": "How did Emeric die? Neither the annals nor the parts of his legend read for this map say."
     }
   ],
   "links": [
@@ -57,6 +77,9 @@
     },
     {
       "concept": "stephen-of-hungary"
+    },
+    {
+      "entry": "ws-legenda-emerici"
     }
   ],
   "review": {
@@ -64,5 +87,12 @@
     "by": "Claude",
     "on": "2026-12-03",
     "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
-  }
+  },
+  "change_notes": [
+    {
+      "on": "2026-12-03",
+      "by": "Claude",
+      "note": "Added the Legend of Saint Emeric (c3)."
+    }
+  ]
 }

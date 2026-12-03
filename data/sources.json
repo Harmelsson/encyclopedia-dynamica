@@ -907,6 +907,74 @@
         "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
         "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
       }
+    },
+    {
+      "id": "legenda-maior-stephani",
+      "type": "primary text",
+      "reference": "Legenda maior sancti Stephani regis (the Greater Legend of Saint Stephen the King), anonymous. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 139–153, printed from a twelfth-century parchment manuscript of the abbey of Heiligenkreuz (St. Crucis) in Austria.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "later",
+      "distance_note": "The surviving copy used by the edition is of the twelfth century. The text does not name its author or year in the parts read.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "legenda-minor-stephani",
+      "type": "primary text",
+      "reference": "Legenda minor sancti Stephani regis (the Lesser Legend of Saint Stephen the King), anonymous. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 154–162, printed from the same twelfth-century Heiligenkreuz manuscript.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "later",
+      "distance_note": "The author says he writes Stephen's life “as we received it by faithful and true report of that time” (Endlicher ed., p. 154). It tells of events after Stephen's death, so it was written later; no year is given in the parts read.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "maurus-vita-zoerardi",
+      "type": "primary text",
+      "reference": "Maurus, bishop, Vita sanctorum Zoerardi seu Andreae confessoris et Benedicti martyris, eremitarum (Life of Saints Zoerard, or Andrew, confessor, and Benedict, martyr, hermits). Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 134–138, printed from Surius's collection of saints' lives, under 1 May.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "Maurus says he saw Zoerard as a schoolboy and heard the rest from Zoerard's disciple Benedict and from Abbot Philip; he wrote when he was “now bishop” (Endlicher ed., pp. 134–136).",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened. Endlicher prints it from a printed collection of the 1500s (Surius), not from a manuscript.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "legenda-emerici",
+      "type": "primary text",
+      "reference": "Legenda sancti Emerici ducis (Legend of Saint Emeric the Duke), anonymous. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 193–204, printed from a fifteenth-century manuscript of the Palatine library in Vienna.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "later",
+      "distance_note": "The legend tells of the raising of Emeric's body under King Ladislaus, so it was written after that; the edition's manuscript is of the fifteenth century.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
     }
   ]
 }

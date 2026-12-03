@@ -185,6 +185,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c11",
+      "kind": "evidence",
+      "text": "The Greater Legend of Stephen, which shares many sentences word for word with Hartvic, says instead that Stephen was crowned “in the fifth year after his father's death”, after apostolic letters arrived, and has no story of a Polish crown.",
+      "sources": [
+        {
+          "id": "legenda-maior-stephani",
+          "locator": "Endlicher ed., p. 145"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "dating_methods": [
@@ -218,6 +235,14 @@
         "c10"
       ],
       "what_differs": "Who gave Stephen his crown. Hartvic and the Hungarian-Polish Chronicle say the pope sent it after an angel's warning; Thietmar says Stephen received crown and blessing by the emperor's favour and urging. The two may describe different parts of one event, but neither text mentions the other's part."
+    },
+    {
+      "id": "x2",
+      "claims": [
+        "c3",
+        "c11"
+      ],
+      "what_differs": "Fourth year (Hartvic) or fifth year (Greater Legend) after Géza's death; and whether the crown was one made for the Polish duke."
     }
   ],
   "open_questions": [
@@ -228,7 +253,7 @@
       "text": "Was there ever a crown made for the Polish duke? Hartvic's story is written about a century later."
     },
     {
-      "text": "Hartvic copies whole sentences that also appear in other Lives of Stephen in the same edition. Which text came first?"
+      "text": "Hartvic shares whole sentences with the Greater Legend of Stephen in the same edition. Which text came first?"
     }
   ],
   "links": [
@@ -255,6 +280,9 @@
     },
     {
       "entry": "ws-pozsony-annals"
+    },
+    {
+      "entry": "ws-legenda-maior-stephen"
     }
   ],
   "review": {
@@ -262,5 +290,12 @@
     "by": "Claude",
     "on": "2026-12-03",
     "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
-  }
+  },
+  "change_notes": [
+    {
+      "on": "2026-12-03",
+      "by": "Claude",
+      "note": "Added the Greater Legend's different account (c11, x2)."
+    }
+  ]
 }

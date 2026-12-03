@@ -1,0 +1,68 @@
+{
+  "id": "maurus",
+  "title": "Maurus, bishop and writer",
+  "kind": "person",
+  "aliases": [
+    "Bishop Maurus",
+    "Maurus"
+  ],
+  "fact_summary": "A bishop who wrote the life of the hermits Zoerard and Benedict. The Pozsony annals note that a Maurus became bishop, in a note Claude pairs with 1036.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "He writes: “I, Maurus, by God's mercy now bishop, but then a schoolboy, saw the good man.”",
+      "sources": [
+        {
+          "id": "maurus-vita-zoerardi",
+          "locator": "Endlicher ed., p. 134"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The Pozsony annals note “Maurus became bishop” (Maurus episcopus est effectus), in a block Claude pairs with 1036.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The years and events are printed in separate columns in the scan; the pairing is Claude's.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Was he bishop of Pécs, as the edition's heading says? His own text does not name his see."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-maurus-zoerard"
+    },
+    {
+      "entry": "ws-pozsony-annals"
+    },
+    {
+      "concept": "zoerard-and-benedict"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}
