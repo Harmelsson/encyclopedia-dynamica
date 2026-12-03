@@ -1,0 +1,107 @@
+{
+  "id": "ws-kezmarok-1269",
+  "title": "Kežmarok's guests pay twenty marks a year, 1269",
+  "short_title": "Kežmarok, 1269",
+  "layer": "written source",
+  "fact_summary": "In 1269 Béla IV gave the guests of Kasmark in Spiš a liberty: their elected mayor judged all cases except theft, tithes, blood and coin, and they paid the king twenty marks a year, “as our other guests, the Saxons, are used to pay”.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1269,
+    "to": 1269,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 2,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Béla grants the request “of our guests of Kasmark in Scepis” that they elect a mayor by common will, who decides all their cases except those of theft, tithes, blood and coin, which the king's judge decides; the mayor has a third of the fines from those, the king's judge two thirds.",
+      "sources": [
+        {
+          "id": "kezmarok-1269",
+          "locator": "Endlicher ed., p. 517–518"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "For rent or land-tax they pay the king twenty marks a year, two thirds in silver and a third in deniers, “as our other guests, the Saxons, are used to pay”, half at the feast of St George and half at the feast of St Michael.",
+      "sources": [
+        {
+          "id": "kezmarok-1269",
+          "locator": "Endlicher ed., p. 518"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "They have a free market as usual, pay tithes in sheaves “after the manner of the other Saxons”, and keep their church with its graveyard. Given by Master Demetrius, provost of Alba and vice-chancellor, in 1269, the thirty-fourth year of the reign.",
+      "sources": [
+        {
+          "id": "kezmarok-1269",
+          "locator": "Endlicher ed., p. 518"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: it gives the year 1269 and the thirty-fourth year of the reign.",
+      "sources": [
+        {
+          "id": "kezmarok-1269",
+          "locator": "Endlicher ed., p. 518"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "entry": "ws-spis-saxons-1271"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

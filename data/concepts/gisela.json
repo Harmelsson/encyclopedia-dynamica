@@ -41,6 +41,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "In 1230 German guests at Szatmárnémeti told Andrew II that they had come to Hungary “in the fidelity of the lady Queen Kejsle”. The charter does not say which queen this was.",
+      "sources": [
+        {
+          "id": "szatmar-germans-1230",
+          "locator": "Endlicher ed., p. 426–427"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. Whether Kejsle is the same queen as Gisla is not stated in the charter.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
@@ -57,6 +74,9 @@
     },
     {
       "entry": "ws-thietmar-stephen"
+    },
+    {
+      "entry": "ws-szatmar-germans-1230"
     }
   ],
   "review": {

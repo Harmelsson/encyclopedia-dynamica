@@ -1,0 +1,132 @@
+{
+  "id": "ws-pest-toll-1255",
+  "title": "The market toll of Pest given to the nuns of the Isle of Hares, 1255",
+  "short_title": "Pest market toll, 1255",
+  "layer": "written source",
+  "fact_summary": "In July 1255 Béla IV gave the toll of the markets of the castle of Pest to the nuns of St Mary on the Isle of Hares, and set out what every cart of cloth, grain, salt, wine, hides or fish was to pay, so that there would be no quarrels.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1255,
+    "to": 1255,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 2,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Béla gives “the toll of the market, both the solemn and the daily, in the castle of Pest”, which used to come to the king, “to the monastery of St Mary of the Isle of Hares (de insula leporum)” for the keep of the sisters serving God there.",
+      "sources": [
+        {
+          "id": "pest-toll-1255",
+          "locator": "Endlicher ed., p. 493"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "On a cart of cloth the toll-takers go to the merchant's lodging, value the cloth, and take one pondus for every five marks' worth; a cart of grain entering the gate pays two deniers.",
+      "sources": [
+        {
+          "id": "pest-toll-1255",
+          "locator": "Endlicher ed., p. 494"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "The people of Esztergom, of Alba and “in short all who come to the market to trade” pay toll on their goods, except the king's smiths of Esztergom who worked at home on the new coin.",
+      "sources": [
+        {
+          "id": "pest-toll-1255",
+          "locator": "Endlicher ed., p. 495"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Every cart of wood entering the castle leaves one log at the gate. Given by Master Smaragdus, chancellor and bishop-elect of Alba, on the eighth day before the Kalends of August (25 July, Claude's reckoning) 1255, in the twentieth year of the reign.",
+      "sources": [
+        {
+          "id": "pest-toll-1255",
+          "locator": "Endlicher ed., p. 496"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: it gives the eighth day before the Kalends of August 1255 and the twentieth year of the reign.",
+      "sources": [
+        {
+          "id": "pest-toll-1255",
+          "locator": "Endlicher ed., p. 496"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Is the “castle of Pest” of this charter the same place as the town on the castle hill later called Buda? The charter does not say."
+    }
+  ],
+  "links": [
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "entry": "ws-pest-privilege-1244"
+    },
+    {
+      "entry": "ws-gyor-toll-1255"
+    },
+    {
+      "entry": "ws-buda-fair-1287"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

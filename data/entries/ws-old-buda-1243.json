@@ -1,0 +1,119 @@
+{
+  "id": "ws-old-buda-1243",
+  "title": "Old Buda handed back to its provost, 1243",
+  "short_title": "Old Buda, 1243",
+  "layer": "written source",
+  "fact_summary": "In July 1243 Béla IV ruled in a dispute between Master Thomas, provost of Buda, and the citizens of Old Buda, who had denied him his rights of justice. The king gave the provost back all jurisdiction over the town and cancelled any charters the citizens held against it.",
+  "place": {
+    "lon": 18.41,
+    "lat": 47.19,
+    "precision": "approximate",
+    "role": "issued at",
+    "label": "Székesfehérvár (Alba)",
+    "note": "Pinned by Claude at Székesfehérvár, because the ruling is “given Albe” and Alba is the usual Latin name of Székesfehérvár in these documents. Alba could also stand for another town of that name, such as Gyulafehérvár in Transylvania; the text does not say which."
+  },
+  "time": {
+    "from": 1243,
+    "to": 1243,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 2,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Béla says Master Thomas, provost of Buda, had brought the citizens “of Old Buda” (de ueteri Buda) to court because they denied him the jurisdiction owed to him, the judgment of the town and other rights. Having heard both sides, and since old charters and long possession showed the church of Buda had held them, the king restored to the provost all jurisdiction over the town.",
+      "sources": [
+        {
+          "id": "old-buda-1243",
+          "locator": "Endlicher ed., p. 458"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The provost appoints the judge, who decides all cases. The citizens may present six trustworthy men who, if the provost accepts them, sit with his judge only in cases of blood or the loss of all goods, and receive a third of those fines as payment.",
+      "sources": [
+        {
+          "id": "old-buda-1243",
+          "locator": "Endlicher ed., p. 458–459"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Any charter the citizens held from before that seemed to go against this is cancelled. “Given Albe” on the third day before the Nones of July (5 July, Claude's reckoning) 1243, in the eighth year of the reign.",
+      "sources": [
+        {
+          "id": "old-buda-1243",
+          "locator": "Endlicher ed., p. 459"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: given “Albe” on the third day before the Nones of July 1243, in the eighth year of the reign.",
+      "sources": [
+        {
+          "id": "old-buda-1243",
+          "locator": "Endlicher ed., p. 459"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "How did Old Buda relate to the new town on the castle hill of Buda, and to Pest? This ruling names only Old Buda and the church of Buda."
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "entry": "ws-pest-privilege-1244"
+    },
+    {
+      "entry": "ws-buda-fair-1287"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

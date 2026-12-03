@@ -1,0 +1,85 @@
+{
+  "id": "stephen-v",
+  "title": "Stephen V, son of Béla IV",
+  "kind": "person",
+  "aliases": [
+    "Stephen V"
+  ],
+  "fact_summary": "Béla IV's son, who says the kingdom came to him by succession when his father died. His charters of 1271 count that year as the second of his reign. His son Ladislaus later called him “Stephen our father”.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "In his charter for the Saxons of Spiš he says that “by the passing of the lord Béla, illustrious king of Hungary, our dearest father, the government of the kingdom came to us by right of succession”.",
+      "sources": [
+        {
+          "id": "spis-saxons-1271",
+          "locator": "Endlicher ed., p. 522"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "His charters for Spiš (24 November 1271) and Győr (1271) both call 1271 “the second year of our reign”.",
+      "sources": [
+        {
+          "id": "spis-saxons-1271",
+          "locator": "Endlicher ed., p. 525"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "In 1277 King Ladislaus names “Béla our grandfather and Stephen our father” as the kings who gave Sopron its liberties.",
+      "sources": [
+        {
+          "id": "sopron-1277",
+          "locator": "Endlicher ed., p. 545"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-spis-saxons-1271"
+    },
+    {
+      "entry": "ws-gyor-1271"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "ladislaus-1270s"
+    },
+    {
+      "concept": "arpad-dynasty"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

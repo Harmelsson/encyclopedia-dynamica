@@ -1,0 +1,174 @@
+{
+  "id": "hospites",
+  "title": "Guests (hospites): settlers with charters",
+  "kind": "concept",
+  "aliases": [
+    "hospites"
+  ],
+  "fact_summary": "Royal charters of the 1200s call the settlers of many Hungarian towns and villages the king's “guests” (hospites). The charters read here give them, in varying mixes, the right to elect their own mayor or judge, freedom from the local count's court and from tolls, set yearly payments, and a fixed military duty. Several cite older liberties as models: “the manner of the Saxons”, Petrinja, Schelmicz-banya, and above all the citizens of Alba.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Andrew II's charter of 1230 is for German settlers at Szatmárnémeti who said they had come to Hungary “in the fidelity of Queen Kejsle”; their mayor serves in the army “after the manner of the Saxons”.",
+      "sources": [
+        {
+          "id": "szatmar-germans-1230",
+          "locator": "Endlicher ed., p. 426–427"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Béla IV calls Zombathely in the county of Pozsony “most suitable for gathering guests”, lets free people come from anywhere to live there, and rules that its guests pay toll “under the same law as the citizens of Alba”.",
+      "sources": [
+        {
+          "id": "trnava-1238",
+          "locator": "Endlicher ed., p. 445–446"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Béla IV founded a free town on the hill of Grech at Zagreb in 1242 “to call guests there, and to fortify that part of the kingdom for the security of the border”.",
+      "sources": [
+        {
+          "id": "zagreb-gradec-1242",
+          "locator": "Endlicher ed., p. 452"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Stephen V moved the guests of Győr into the castle “in the same liberty that our citizens and guests of Alba enjoy”.",
+      "sources": [
+        {
+          "id": "gyor-1271",
+          "locator": "Endlicher ed., p. 526"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Ladislaus's charter for Sopron (1277) has the elected mayor judge all cases “after the manner of the citizens of Alba and of the other guests in our kingdom”.",
+      "sources": [
+        {
+          "id": "sopron-1277",
+          "locator": "Endlicher ed., p. 546"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Béla IV's renewal of the liberties of Pest (1244) lets the guests elect their own mayor and priest and frees them from tolls.",
+      "sources": [
+        {
+          "id": "pest-privilege-1244",
+          "locator": "Endlicher ed., p. 467"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "What did the liberty of the citizens of Alba say? Several charters point to it, but its own text is not among the documents read."
+    },
+    {
+      "text": "Where did the guests come from? Some charters call them Saxons or Germans, one speaks of Latin guests, and many do not say."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-szatmar-germans-1230"
+    },
+    {
+      "entry": "ws-trnava-1238"
+    },
+    {
+      "entry": "ws-karako-1238"
+    },
+    {
+      "entry": "ws-zagreb-gradec-1242"
+    },
+    {
+      "entry": "ws-samobor-1242"
+    },
+    {
+      "entry": "ws-banska-bystrica-1255"
+    },
+    {
+      "entry": "ws-kezmarok-1269"
+    },
+    {
+      "entry": "ws-spis-saxons-1271"
+    },
+    {
+      "entry": "ws-gyor-1271"
+    },
+    {
+      "entry": "ws-komarom-1277"
+    },
+    {
+      "entry": "ws-sopron-1277"
+    },
+    {
+      "entry": "ws-pozsony-1291"
+    },
+    {
+      "entry": "ws-pest-privilege-1244"
+    },
+    {
+      "entry": "ws-andreanum-1224"
+    },
+    {
+      "concept": "transylvanian-saxons"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

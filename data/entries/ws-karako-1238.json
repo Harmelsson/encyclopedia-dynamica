@@ -1,0 +1,132 @@
+{
+  "id": "ws-karako-1238",
+  "title": "The Saxons of Karako and Chrapundorf, 1238",
+  "short_title": "Karako Saxons, 1238",
+  "layer": "written source",
+  "fact_summary": "In February 1238 Béla IV gave the Saxon guests of two villages, Karako and Chrapundorf, the right to choose their own mayor. The voivode was to judge only cases between them and outsiders, and they owed the king four armoured knights.",
+  "place": {
+    "precision": "unknown",
+    "label": "Given “in the village of the Saxons of Erkud”, a place Claude has not identified"
+  },
+  "time": {
+    "from": 1238,
+    "to": 1238,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 2,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Béla grants “to our guests, the Saxons of the villages of Karako and Chrapundorf” that they may set over themselves as mayor whomever they choose by common consent. When both parties to a case are from among them, only the mayor judges, by their own custom; when one party is an outsider, “the voivode shall examine and decide”, and the voivode's deputy may not judge them.",
+      "sources": [
+        {
+          "id": "karako-1238",
+          "locator": "Endlicher ed., p. 447"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "No voivode may lodge on them by force. They are to serve under the king's banner with four well-armed knights in mail, on covered horses, with two tents, and are not to be put in the company of the barons.",
+      "sources": [
+        {
+          "id": "karako-1238",
+          "locator": "Endlicher ed., p. 447–448"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "They keep the land their forebears held from earlier kings, within the old bounds, and pay no toll on the wine from their own vineyards inside those bounds.",
+      "sources": [
+        {
+          "id": "karako-1238",
+          "locator": "Endlicher ed., p. 448"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "“Given in the village of the Saxons of Erkud” in 1238, on the second day before the Ides of February (12 February, Claude's reckoning), in the third year of the reign.",
+      "sources": [
+        {
+          "id": "karako-1238",
+          "locator": "Endlicher ed., p. 448"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: given “in the village of the Saxons of Erkud” on the second day before the Ides of February 1238, in the third year of the reign.",
+      "sources": [
+        {
+          "id": "karako-1238",
+          "locator": "Endlicher ed., p. 448"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Where were Karako, Chrapundorf and Erkud? The charter does not say. Its mention of a voivode, and its survival in a copy by the chapter of Alba, may point to Transylvania, but the text names no province."
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "transylvanian-saxons"
+    },
+    {
+      "entry": "ws-andreanum-1224"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

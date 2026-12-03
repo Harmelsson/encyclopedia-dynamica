@@ -1,0 +1,124 @@
+{
+  "id": "ws-buda-fair-1287",
+  "title": "A yearly fair for the citizens of Buda, 1287",
+  "short_title": "Buda fair, 1287",
+  "layer": "written source",
+  "fact_summary": "In 1287 King Ladislaus gave the citizens of Buda a yearly fair of sixteen days around the dedication feast of the church of St John the Evangelist, free of toll and outside the jurisdiction of the palatine and all barons.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1287,
+    "to": 1287,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 2,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "After a long and ornate preamble about kings and justice (comparing the king to the one prince of the bees), Ladislaus grants “our citizens of Buda” a fair lasting eight days before the feast of the dedication of the church of St John the Evangelist, held on the Sunday after the Nativity of the Virgin, and eight days after it.",
+      "sources": [
+        {
+          "id": "buda-fair-1287",
+          "locator": "Endlicher ed., p. 603–604"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The fair is free of the jurisdiction of the palatine, of all magnates and barons, “and especially of the master of the treasury and the judge of our court”, and is reserved to the judge of “our castle of Buda” alone.",
+      "sources": [
+        {
+          "id": "buda-fair-1287",
+          "locator": "Endlicher ed., p. 604"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Everyone coming to it, by land or water, through the town of Pest or from any region, is free of toll while trading in the fair ground.",
+      "sources": [
+        {
+          "id": "buda-fair-1287",
+          "locator": "Endlicher ed., p. 604"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Given by Master Theodore, provost of Szeben and bishop-elect of Alba, vice-chancellor, in 1287, on the ninth day before the Kalends of July (23 June, Claude's reckoning), in the fifteenth indiction and the sixteenth year of the reign.",
+      "sources": [
+        {
+          "id": "buda-fair-1287",
+          "locator": "Endlicher ed., p. 604–605"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: it gives the ninth day before the Kalends of July 1287, the fifteenth indiction and the sixteenth year of the reign.",
+      "sources": [
+        {
+          "id": "buda-fair-1287",
+          "locator": "Endlicher ed., p. 605"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "concept": "ladislaus-1270s"
+    },
+    {
+      "entry": "ws-old-buda-1243"
+    },
+    {
+      "entry": "ws-pest-toll-1255"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "ws-venice-peace-1244",
+  "title": "Béla IV leaves Zadar to Venice, 1244",
+  "short_title": "Peace with Venice, 1244",
+  "layer": "written source",
+  "fact_summary": "In June 1244 Béla IV swore to envoys of Doge Jacopo Tiepolo a perpetual peace with Venice: Venice was to keep the city of Zadar, and the king was to move the people of Zadar who had left the city, and were under his rule, away from the coast within four months.",
+  "place": {
+    "precision": "unknown",
+    "label": "Given “in the camp beside the castle of Galas”, a place Claude has not identified"
+  },
+  "time": {
+    "from": 1244,
+    "to": 1244,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 3,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Béla says he swore, touching the holy things, to “Stephen Iustinianus and Peter Dandulus”, envoys of “our dear friend Jacobus Theopulus, illustrious doge of the Venetians”, to keep the articles written below.",
+      "sources": [
+        {
+          "id": "venice-peace-1244",
+          "locator": "Endlicher ed., p. 464"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "He will keep a true and perpetual peace with the doge, and “we will allow the said doge and the Venetians to hold the city of Iadra (Zadar) with its appurtenances, as the citizens of Iadra held it”, and will never meddle in it.",
+      "sources": [
+        {
+          "id": "venice-peace-1244",
+          "locator": "Endlicher ed., p. 464–465"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "He will forbid his subjects, “and especially the Cacheti and all the people of Iadra who left the city and are under our rule”, to harm the Venetians, and within four months will settle those people further from the sea, away from the districts of Zadar and Nin (Nonensi).",
+      "sources": [
+        {
+          "id": "venice-peace-1244",
+          "locator": "Endlicher ed., p. 465"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "He will make no pact against the doge or the commune of Venice, nor let their enemies cross his land, and when asked will give help against their enemies, “above all along the coast”, if he can do so with the good of his kingdom.",
+      "sources": [
+        {
+          "id": "venice-peace-1244",
+          "locator": "Endlicher ed., p. 465"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "“Given in the camp beside the castle of Galas” in 1244, on the second day before the Kalends of July (30 June, Claude's reckoning).",
+      "sources": [
+        {
+          "id": "venice-peace-1244",
+          "locator": "Endlicher ed., p. 466"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: given “in the camp beside the castle of Galas” on the second day before the Kalends of July 1244.",
+      "sources": [
+        {
+          "id": "venice-peace-1244",
+          "locator": "Endlicher ed., p. 466"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Who were the “Cacheti” named beside the exiles of Zadar? The treaty does not explain the name."
+    },
+    {
+      "text": "Where was the castle of Galas? The treaty does not say."
+    }
+  ],
+  "links": [
+    {
+      "concept": "venice"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "entry": "ws-rogerius-sajo"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

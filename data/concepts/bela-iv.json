@@ -145,6 +145,52 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c9",
+      "kind": "evidence",
+      "text": "His charters count 1238 as the third year of his reign, 1242 and 1243 as the eighth, 1255 as the twentieth and 1269 as the thirty-fourth.",
+      "sources": [
+        {
+          "id": "trnava-1238",
+          "locator": "Endlicher ed., p. 447"
+        },
+        {
+          "id": "zagreb-gradec-1242",
+          "locator": "Endlicher ed., p. 455"
+        },
+        {
+          "id": "pest-toll-1255",
+          "locator": "Endlicher ed., p. 496"
+        },
+        {
+          "id": "kezmarok-1269",
+          "locator": "Endlicher ed., p. 518"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c10",
+      "kind": "evidence",
+      "text": "His son Stephen V says the kingdom came to him “by the passing of the lord Béla, illustrious king of Hungary, our dearest father”.",
+      "sources": [
+        {
+          "id": "spis-saxons-1271",
+          "locator": "Endlicher ed., p. 522"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
@@ -182,6 +228,45 @@
     },
     {
       "entry": "ws-jews-privilege-1251"
+    },
+    {
+      "entry": "ws-trnava-1238"
+    },
+    {
+      "entry": "ws-karako-1238"
+    },
+    {
+      "entry": "ws-zagreb-gradec-1242"
+    },
+    {
+      "entry": "ws-samobor-1242"
+    },
+    {
+      "entry": "ws-old-buda-1243"
+    },
+    {
+      "entry": "ws-venice-peace-1244"
+    },
+    {
+      "entry": "ws-banska-bystrica-1255"
+    },
+    {
+      "entry": "ws-gyor-toll-1255"
+    },
+    {
+      "entry": "ws-pest-toll-1255"
+    },
+    {
+      "entry": "ws-kezmarok-1269"
+    },
+    {
+      "concept": "stephen-v"
+    },
+    {
+      "concept": "venice"
+    },
+    {
+      "concept": "hospites"
     }
   ],
   "review": {

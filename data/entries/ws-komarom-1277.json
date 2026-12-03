@@ -1,0 +1,125 @@
+{
+  "id": "ws-komarom-1277",
+  "title": "Ban Thomas's liberty for the guests of Komárom, 1277",
+  "short_title": "Komárom, 1277",
+  "layer": "written source",
+  "fact_summary": "In 1277 Thomas, ban and count of Pozsony, Nitra and Komárom, freed the guests of Komárom from his castellan's court: they were to be judged by him or by the mayor they elected, pay half a ferto a year for each house plot, and pass freely on the waters.",
+  "place": {
+    "lon": 18.126,
+    "lat": 47.758,
+    "precision": "approximate",
+    "role": "issued at",
+    "label": "Komárom (Kamarum)",
+    "note": "Pinned by Claude at the old town of Komárom on the north bank of the Danube (today Komárno in Slovakia), because the charter is “given in Kamarum”. Which bank is meant is Claude's assumption; the text does not say."
+  },
+  "time": {
+    "from": 1277,
+    "to": 1277,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 2,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "“Thomas, ban, count of Pozsony, Nitra and Kamarum” grants to “our guests of Kamarun, gathered or to be gathered” that they are wholly free of the judgment of his castellan and of the court-count of Komárom; he will judge their cases himself, or the mayor they have elected.",
+      "sources": [
+        {
+          "id": "komarom-1277",
+          "locator": "Endlicher ed., p. 543–544"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "For a whole house plot they pay half a ferto a year, part at the octave of St George and part at the octave of St Michael. Those without heirs may leave their goods to whomever they wish.",
+      "sources": [
+        {
+          "id": "komarom-1277",
+          "locator": "Endlicher ed., p. 544"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "They may mow hay for reed beyond the Vág, and have free and safe passage on the waters wherever they wish.",
+      "sources": [
+        {
+          "id": "komarom-1277",
+          "locator": "Endlicher ed., p. 544"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "“Given in Kamarum, on the Thursday next after the quindene of Easter”, 1277.",
+      "sources": [
+        {
+          "id": "komarom-1277",
+          "locator": "Endlicher ed., p. 544"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: given “in Kamarum” on the Thursday after the quindene of Easter 1277.",
+      "sources": [
+        {
+          "id": "komarom-1277",
+          "locator": "Endlicher ed., p. 544"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "entry": "ws-gyor-1271"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

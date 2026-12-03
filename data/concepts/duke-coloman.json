@@ -5,7 +5,7 @@
   "aliases": [
     "Duke Coloman"
   ],
-  "fact_summary": "The younger brother of King Béla IV, who according to Master Roger fought hardest of all at the Sajó and then fled across the Danube.",
+  "fact_summary": "The younger brother of King Béla IV, who according to Master Roger fought hardest of all at the Sajó and then fled across the Danube. A charter of 1242 calls him king, and Béla's late brother.",
   "claims": [
     {
       "id": "c1",
@@ -57,6 +57,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "In 1242 Béla IV confirms a liberty for the guests of Samobor given by “Coloman, king of pious memory, our late dearest brother”.",
+      "sources": [
+        {
+          "id": "samobor-1242",
+          "locator": "Endlicher ed., p. 456"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "links": [
@@ -68,6 +85,9 @@
     },
     {
       "concept": "battle-on-the-sajo"
+    },
+    {
+      "entry": "ws-samobor-1242"
     }
   ],
   "review": {
@@ -75,5 +95,15 @@
     "by": "Claude",
     "on": "2026-12-03",
     "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
-  }
+  },
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c4"
+      ],
+      "what_differs": "His title. Master Roger calls him Duke Coloman; Béla IV's charter of 1242 calls him king, and by then he was dead. Neither text explains the other's title."
+    }
+  ]
 }

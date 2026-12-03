@@ -1,0 +1,141 @@
+{
+  "id": "ladislaus-1270s",
+  "title": "Ladislaus, son of Stephen V (the edition's Ladislaus III)",
+  "kind": "person",
+  "aliases": [
+    "Ladislaus III"
+  ],
+  "fact_summary": "King of Hungary after his father Stephen V; the 1849 edition numbers him Ladislaus III. His charters count 1277 as the sixth year of his reign and 1287–1288 as the sixteenth. He issued the laws on the Cumans in 1279, said the king of Bohemia had seized castles in his childhood, and in 1288 said he had repented of his past wrongs at Esztergom.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "In 1277 he calls Béla IV “our grandfather” and Stephen “our father”.",
+      "sources": [
+        {
+          "id": "sopron-1277",
+          "locator": "Endlicher ed., p. 545"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "He says the king of the Bohemians, “the chief enemy of our kingdom”, wasted the kingdom and seized many castles “in our tender age”, and that he travelled “to the lord Rudolf, king of the Romans, for the reform of the state of our kingdom”.",
+      "sources": [
+        {
+          "id": "sopron-1277",
+          "locator": "Endlicher ed., p. 545–546"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "In March 1288 he speaks of the time “when lately at Esztergom we came to our senses about our past transgressions”.",
+      "sources": [
+        {
+          "id": "esztergom-toll-1288",
+          "locator": "Endlicher ed., p. 605"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "His charters call 1277 the sixth year of his reign, and June 1287 and March 1288 the sixteenth.",
+      "sources": [
+        {
+          "id": "sopron-1277",
+          "locator": "Endlicher ed., p. 548"
+        },
+        {
+          "id": "buda-fair-1287",
+          "locator": "Endlicher ed., p. 605"
+        },
+        {
+          "id": "esztergom-toll-1288",
+          "locator": "Endlicher ed., p. 609"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "In 1291 Andrew III calls him “the lord King Ladislaus, our cousin” (fratrem nostrum patruelem) and recalls the war between him and the king of Bohemia.",
+      "sources": [
+        {
+          "id": "pozsony-1291",
+          "locator": "Endlicher ed., p. 623"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Is he the King Ladislaus to whom Simon of Kéza dedicated his chronicle? Kézai's text, in the parts read, does not say which Ladislaus."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-sopron-1277"
+    },
+    {
+      "entry": "ws-buda-fair-1287"
+    },
+    {
+      "entry": "ws-esztergom-toll-1288"
+    },
+    {
+      "entry": "ws-cuman-laws-1279"
+    },
+    {
+      "entry": "ws-pozsony-1291"
+    },
+    {
+      "concept": "stephen-v"
+    },
+    {
+      "concept": "cumans"
+    },
+    {
+      "concept": "andrew-iii"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

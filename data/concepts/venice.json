@@ -1,0 +1,63 @@
+{
+  "id": "venice",
+  "title": "Venice",
+  "kind": "region",
+  "aliases": [
+    "Venice",
+    "Venetians"
+  ],
+  "fact_summary": "The city republic at the head of the Adriatic. In 1244 Béla IV swore perpetual peace with its doge and left it the city of Zadar; in 1288 merchants from Venice are named among those who paid the toll of Esztergom.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "In 1244 Béla IV swore to the envoys of Doge Jacopo Tiepolo (“Jacobus Theopulus”) to let the doge and the Venetians “hold the city of Iadra with its appurtenances, as the citizens of Iadra held it”.",
+      "sources": [
+        {
+          "id": "venice-peace-1244",
+          "locator": "Endlicher ed., p. 464–465"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "A ruling of 1288 names merchants “from beyond the Rhine or from France, or coming from Venice” among those who paid the toll of Esztergom on all their goods.",
+      "sources": [
+        {
+          "id": "esztergom-toll-1288",
+          "locator": "Endlicher ed., p. 607"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-venice-peace-1244"
+    },
+    {
+      "entry": "ws-esztergom-toll-1288"
+    },
+    {
+      "concept": "bela-iv"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

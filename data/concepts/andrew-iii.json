@@ -41,6 +41,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "His charter for Pozsony of 2 December 1291 calls that year the second of his reign and calls King Ladislaus “our cousin”.",
+      "sources": [
+        {
+          "id": "pozsony-1291",
+          "locator": "Endlicher ed., p. 623–627"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "links": [
@@ -49,6 +66,12 @@
     },
     {
       "concept": "arpad-dynasty"
+    },
+    {
+      "entry": "ws-pozsony-1291"
+    },
+    {
+      "concept": "ladislaus-1270s"
     }
   ],
   "review": {
