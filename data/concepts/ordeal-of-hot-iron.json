@@ -1,0 +1,62 @@
+{
+  "id": "ordeal-of-hot-iron",
+  "title": "The ordeal of the hot iron",
+  "kind": "method",
+  "aliases": [
+    "hot iron",
+    "ordeal"
+  ],
+  "fact_summary": "A way of deciding lawsuits: the accused carried a red-hot iron, and the result was recorded as “justified” or “burned”. The record book of Várad lists many such cases from 1201–1235.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The Várad records describe accused people sent “to Várad for the examination of the hot iron” (ad examen ferri candentis), and record the outcome as “justified” (iustificatus) or “burned” (combustus).",
+      "sources": [
+        {
+          "id": "regestrum-varad",
+          "locator": "Endlicher ed., p. 640–641"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "A substitute could carry the iron: an old woman accused of poisoning was allowed to have her son carry it for her.",
+      "sources": [
+        {
+          "id": "regestrum-varad",
+          "locator": "Endlicher ed., p. 640–641"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "How was “burned” or “justified” decided, for example by looking at the wound after some days? The entries read do not say."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-regestrum-varad"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

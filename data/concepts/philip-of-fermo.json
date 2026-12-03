@@ -1,0 +1,60 @@
+{
+  "id": "philip-of-fermo",
+  "title": "Philip, bishop of Fermo, papal legate",
+  "kind": "person",
+  "aliases": [
+    "Philip of Fermo",
+    "legate Philip"
+  ],
+  "fact_summary": "The pope's legate in Hungary in 1279, who pressed for the Cuman laws and held the synod of Buda.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The Cuman laws of 1279 name him “Philip, by the grace of God bishop of Fermo, legate of the apostolic see”.",
+      "sources": [
+        {
+          "id": "cuman-laws-1279",
+          "locator": "Endlicher ed., p. 555, 559"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The synod of Buda, ending 14 September 1279, was held by him.",
+      "sources": [
+        {
+          "id": "synod-buda-1279",
+          "locator": "Endlicher ed., p. 565–566"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-cuman-laws-1279"
+    },
+    {
+      "entry": "ws-synod-buda-1279"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

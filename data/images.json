@@ -882,6 +882,33 @@
         "height": 843,
         "read_on": "2026-12-03"
       }
+    },
+    {
+      "id": "andrew-ii-gold-seal",
+      "for": [
+        "golden-bull",
+        "andrew-ii",
+        "ws-golden-bull-1222"
+      ],
+      "file": "File:II. András aranybullája.jpg",
+      "kind": "the find itself",
+      "shows": "Both sides of a gold seal of King Andrew II. The front shows the king enthroned with a sceptre and orb, between a star and a crescent, with the legend beginning “+ ANDREAS DEI GRA(TIA) VNGARIE…” and ending “…LODOMERIE Q(UE) REX”. The back reads “SIGILLUM R(EGIS) SECUNDI ANDREE TERCII BELE REGIS FILII” (seal of King Andrew the Second, son of King Béla the Third), around a shield.",
+      "shows_basis": "Claude read both legends in the photograph. The Commons description (in Hungarian) calls the picture “the Golden Bull” of King Andrew II from 1222 and explains that a golden bull is the gold seal that confirmed important royal documents; it does not say which document this seal belongs to or where it is kept, so the link to the decree of 1222 rests on that description alone.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "note": "Claude looked at the picture and read its Commons description page."
+      },
+      "commons": {
+        "page": "https://commons.wikimedia.org/wiki/File:II._Andr%C3%A1s_aranybull%C3%A1ja.jpg",
+        "author": "Unknown author",
+        "credit": "http://mek.oszk.hu/01900/01954/html/index846",
+        "licence": "Public domain",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/71/II._Andr%C3%A1s_aranybull%C3%A1ja.jpg",
+        "width": 800,
+        "height": 579,
+        "read_on": "2026-12-03"
+      }
     }
   ]
 }

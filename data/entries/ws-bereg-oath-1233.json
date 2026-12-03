@@ -1,0 +1,163 @@
+{
+  "id": "ws-bereg-oath-1233",
+  "title": "The oath in the forest of Bereg, 1233: King Andrew II swears to the pope's legate",
+  "short_title": "Bereg oath, 1233",
+  "layer": "written source",
+  "fact_summary": "In August 1233, in a forest called Bereg, King Andrew II swore to the papal legate James that Jews, Saracens and Ismaelites would no longer run the royal chamber, mint or salt, would wear marks to distinguish them from Christians, and could not own Christian slaves.",
+  "place": {
+    "lon": 22.64,
+    "lat": 48.21,
+    "precision": "disputed",
+    "role": "issued at",
+    "label": "The forest of Bereg (rough area)",
+    "note": "Pinned by Claude in the Bereg area near modern Berehove (Beregszász), Ukraine, because the text says the oath was taken “in the forest which is called Bereg”. The exact spot is not given; the pin only shows the region that carried the name, and that identification is Claude's."
+  },
+  "time": {
+    "from": 1233,
+    "to": 1233,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The king swears “to you, lord James, bishop-elect of Palestrina, legate of the apostolic see”, on the gospels, to keep the chapters below and to make his sons and lords swear the same.",
+      "sources": [
+        {
+          "id": "bereg-oath-1233",
+          "locator": "Endlicher ed., p. 436"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Chapter 1: “Jews, Saracens or Ismaelites we will no longer put in charge of our chamber, mint, salt, taxes or any public office.” Chapter 3: “Jews, Saracens or Ismaelites shall from now on be distinguished and set apart from Christians by certain signs.”",
+      "sources": [
+        {
+          "id": "bereg-oath-1233",
+          "locator": "Endlicher ed., p. 436–437"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Chapter 4: they may not buy or keep Christian slaves. Chapter 5: Christians and non-Christians found living together, or married “in any way”, are to lose all their goods and be made slaves of Christians by the king.",
+      "sources": [
+        {
+          "id": "bereg-oath-1233",
+          "locator": "Endlicher ed., p. 437"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Other chapters concern the churches' salt, which they may carry to their churches and be paid for in silver, and promise that no taxes will be laid on clergy against their privileges.",
+      "sources": [
+        {
+          "id": "bereg-oath-1233",
+          "locator": "Endlicher ed., p. 437–441"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The closing line says these things were done in the year 1233, the seventh year of Pope Gregory IX, “on the twelfth day before the end of August” (20 August, Claude's reckoning), in the king's council, “in the forest which is called Bereg”.",
+      "sources": [
+        {
+          "id": "bereg-oath-1233",
+          "locator": "Endlicher ed., p. 442"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "d2",
+      "kind": "evidence",
+      "text": "Endlicher's heading for the document, and the running title on its pages, give the year as 1232.",
+      "sources": [
+        {
+          "id": "bereg-oath-1233",
+          "locator": "Endlicher ed., p. 436–442"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Read in the scan's headings, which are the editor's, not the document's.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "d1",
+        "d2"
+      ],
+      "what_differs": "The year. The document itself says 1233; the editor's heading says 1232."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "What were the “certain signs” that were to set Jews, Saracens and Ismaelites apart? The oath does not describe them."
+    }
+  ],
+  "links": [
+    {
+      "concept": "andrew-ii"
+    },
+    {
+      "concept": "jews-in-hungary"
+    },
+    {
+      "entry": "ws-golden-bull-1222"
+    },
+    {
+      "entry": "ws-jews-privilege-1251"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "andrew-ii",
+  "title": "Andrew II, king of Hungary",
+  "kind": "person",
+  "aliases": [
+    "Andrew II",
+    "Andreas II"
+  ],
+  "fact_summary": "King of Hungary who issued the Golden Bull of 1222, the Saxons' privilege of 1224 and the Bereg oath of 1233. His own documents count his reign differently.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "His decree of 1222 calls itself the seventeenth year of his reign.",
+      "sources": [
+        {
+          "id": "golden-bull-1222",
+          "locator": "Endlicher ed., p. 416–417"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "His privilege for the Saxons calls 1224 the twenty-first year of his reign, and names King Géza as his grandfather and King Béla as his father.",
+      "sources": [
+        {
+          "id": "andreanum-1224",
+          "locator": "Endlicher ed., p. 420–423"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "He calls himself king “of Hungary, Dalmatia, Croatia, Rama, Serbia, Galicia and Lodomeria”.",
+      "sources": [
+        {
+          "id": "golden-bull-1222",
+          "locator": "Endlicher ed., p. 412"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c2"
+      ],
+      "what_differs": "His regnal years: 1222 is the 17th year in one document, while 1224 is the 21st in another."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "In which year did his reign begin? His documents disagree, and no other source has been read."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-golden-bull-1222"
+    },
+    {
+      "entry": "ws-andreanum-1224"
+    },
+    {
+      "entry": "ws-bereg-oath-1233"
+    },
+    {
+      "concept": "bela-iii"
+    },
+    {
+      "concept": "bela-iv"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

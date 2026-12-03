@@ -1,0 +1,136 @@
+{
+  "id": "ws-constitutions-1298",
+  "title": "The assembly at Pest, 1298: prelates and nobles try to restore order",
+  "short_title": "Assembly at Pest, 1298",
+  "layer": "written source",
+  "fact_summary": "In 1298, bishops and the nobles of Hungary, with Saxons and Cumans but without the barons, met at the Franciscan church in Pest. They recognised Andrew III as the kingdom's natural lord and ordered that lands seized by barons be returned, on pain of excommunication.",
+  "place": {
+    "lon": 19.06,
+    "lat": 47.495,
+    "precision": "approximate",
+    "role": "issued at",
+    "label": "Pest, at the church of the Friars Minor",
+    "note": "Pinned by Claude in the old centre of Pest, because the text says the assembly met “at the church of the Friars Minor in Pest”. Where in Pest that church stood is not given; the pin is approximate."
+  },
+  "time": {
+    "from": 1298,
+    "to": 1298,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The bishops, led by John, archbishop of Kalocsa, say that because of the power of the barons the churches, nobles and others had been brought almost to ruin, so King Andrew called a general assembly “of prelates and churchmen and nobles of this kingdom, all barons being excluded”.",
+      "sources": [
+        {
+          "id": "constitutions-1298",
+          "locator": "Endlicher ed., p. 631"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "They met “at the church of the Friars Minor in Pest, in the year of the Lord 1298, on the feast of the blessed Dominic”, “with all the nobles of Hungary, and each of the Saxons and Cumans”.",
+      "sources": [
+        {
+          "id": "constitutions-1298",
+          "locator": "Endlicher ed., p. 631"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Chapter 1: “that we revere the lord Andrew, descended from the royal stock, as the natural lord of the kingdom”. Chapters 2–5: royal and queen's lands, and the rights of churches and nobles, seized unlawfully are to be returned within three months, on pain of excommunication and loss of possessions.",
+      "sources": [
+        {
+          "id": "constitutions-1298",
+          "locator": "Endlicher ed., p. 632–633"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Chapter 34: all prelates, barons and nobles are to meet at Rákos (in Rakus), by the Danube, on the fifteenth day after St George's feast.",
+      "sources": [
+        {
+          "id": "constitutions-1298",
+          "locator": "Endlicher ed., p. 639"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The text gives the year 1298 and the feast of St Dominic as the day of the meeting.",
+      "sources": [
+        {
+          "id": "constitutions-1298",
+          "locator": "Endlicher ed., p. 631"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Was the meeting at Rákos actually held? The constitutions only call it."
+    }
+  ],
+  "links": [
+    {
+      "concept": "andrew-iii"
+    },
+    {
+      "concept": "cumans"
+    },
+    {
+      "concept": "transylvanian-saxons"
+    },
+    {
+      "entry": "ws-pest-privilege-1244"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

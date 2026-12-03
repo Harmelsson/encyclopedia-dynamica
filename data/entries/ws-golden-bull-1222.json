@@ -1,0 +1,185 @@
+{
+  "id": "ws-golden-bull-1222",
+  "title": "The Golden Bull of 1222: King Andrew II's promises to his nobles",
+  "short_title": "Golden Bull, 1222",
+  "layer": "written source",
+  "fact_summary": "In 1222 King Andrew II issued a decree, sealed with gold, restoring “the liberty granted by the holy king” Stephen. It promised a yearly assembly at Székesfehérvár, barred Jews and Ismaelites from running the royal mint, salt and tolls, and gave bishops and nobles the right to resist a king who broke it.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1222,
+    "to": 1222,
+    "precision": "exact"
+  },
+  "min_zoom": 2,
+  "importance": 5,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "It opens: because the liberty of the nobles and others, “established by the holy king Stephen”, had been reduced by the power of some kings, the nobles had often begged for the reform of the kingdom; so the king grants them “the liberty granted by the holy king” and orders other things for reforming the kingdom.",
+      "sources": [
+        {
+          "id": "golden-bull-1222",
+          "locator": "Endlicher ed., p. 412–413"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Chapter 1: every year on the feast of the holy king the court is to be held at Alba (Székesfehérvár); if the king cannot come, the palatine will hear cases in his place, and all the king's servants (servientes) may freely gather there.",
+      "sources": [
+        {
+          "id": "golden-bull-1222",
+          "locator": "Endlicher ed., p. 413"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Chapter 2: neither the king nor his heirs will seize or ruin any servant to please a powerful man, “unless first summoned and convicted by judicial order”.",
+      "sources": [
+        {
+          "id": "golden-bull-1222",
+          "locator": "Endlicher ed., p. 413"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Chapter 24: the chamberlains of the mint, the salt-officers and the toll-collectors are to be nobles of the kingdom; “Ismaelites and Jews may not become” such officers.",
+      "sources": [
+        {
+          "id": "golden-bull-1222",
+          "locator": "Endlicher ed., p. 415"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Chapter 31: the decree is written in seven copies under the king's gold seal, one each for the pope, the Hospitallers, the Templars, the king, the chapters of Esztergom and Kalocsa, and the palatine. If the king or his successors ever go against it, the bishops, lords and nobles “shall have the free right to resist and contradict us and our successors, without any mark of disloyalty”.",
+      "sources": [
+        {
+          "id": "golden-bull-1222",
+          "locator": "Endlicher ed., p. 416"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Andrew II's privilege for the Saxons of Transylvania is dated 1224, “in the twenty-first year of our reign”.",
+      "sources": [
+        {
+          "id": "andreanum-1224",
+          "locator": "Endlicher ed., p. 423"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The decree is dated in the year 1222, given by the hand of Cletus, chancellor, and ends “in the seventeenth year of our reign”.",
+      "sources": [
+        {
+          "id": "golden-bull-1222",
+          "locator": "Endlicher ed., p. 416–417"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "d1",
+        "c6"
+      ],
+      "what_differs": "How Andrew II counted his reign. The Golden Bull calls 1222 his seventeenth year; his privilege for the Saxons calls 1224 his twenty-first. Both cannot be right on the same count; one of the copies may be miscopied."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Was the yearly assembly at Székesfehérvár actually held? The decree only promises it."
+    },
+    {
+      "text": "Who were the “Ismaelites”? The Golden Bull names them beside Jews, but does not explain."
+    }
+  ],
+  "links": [
+    {
+      "concept": "golden-bull"
+    },
+    {
+      "concept": "andrew-ii"
+    },
+    {
+      "concept": "jews-in-hungary"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "entry": "ws-bereg-oath-1233"
+    },
+    {
+      "entry": "ws-andreanum-1224"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}
