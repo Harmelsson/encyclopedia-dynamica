@@ -59,6 +59,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Andrew III's decree of 1291 names “the Transylvanian Saxons who hold estates and behave in the manner of nobles” beside the nobles, as bound to help the king against invaders and free of levies.",
+      "sources": [
+        {
+          "id": "andrew-iii-decree-1291",
+          "locator": "Endlicher ed., p. 617"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
@@ -81,6 +98,9 @@
     },
     {
       "entry": "ws-karako-1238"
+    },
+    {
+      "entry": "ws-andrew-iii-decree-1291"
     }
   ],
   "review": {

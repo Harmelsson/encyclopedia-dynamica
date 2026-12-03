@@ -99,6 +99,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Andrew III's decree of 1291 says Ladislaus “was of tender age, and the Tartars often invaded the kingdom of Hungary”, and orders that “all tolls made in the time of King Ladislaus” be abolished.",
+      "sources": [
+        {
+          "id": "andrew-iii-decree-1291",
+          "locator": "Endlicher ed., p. 616–618"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
@@ -130,6 +147,15 @@
     },
     {
       "concept": "andrew-iii"
+    },
+    {
+      "entry": "ws-andrew-iii-decree-1291"
+    },
+    {
+      "entry": "ws-gelnica-1290"
+    },
+    {
+      "entry": "ws-zagreb-castle-1279"
     }
   ],
   "review": {

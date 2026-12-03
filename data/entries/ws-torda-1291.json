@@ -1,0 +1,115 @@
+{
+  "id": "ws-torda-1291",
+  "title": "Turda's salt-miners lost their charters to the Tartars, 1291",
+  "short_title": "Turda, 1291",
+  "layer": "written source",
+  "fact_summary": "In 1291 Andrew III gave the guests of Thorda (Turda) the same liberty as the guests of Deesakna, Zek and Kolos, because they said the Tartars had burned all their charters in a castle. They could sell salt from the royal salt mines in the eight days before St Martin's day.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1291,
+    "to": 1291,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 2,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The guests of Thorda said that all the documents on their liberty, kept in a castle, had been burned by the Tartars “in the time of the Tartars”, which many barons and nobles confirmed to the king. He gave them “the same liberty that our guests of Deesakna, Zek and Kolos enjoy”.",
+      "sources": [
+        {
+          "id": "torda-1291",
+          "locator": "Endlicher ed., p. 621"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "No voivode or count of Thorda may judge them, only the king or the master of the treasury; their mayor judges them otherwise. They have a toll-free market from Friday afternoon to Saturday evening.",
+      "sources": [
+        {
+          "id": "torda-1291",
+          "locator": "Endlicher ed., p. 621–622"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "For eight days before the feast of St Martin they may work and sell salt “in our salt mines”.",
+      "sources": [
+        {
+          "id": "torda-1291",
+          "locator": "Endlicher ed., p. 622"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: “given in the year of the Lord 1291, in the first year of our reign”.",
+      "sources": [
+        {
+          "id": "torda-1291",
+          "locator": "Endlicher ed., p. 622"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Are Deesakna, Zek and Kolos the salt towns now called Ocna Dejului, Sic and Cluj? The identifications are Claude's; the charter gives only the names."
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "andrew-iii"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "entry": "ws-pest-privilege-1244"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

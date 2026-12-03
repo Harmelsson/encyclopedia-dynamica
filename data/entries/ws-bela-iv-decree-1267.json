@@ -1,0 +1,152 @@
+{
+  "id": "ws-bela-iv-decree-1267",
+  "title": "Béla IV and his sons swear to the nobles' liberties, 1267",
+  "short_title": "Decree of 1267",
+  "layer": "written source",
+  "fact_summary": "In 1267 Béla IV, his son Stephen, junior king and duke of Transylvania, and his son Béla, duke of Slavonia, promised “the nobles of Hungary who are called royal servants” their liberty from St Stephen: no levies on their people, no arrest without trial, no forced service in wars of conquest, and a yearly meeting at Alba with two or three nobles from each county.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1267,
+    "to": 1267,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "It is issued by “Béla, by God's grace king of Hungary, and Stephen, by the same grace junior king of Hungary and duke of Transylvania, and Béla, junior duke of all Slavonia”, at the request of “all the nobles of Hungary who are called royal servants”, to keep them in the liberty “established by the holy king Stephen”.",
+      "sources": [
+        {
+          "id": "bela-iv-decree-1267",
+          "locator": "Endlicher ed., p. 512"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "No levy or exaction of the chamber is to be taken from the nobles' people. No noble is to be seized, imprisoned or harmed in goods or person “because of evil suggestion” without trial before the barons.",
+      "sources": [
+        {
+          "id": "bela-iv-decree-1267",
+          "locator": "Endlicher ed., p. 513"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Nobles may move, with leave, to whichever of the three rulers they choose, without their estates being destroyed. If the kings go to war “to take or win kingdoms”, no noble is to be forced to go, except willingly or for pay.",
+      "sources": [
+        {
+          "id": "bela-iv-decree-1267",
+          "locator": "Endlicher ed., p. 513–514"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Every year on the feast of the holy king one of the three rulers is to come to Alba, and two or three nobles from every county are to meet there, so that all damages and wrongs may be put right in their presence.",
+      "sources": [
+        {
+          "id": "bela-iv-decree-1267",
+          "locator": "Endlicher ed., p. 514"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "If any of the rulers breaks this, “the lord archbishop of Esztergom shall compel him by church censure” to keep it.",
+      "sources": [
+        {
+          "id": "bela-iv-decree-1267",
+          "locator": "Endlicher ed., p. 514"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: “given in the year 1267”.",
+      "sources": [
+        {
+          "id": "bela-iv-decree-1267",
+          "locator": "Endlicher ed., p. 514"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Why could nobles choose between three rulers? The decree takes it for granted that the kingdom had a king, a junior king and a junior duke at once, but does not explain how power was shared."
+    }
+  ],
+  "links": [
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "stephen-v"
+    },
+    {
+      "concept": "assembly-at-alba"
+    },
+    {
+      "entry": "ws-andrew-ii-decree-1231"
+    },
+    {
+      "entry": "ws-andrew-iii-decree-1291"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

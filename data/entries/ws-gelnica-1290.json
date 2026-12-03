@@ -1,0 +1,110 @@
+{
+  "id": "ws-gelnica-1290",
+  "title": "Gelnica's gold, silver and iron mines, 1290",
+  "short_title": "Gelnica, 1290",
+  "layer": "written source",
+  "fact_summary": "In 1290 King Ladislaus confirmed to the citizens of Gylnichbania (Gelnica) the liberties they had under his grandfather Béla and father Stephen, with their gold, silver and iron mines, waters and woods. No other market was allowed inside the town's bounds.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1290,
+    "to": 1290,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 2,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The judge, sworn men and all the citizens of Gylnichbania asked him to keep them in the liberties granted by “Béla our dearest grandfather and Stephen our father”, with their lands, gold mines, silver mines, iron mines, waters and woods.",
+      "sources": [
+        {
+          "id": "gelnica-1290",
+          "locator": "Endlicher ed., p. 613"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "They may judge all cases among themselves and the people within their bounds, “of blood, of theft and of robbery”.",
+      "sources": [
+        {
+          "id": "gelnica-1290",
+          "locator": "Endlicher ed., p. 614"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "No one may hold a market in the villages inside the town's bounds; all the people there must bring their goods to the market of Gelnica. Fishers, charcoal burners and woodcutters of the town may work freely within its bounds.",
+      "sources": [
+        {
+          "id": "gelnica-1290",
+          "locator": "Endlicher ed., p. 614"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: given by Master Theodore, bishop-elect of Vác and vice-chancellor, “in the year of the Lord 1290”. The regnal year that follows is unclear in the scan.",
+      "sources": [
+        {
+          "id": "gelnica-1290",
+          "locator": "Endlicher ed., p. 614"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "ladislaus-1270s"
+    },
+    {
+      "entry": "ws-banska-bystrica-1255"
+    },
+    {
+      "entry": "ws-spis-saxons-1271"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

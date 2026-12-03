@@ -1,0 +1,125 @@
+{
+  "id": "ws-zagreb-castle-1279",
+  "title": "The castle-warriors of Zagreb prove their old liberties, 1278",
+  "short_title": "Zagreb castle-warriors, 1278",
+  "layer": "written source",
+  "fact_summary": "At the general assembly of Slavonia at Zagreb in 1278 the castle-warriors of Zagreb set out their old liberties, and Ban Nicholas asked the many nobles present, who said they had held them “from a time beyond memory”. King Ladislaus confirmed the ban's charter in 1279.",
+  "place": {
+    "lon": 15.977,
+    "lat": 45.813,
+    "precision": "approximate",
+    "role": "issued at",
+    "label": "Zagreb",
+    "note": "Pinned by Claude at Zagreb, because the ban's privilege is “given at Zagreb” and the assembly met there. The king's confirmation of 1279 names no place. The pin is approximate."
+  },
+  "time": {
+    "from": 1278,
+    "to": 1279,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 2,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Ban Nicholas says that when he held a general assembly of the kingdom of Slavonia at Zagreb on the Tuesday before Ascension, all the castle-warriors of the castle of Zagreb set out before him “the conditions of their ancient liberties”.",
+      "sources": [
+        {
+          "id": "zagreb-castle-1279",
+          "locator": "Endlicher ed., p. 549"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Once they had paid the money in place of lodging, neither the ban's deputy judge nor the court-count was to lodge on them; otherwise they paid the count eighteen pensae and the ban eight marks a year around St Martin's day. No one with land was to be imprisoned for debt.",
+      "sources": [
+        {
+          "id": "zagreb-castle-1279",
+          "locator": "Endlicher ed., p. 549–550"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Wishing to be more certain, the ban asked “all the nobles of the kingdom, of whom a great crowd was present”, and they answered with one voice that the castle-warriors had kept these liberties “from a time of which there is no memory”.",
+      "sources": [
+        {
+          "id": "zagreb-castle-1279",
+          "locator": "Endlicher ed., p. 550–551"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Count Ladislaus, son of Gumzyna, a castle-warrior of Zagreb, brought the ban's charter to King Ladislaus, who had it copied word for word into his own confirmation.",
+      "sources": [
+        {
+          "id": "zagreb-castle-1279",
+          "locator": "Endlicher ed., p. 549–551"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The ban's privilege is “given at Zagreb on Ascension Day, 1278”. The king's confirmation is dated 1279, “the seventh year of our reign”.",
+      "sources": [
+        {
+          "id": "zagreb-castle-1279",
+          "locator": "Endlicher ed., p. 551"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "concept": "ladislaus-1270s"
+    },
+    {
+      "entry": "ws-slavonia-laws-1273"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

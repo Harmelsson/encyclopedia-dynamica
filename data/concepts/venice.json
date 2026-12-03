@@ -41,6 +41,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "The copy of the 1298 constitutions printed by Endlicher calls the king “Andrew, called of Venice”.",
+      "sources": [
+        {
+          "id": "constitutions-1298",
+          "locator": "Endlicher ed., p. 630"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "links": [
@@ -52,6 +69,9 @@
     },
     {
       "concept": "bela-iv"
+    },
+    {
+      "concept": "andrew-iii"
     }
   ],
   "review": {

@@ -57,6 +57,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "In 1267, in his father's lifetime, he joins Béla IV's decree as “Stephen, by the same grace junior king of Hungary and duke of Transylvania”.",
+      "sources": [
+        {
+          "id": "bela-iv-decree-1267",
+          "locator": "Endlicher ed., p. 512"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "links": [
@@ -74,6 +91,9 @@
     },
     {
       "concept": "arpad-dynasty"
+    },
+    {
+      "entry": "ws-bela-iv-decree-1267"
     }
   ],
   "review": {
