@@ -1,0 +1,61 @@
+{
+  "id": "zoerard-and-benedict",
+  "title": "Zoerard (Andrew) and Benedict, hermits",
+  "kind": "person",
+  "aliases": [
+    "Zoerard",
+    "Zoerardus",
+    "Saint Andrew-Zoerard"
+  ],
+  "fact_summary": "Two hermits of King Stephen's time, known from Bishop Maurus's account: Zoerard, a Pole who became a monk at Zobor near Nitra, and his disciple Benedict, killed by robbers by the river Vág.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Maurus says Zoerard came “from the land of the Poles” and took the habit at the monastery of Zobor in the territory of Nitra, under Abbot Philip.",
+      "sources": [
+        {
+          "id": "maurus-vita-zoerardi",
+          "locator": "Endlicher ed., p. 134"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "He says Benedict was killed by robbers on the bank of the Vág and buried with his master in the church of St Emmeram.",
+      "sources": [
+        {
+          "id": "maurus-vita-zoerardi",
+          "locator": "Endlicher ed., p. 136"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-maurus-zoerard"
+    },
+    {
+      "concept": "maurus"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

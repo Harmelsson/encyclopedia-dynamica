@@ -1,0 +1,146 @@
+{
+  "id": "ws-legenda-emerici",
+  "title": "The Legend of Saint Emeric: the prince who vowed to stay a virgin",
+  "short_title": "Legend of Emeric",
+  "layer": "written source",
+  "fact_summary": "A Life of Stephen's son Emeric says Stephen wrote the book of conduct for him, that Emeric vowed his virginity to God in St George's church at Veszprém and kept his royal bride untouched, and that King Ladislaus raised his body as a saint on 5 November.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1092,
+    "to": 1200,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 3,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "It says Duke Emeric was the son of Stephen, “first king of Hungary”, and that Stephen “composed for his son the blessed Emeric a book on the teaching of good conduct”, telling him to keep the faith, honour bishops, judge justly, “receive guests kindly” and do nothing without counsel.",
+      "sources": [
+        {
+          "id": "legenda-emerici",
+          "locator": "Endlicher ed., p. 193"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Praying one night in “the very old church built in the city of Veszprém in honour of Christ's precious martyr George”, Emeric heard a voice: “Virginity is glorious; I ask of you virginity of mind and body.”",
+      "sources": [
+        {
+          "id": "legenda-emerici",
+          "locator": "Endlicher ed., p. 195–196"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "It says a noble maiden of royal descent was betrothed and brought to him, so that royal offspring would come of both lines, but he kept “his wife's virginity untouched”.",
+      "sources": [
+        {
+          "id": "legenda-emerici",
+          "locator": "Endlicher ed., p. 196–197"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "After miracles at his tomb, “King Ladislaus, who then ruled Pannonia”, called a council, ordered a three-day fast, and on the Nones of November (5 November) raised the body of the blessed Emeric with honour.",
+      "sources": [
+        {
+          "id": "legenda-emerici",
+          "locator": "Endlicher ed., p. 199–201"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. The scan is damaged at this point; the reading is clear for the king's name and the date, less so for the page.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The legend gives no date of writing. It tells of Emeric's raising as a saint. The Pozsony annals note in one line that King Stephen, his son Henry and Bishop Gerard were raised as saints, and the Legend of Emeric puts that raising under King Ladislaus, who held the synod of Szabolcs in 1092. The edition's manuscript is of the fifteenth century. The timeline shows 1092–1200 as a rough range from these clues.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 56"
+        },
+        {
+          "id": "legenda-emerici",
+          "locator": "Endlicher ed., p. 199–201"
+        },
+        {
+          "id": "ladislaus-decrees",
+          "locator": "Endlicher ed., p. 326"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "An estimate by Claude: the raising may have come some years before or after 1092, and the text may have been written long after it.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Who was Emeric's bride? The legend says only that she was of royal descent."
+    },
+    {
+      "text": "How did Emeric die? The parts of the legend read for this card do not tell it."
+    }
+  ],
+  "links": [
+    {
+      "concept": "emeric"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "concept": "ladislaus-i"
+    },
+    {
+      "entry": "ws-stephen-admonitions"
+    },
+    {
+      "entry": "ws-pozsony-annals"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

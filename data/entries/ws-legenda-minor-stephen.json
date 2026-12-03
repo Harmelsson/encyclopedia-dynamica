@@ -1,0 +1,143 @@
+{
+  "id": "ws-legenda-minor-stephen",
+  "title": "The Lesser Legend of Saint Stephen: Stephen's justice and his death in 1038",
+  "short_title": "Lesser Legend of Stephen",
+  "layer": "written source",
+  "fact_summary": "A short anonymous Life of Stephen tells how he had men hanged for robbing sixty Bissenians who came to him from Bulgaria, and dates his death to 1038, with burial in the church of St Mary he had built at Alba (Székesfehérvár).",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1092,
+    "to": 1200,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The author says he writes Stephen's life and deeds “as we received them by faithful and true report of that time”.",
+      "sources": [
+        {
+          "id": "legenda-minor-stephani",
+          "locator": "Endlicher ed., p. 154"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "It says Stephen rebuilt “in the city of Alba” a church under the title of the glorious Virgin Mary, adorned with gold and gems.",
+      "sources": [
+        {
+          "id": "legenda-minor-stephani",
+          "locator": "Endlicher ed., p. 157"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "“Sixty men of the Bissenians”, coming from the parts of the Bulgarians with wagons full of gold, silver and ornaments, were attacked when they reached Pannonia by some of the king's men, who wounded them and took their goods. The king had the culprits brought before him and hanged “two by two at the entrances of the roads throughout the whole land”.",
+      "sources": [
+        {
+          "id": "legenda-minor-stephani",
+          "locator": "Endlicher ed., p. 160"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "“In the year of the Lord's incarnation 1038, in the sixth indiction”, he died and “was honourably buried in the basilica of the Virgin Mary, which he had completed with precious work”.",
+      "sources": [
+        {
+          "id": "legenda-minor-stephani",
+          "locator": "Endlicher ed., p. 161"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. The rest of the date (a mention of the emperor Henry, a regnal year and the Kalends of September) is unclear in the scan and is left out.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The legend gives no date of writing. It treats Stephen as a saint. The Pozsony annals note in one line that King Stephen, his son Henry and Bishop Gerard were raised as saints, and the Legend of Emeric puts that raising under King Ladislaus, who held the synod of Szabolcs in 1092. The edition's manuscript is of the twelfth century. The timeline shows 1092–1200 as a rough range from these clues.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 56"
+        },
+        {
+          "id": "legenda-emerici",
+          "locator": "Endlicher ed., p. 199–201"
+        },
+        {
+          "id": "ladislaus-decrees",
+          "locator": "Endlicher ed., p. 326"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "An estimate by Claude: the raising may have come some years before or after 1092, and the text may have been written long after it.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Were the sixty Bissenians the same people as the Pechenegs on other cards? The legend calls them only Byssenorum."
+    }
+  ],
+  "links": [
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "concept": "pechenegs"
+    },
+    {
+      "entry": "ws-legenda-maior-stephen"
+    },
+    {
+      "entry": "ws-pozsony-annals"
+    },
+    {
+      "entry": "ws-stephen-decrees"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

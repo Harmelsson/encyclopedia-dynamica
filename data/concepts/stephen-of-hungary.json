@@ -148,6 +148,40 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c9",
+      "kind": "evidence",
+      "text": "The Lesser Legend dates his death to 1038, in the sixth indiction, and says he was buried in the basilica of the Virgin Mary that he had built at Alba (Székesfehérvár). This agrees with Claude's pairing of the Pozsony annals.",
+      "sources": [
+        {
+          "id": "legenda-minor-stephani",
+          "locator": "Endlicher ed., p. 157, 161"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c10",
+      "kind": "evidence",
+      "text": "The Greater Legend dates the crowning to “the fifth year after his father's death”, after apostolic letters arrived, with no mention of a Polish crown.",
+      "sources": [
+        {
+          "id": "legenda-maior-stephani",
+          "locator": "Endlicher ed., p. 145"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
@@ -200,6 +234,12 @@
     },
     {
       "concept": "pannonia"
+    },
+    {
+      "entry": "ws-legenda-maior-stephen"
+    },
+    {
+      "entry": "ws-legenda-minor-stephen"
     }
   ],
   "review": {
@@ -224,6 +264,14 @@
         "c7"
       ],
       "what_differs": "The year of his crowning. The Pozsony annals say 1000. The Hungarian-Polish Chronicle puts Géza's death in 997 and the embassy for the crown in the fourth year after, which would be about 1001. Hartvic gives no year."
+    },
+    {
+      "id": "x3",
+      "claims": [
+        "c6",
+        "c10"
+      ],
+      "what_differs": "Hartvic says the fourth year after Géza's death and a crown made for the Polish duke; the Greater Legend says the fifth year and mentions no such crown."
     }
   ],
   "change_notes": [
@@ -231,6 +279,11 @@
       "on": "2026-12-03",
       "by": "Claude",
       "note": "Two earlier open questions asked when and where he was crowned, and what the Hungarian Lives say. The Pozsony annals (c4, c5), Hartvic's Life (c6) and the Hungarian-Polish Chronicle (c7) have now been read; they give the year 1000 or about 1001 but still no place, and disagree with Thietmar about who sent the crown (x1, x2). Title and summary updated."
+    },
+    {
+      "on": "2026-12-03",
+      "by": "Claude",
+      "note": "Added the Greater and Lesser Legends (c9, c10, x3). The Lesser Legend independently gives 1038 for his death."
     }
   ]
 }

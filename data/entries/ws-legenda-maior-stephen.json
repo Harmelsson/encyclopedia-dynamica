@@ -1,0 +1,201 @@
+{
+  "id": "ws-legenda-maior-stephen",
+  "title": "The Greater Legend of Saint Stephen: crowned in the fifth year after Géza's death",
+  "short_title": "Greater Legend of Stephen",
+  "layer": "written source",
+  "fact_summary": "An anonymous Life of Stephen, in a twelfth-century manuscript, says Géza died in 997, the same year Bishop Adalbert was martyred in Russia, and that Stephen was anointed and crowned “in the fifth year after his father's death” after apostolic letters arrived. It tells no story of a Polish crown and names no pope.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1092,
+    "to": 1200,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "It calls Géza “the fifth prince from him who was the first duke of the Hungarians' entry into Pannonia”, harsh to his own people but generous to strangers, “and especially to Christians”, though still keeping pagan rites.",
+      "sources": [
+        {
+          "id": "legenda-maior-stephani",
+          "locator": "Endlicher ed., p. 140"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "It says Géza died “in the year of the Lord's incarnation 997”, “and in the same year the blessed Bishop Adalbert went into Russia (Ruziam) to preach the word of God, and there was crowned with the palm of martyrdom”.",
+      "sources": [
+        {
+          "id": "legenda-maior-stephani",
+          "locator": "Endlicher ed., p. 143"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "It says Stephen divided his provinces into ten bishoprics and made Esztergom the metropolitan see “with the consent and signature of the apostolic lord of the Roman see”, with the abbot Ascricus as its head.",
+      "sources": [
+        {
+          "id": "legenda-maior-stephani",
+          "locator": "Endlicher ed., p. 144"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. Hartvic's version of this sentence makes Ascricus bishop of Kalocsa instead.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "“In the fifth year after his father's death (Quinto post patris obitum anno), apostolic letters of blessing having been brought, … Stephen, beloved of God, was called king, anointed with chrism, and happily crowned with the diadem of royal dignity.”",
+      "sources": [
+        {
+          "id": "legenda-maior-stephani",
+          "locator": "Endlicher ed., p. 145"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Hartvic, telling the same moment, says “in the fourth year after his father's death” Ascricus went to Rome and brought back a crown first made for the Polish duke.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 172"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "The Pozsony annals: “998. Geyza, prince of the Hungarians, died.”",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The legend gives no date of writing. It treats Stephen as a saint. The Pozsony annals note in one line that King Stephen, his son Henry and Bishop Gerard were raised as saints, and the Legend of Emeric puts that raising under King Ladislaus, who held the synod of Szabolcs in 1092. The edition's manuscript is of the twelfth century. The timeline shows 1092–1200 as a rough range from these clues.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 56"
+        },
+        {
+          "id": "legenda-emerici",
+          "locator": "Endlicher ed., p. 199–201"
+        },
+        {
+          "id": "ladislaus-decrees",
+          "locator": "Endlicher ed., p. 326"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "An estimate by Claude: the raising may have come some years before or after 1092, and the text may have been written long after it.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c4",
+        "c5"
+      ],
+      "what_differs": "The year of the crowning and how the crown came. The Greater Legend: the fifth year after Géza's death, with apostolic letters, and no story of a Polish crown. Hartvic: the fourth year, with a crown made for the Polish duke. The two texts share many sentences word for word, but differ on these points."
+    },
+    {
+      "id": "x2",
+      "claims": [
+        "c2",
+        "c6"
+      ],
+      "what_differs": "The year of Géza's death: 997 in the Greater Legend (and the Hungarian-Polish Chronicle), 998 in the Pozsony annals."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Which text came first, the Greater Legend or Hartvic? Their shared sentences show one used the other, or both used a third."
+    }
+  ],
+  "links": [
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "concept": "geza"
+    },
+    {
+      "concept": "adalbert-of-prague"
+    },
+    {
+      "concept": "astrik"
+    },
+    {
+      "entry": "ws-hartvic-crown"
+    },
+    {
+      "entry": "ws-pozsony-annals"
+    },
+    {
+      "entry": "ws-legenda-minor-stephen"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

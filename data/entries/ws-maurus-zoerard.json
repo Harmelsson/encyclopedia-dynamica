@@ -1,0 +1,156 @@
+{
+  "id": "ws-maurus-zoerard",
+  "title": "Bishop Maurus: the hermits Zoerard and Benedict",
+  "short_title": "Maurus on the hermits",
+  "layer": "written source",
+  "fact_summary": "Maurus, who knew the hermit Zoerard as a schoolboy, wrote the life of Zoerard, a Pole who became a monk at Zobor near Nitra under King Stephen and lived a life of harsh fasting, and of his disciple Benedict, killed by robbers by the river Vág.",
+  "place": {
+    "lon": 18.233,
+    "lat": 46.073,
+    "precision": "approximate",
+    "role": "written at",
+    "label": "Pécs, Maurus's see according to the edition",
+    "note": "Pinned by Claude at Pécs, because the edition's heading calls the author “Maurus, bishop of Pécs” (Quinqueecclesiensis). Maurus himself says only that he is “now bishop”. The pin marks where the text was probably written, not Zobor or the Vág, where the story takes place."
+  },
+  "time": {
+    "from": 1036,
+    "to": 1080,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Maurus writes that, in the time when “the name and religion of God was still budding in Pannonia” under King Stephen, many canons and monks came to him from other lands, among them “Zoerardus”, who came “from the land of the Poles” and took the habit from Abbot Philip of the monastery called Zobor, in the territory of Nitra, receiving the name Andrew.",
+      "sources": [
+        {
+          "id": "maurus-vita-zoerardi",
+          "locator": "Endlicher ed., p. 134"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "“I, Maurus, by God's mercy now bishop, but then a schoolboy, saw the good man”; the rest, he says, he heard from Zoerard's disciple Benedict, who often came to “our monastery consecrated to the blessed Martin”.",
+      "sources": [
+        {
+          "id": "maurus-vita-zoerardi",
+          "locator": "Endlicher ed., p. 134–135"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "He tells that Zoerard ate only forty nuts through Lent, slept sitting on a log ringed with sharp sticks, and wore a wooden crown hung with four stones; after his death an iron chain was found grown into his flesh.",
+      "sources": [
+        {
+          "id": "maurus-vita-zoerardi",
+          "locator": "Endlicher ed., p. 135–137"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Benedict lived in the same place for three years after his master's death, until robbers, hoping for money, led him to the bank of the river Vág (Uuag), cut his throat and threw him in. For a whole year an eagle was seen sitting on the bank, and there his body was found whole.",
+      "sources": [
+        {
+          "id": "maurus-vita-zoerardi",
+          "locator": "Endlicher ed., p. 136"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Maurus says he obtained half of the chain from Abbot Philip and kept it until he could not refuse it to “the most Christian Duke Geisa”, who asked for it.",
+      "sources": [
+        {
+          "id": "maurus-vita-zoerardi",
+          "locator": "Endlicher ed., p. 137"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Maurus wrote as bishop. The Pozsony annals note “Maurus became bishop” in a block Claude pairs with 1036; the end of the range is a guess by Claude, since no source read gives the year of Maurus's death.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "The start rests on Claude's pairing of a column of years; the end has no source and only keeps the card within a lifetime.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Which Duke Géza asked Maurus for the chain? The text gives only the name and title."
+    },
+    {
+      "text": "Which monastery of St Martin was Maurus's? The text does not say where it was."
+    }
+  ],
+  "links": [
+    {
+      "concept": "zoerard-and-benedict"
+    },
+    {
+      "concept": "maurus"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "entry": "ws-pozsony-annals"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

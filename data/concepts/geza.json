@@ -58,6 +58,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "The Greater Legend of Stephen calls Géza the fifth prince since the Hungarians entered Pannonia and dates his death to 997, the year of Adalbert's martyrdom.",
+      "sources": [
+        {
+          "id": "legenda-maior-stephani",
+          "locator": "Endlicher ed., p. 140, 143"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "contradictions": [
@@ -82,6 +99,9 @@
     },
     {
       "concept": "arpad-dynasty"
+    },
+    {
+      "entry": "ws-legenda-maior-stephen"
     }
   ],
   "review": {
