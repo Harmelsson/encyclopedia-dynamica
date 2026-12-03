@@ -1,0 +1,139 @@
+{
+  "id": "ws-stephen-admonitions",
+  "title": "King Stephen's Admonitions to his son: “a kingdom of one language is weak”",
+  "short_title": "Stephen's Admonitions",
+  "layer": "written source",
+  "fact_summary": "A book of advice in King Stephen's name, addressed to his son Duke Emeric, tells him to welcome foreign guests, because they bring languages, customs and arms, and “a kingdom of one language and one custom is weak and fragile”.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1000,
+    "to": 1038,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The book is headed “On the teaching of good conduct, to Duke Emeric” (De morum institutione ad Emericum ducem) and speaks throughout as a father to “my dearest son”.",
+      "sources": [
+        {
+          "id": "stephen-admonitions",
+          "locator": "Endlicher ed., p. 299"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Chapter 6, “On keeping and feeding guests”, says guests and newcomers are so useful that they deserve sixth place among a king's honours, and that the Roman Empire grew great because many noble and wise men came to it from many parts.",
+      "sources": [
+        {
+          "id": "stephen-admonitions",
+          "locator": "Endlicher ed., p. 305"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "It goes on: guests bring “different languages and customs, different teachings and arms”, which adorn the court and frighten foreigners' pride, “for a kingdom of one language and one custom is weak and fragile” (nam unius lingue uniusque moris regnum imbecille et fragile est). So the son is to treat them well, so that they stay with him rather than live elsewhere.",
+      "sources": [
+        {
+          "id": "stephen-admonitions",
+          "locator": "Endlicher ed., p. 306"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Another chapter tells the son not to judge capital cases himself but send them to the judges: “Fear to be a judge; rejoice to be a king.” (time esse iudex, gaude vero rex esse).",
+      "sources": [
+        {
+          "id": "stephen-admonitions",
+          "locator": "Endlicher ed., p. 305"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. The OCR reads “index” and “nere” for “iudex” and “vero”.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The text gives no date. It speaks as King Stephen, so the timeline shows his reign as far as the Pozsony annals give it: crowned in 1000, died in 1038 (in Claude's pairing of that list). The edition's only manuscript is of the fifteenth century.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55"
+        },
+        {
+          "id": "stephen-admonitions",
+          "locator": "Endlicher ed., p. 299"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "Whether Stephen himself wrote it, or someone later in his name, is not settled by the edition read. The death year rests on Claude's pairing of a column of years.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Who wrote the Admonitions, and when? The only copy used by the edition is about 400 years younger than Stephen."
+    },
+    {
+      "text": "Did the welcome to foreign guests match what Stephen's laws actually did? Compare the decrees on the card for his laws."
+    }
+  ],
+  "links": [
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "concept": "emeric"
+    },
+    {
+      "entry": "ws-stephen-decrees"
+    },
+    {
+      "entry": "ws-pozsony-annals"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

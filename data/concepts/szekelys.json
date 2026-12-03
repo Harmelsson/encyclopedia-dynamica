@@ -1,0 +1,88 @@
+{
+  "id": "szekelys",
+  "title": "Siculi and Zaculi (Székelys) in the chronicles",
+  "kind": "people",
+  "aliases": [
+    "Székelys",
+    "Zaculi",
+    "Siculi"
+  ],
+  "fact_summary": "A people whom both Anonymus (as Siculi) and Simon of Kéza (as Zaculi) tie to Attila's Huns. This page uses the modern name Székelys as a finding aid; that the medieval names mean the people now called Székely has not yet been checked in a study.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Anonymus writes that when Árpád's army marched against Duke Menumorout, “all the Siculi, who were at first the people of King Attila”, came to meet it in peace, gave their sons as hostages, and fought in the front line.",
+      "sources": [
+        {
+          "id": "anonymus-endlicher",
+          "locator": "Endlicher ed., p. 46 (ch. 50)"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Kézai writes that 3,000 Huns who escaped the battle after Attila's death stayed “in the field of Chigle until Árpád”, calling themselves “not Huns but Zaculi”, and later received land “in the border mountains, with the Blacki”, from whom they are said to have taken their letters.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 100"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c2"
+      ],
+      "what_differs": "How they joined the Hungarians. Anonymus has them come to meet Árpád's army in the Carpathian Basin; Kézai has them meet the returning Hungarians already in Ruthenia. Both tie them to Attila's people."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Are the Siculi of Anonymus and the Zaculi of Kézai the people later called Székely? A study saying so has not been read for this map."
+    },
+    {
+      "text": "What were the “letters” Kézai says they used?"
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-kezai-huns"
+    },
+    {
+      "entry": "ws-anonymus-gesta"
+    },
+    {
+      "concept": "huns"
+    },
+    {
+      "concept": "attila"
+    },
+    {
+      "concept": "csaba"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

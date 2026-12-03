@@ -1,0 +1,215 @@
+{
+  "id": "ws-pozsony-annals",
+  "title": "The Pozsony annals: the first years of the Christian kingdom",
+  "short_title": "Pozsony annals",
+  "layer": "written source",
+  "fact_summary": "A short list of years and events, kept in a manuscript of St Martin's church in Pozsony (Bratislava), notes Bishop Adalbert's martyrdom in 997, Prince Géza's death in 998 and Stephen's crowning in the year 1000, and goes on with deaths, crownings and wars of the eleventh century.",
+  "place": {
+    "lon": 17.106,
+    "lat": 48.142,
+    "precision": "approximate",
+    "role": "manuscript kept at",
+    "label": "Pozsony (Bratislava), where the manuscript belonged to St Martin's church",
+    "note": "Pinned by Claude at Bratislava, because the edition says the manuscript belonged to the church of St Martin in Pozsony. Where the notes were first written is not known from the text read, so the pin marks where the copy was kept."
+  },
+  "time": {
+    "from": 997,
+    "to": 1057,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The list begins: “In the year from the Lord's incarnation 997, Bishop Adalbert was martyred. 998, Geyza, prince of the Hungarians, died. In the thousandth year, Stephen was crowned king of the Hungarians” (Millesimo. Stephanus ungarorum rex coronatus est).",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. These three years are printed on the same lines as their events.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The next six notes, which Claude pairs with the years 1018 to 1038, say: a church of St Adrian was dedicated; Pope Benedict died; Gerard was ordained bishop; “Henry, son of King Stephen” died (1031); Maurus became bishop; and a monastery of St Benedict was dedicated, King Stephen died and Peter was raised to be king (1038).",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The years and the events are printed in separate columns in the scan. Claude paired them in order; the pairing fits other dated sources for 997–1000 and 1047, but a slip of one line would move every event in the block.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "The following notes, which Claude pairs with 1041 to 1047, say: King Peter was driven out and Aba raised as king; Bishop Bonipert died; King Aba was killed and Peter restored; then “Bishops Gerard and Modestus are killed, and King Peter is blinded by treachery, and Andrew is raised as king” (1047).",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55–56"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The years and the events are printed in separate columns in the scan. Claude paired them in order; the pairing fits other dated sources for 997–1000 and 1047, but a slip of one line would move every event in the block.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Notes for the 1050s, in Claude's pairing, say the emperor Henry entered Pannonia (1051) and besieged the castle of Pozsony (1052), that Samson, son of King Andrew, was born, and that King Andrew fell ill and had his son Salomon crowned (1057).",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The years and the events are printed in separate columns in the scan. Claude paired them in order; the pairing fits other dated sources for 997–1000 and 1047, but a slip of one line would move every event in the block.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Later notes, without a clear pairing to years in the scan, say that on the death of King Ladislaus and his brother Duke Lambert, “Coloman and his brother Almus succeed”; that Coloman took the city of Zadar (Zader); and that Duke Almus and his son Béla were blinded, Coloman died, and his son Stephen was raised and crowned.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 56–57"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. No year is given here because the columns in this part of the scan do not line up clearly.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "A list of reign lengths follows. Among them: Peter 6 years, Aba 3, Andrew 12, Béla 3, Salomon 11, Géza 3, Ladislaus 16, Coloman 22, Stephen 12. Stephen I's number is hard to read in the scan.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 58"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Read in the scan's machine-read text. The Roman numerals read cleanly except Stephen I's.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c9",
+      "kind": "evidence",
+      "text": "The Hungarian-Polish Chronicle says Géza, “full of days, in the year of the Lord's incarnation 997”, left this world, and that Stephen sent to Rome for a crown “in the fourth year after his father's death”.",
+      "sources": [
+        {
+          "id": "cronica-hungaro-polonica",
+          "locator": "Endlicher ed., p. 67"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The list gives years in Roman numerals counted “from the incarnation of the Lord”. The timeline shows the span 997–1057 covered by the notes paired on this card.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55–56"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The years and the events are printed in separate columns in the scan. Claude paired them in order; the pairing fits other dated sources for 997–1000 and 1047, but a slip of one line would move every event in the block.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c9"
+      ],
+      "what_differs": "The year of Prince Géza's death. The Pozsony annals give 998; the Hungarian-Polish Chronicle gives 997. Each source then dates Stephen's crowning differently: Pozsony in the year 1000, the Chronicle “in the fourth year” after Géza's death."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Is “Henry, son of King Stephen”, who died in 1031, the Duke Emeric to whom the Admonitions are addressed? The annals do not say."
+    },
+    {
+      "text": "Who was Bishop Modestus, killed with Gerard? The Life of Gerard names other companions."
+    }
+  ],
+  "links": [
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "concept": "geza"
+    },
+    {
+      "concept": "adalbert-of-prague"
+    },
+    {
+      "concept": "gerard-of-csanad"
+    },
+    {
+      "concept": "emeric"
+    },
+    {
+      "concept": "king-coloman"
+    },
+    {
+      "concept": "ladislaus-i"
+    },
+    {
+      "entry": "ws-hartvic-crown"
+    },
+    {
+      "entry": "ws-vita-gerardi-martyrdom"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

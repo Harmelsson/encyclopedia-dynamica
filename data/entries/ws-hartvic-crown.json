@@ -1,0 +1,266 @@
+{
+  "id": "ws-hartvic-crown",
+  "title": "Bishop Hartvic: the pope sends Stephen the crown meant for the Polish duke",
+  "short_title": "Hartvic on Stephen's crown",
+  "layer": "written source",
+  "fact_summary": "A Life of Saint Stephen, written by Bishop Hartvic for King Coloman, says Stephen sent Bishop Ascricus to Rome in the fourth year after his father's death, and that the pope, warned by an angel, gave him the crown already made for the duke of the Poles, together with a cross to be carried before the king.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1096,
+    "to": 1119,
+    "precision": "range"
+  },
+  "min_zoom": 2,
+  "importance": 5,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The Life opens with a letter: “To his lord Coloman, most excellent king, Hartvic, bishop” (Domino suo Colomanno regi precelentissimo Hartuicus episcopus), saying the king had ordered him to write the life of the blessed King Stephen.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 163"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Hartvic writes that Stephen divided his lands into ten bishoprics, made the church of Esztergom (Strigoniensem ecclesiam) their metropolitan see “with the consent and signature of the apostolic lord of the Roman see”, and made the abbot Ascricus bishop of Kalocsa (Colocensi episcopatui).",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 171–172"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "“In the fourth year after his father's death” (Quarto post patris obitum anno), he says, Stephen sent Ascricus, “who was also called Anastasius”, to Rome to ask the pope to bless the new Christian people, confirm Esztergom as metropolitan see, and “honour him with the royal diadem”.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 172"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "At the same time, Hartvic says, “Misca, duke of the Poles” (Misca poloniorum dux), had become Christian and asked the pope for a blessing and a royal crown, and the pope “had already had a crown of fine work made” to send him.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 172"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "On the night before the crown was to be sent to Poland, an angel told the pope that envoys of an unknown people would come the next day asking a crown for their duke, and that he should give it to them, because it was owed to that duke “for the merits of his life”.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 172–173"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "The pope granted everything and sent a cross to be carried before the king “as a sign of apostleship”, saying: “I am the apostolic one, but he is by merit the apostle of Christ” (ego sum apostolicus, ille vero merito Christi apostolus), and left the ordering of the churches to him.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 173"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. The OCR reads “nero” for “vero”, a common slip.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "When Ascricus returned with the letters, the crown and the cross, Stephen “was called king, anointed with chrism, and happily crowned with the diadem of royal dignity”. Hartvic names no place and no year for the crowning.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 173"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c8",
+      "kind": "evidence",
+      "text": "Hartvic says Stephen married Gisla, sister of the emperor Henry “who for his gentle ways was called the Pious”, and had her anointed and crowned as his partner in the kingdom.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 174"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c9",
+      "kind": "evidence",
+      "text": "The Hungarian-Polish Chronicle, which opens with the same dedication to Coloman, tells the same story but names the pope “Leo” and adds that Bishop Lambert of Kraków presented the request of “Meschco, duke of the Poles”. In its version the angel also says why the Poles will not get the crown: their ruler's descendants will love forests more than vineyards and dogs more than men.",
+      "sources": [
+        {
+          "id": "cronica-hungaro-polonica",
+          "locator": "Endlicher ed., p. 67–68"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c10",
+      "kind": "evidence",
+      "text": "Thietmar of Merseburg, writing far earlier, says the crown and blessing came “by the favour and urging” of the emperor (see his card).",
+      "sources": [
+        {
+          "id": "thietmar-chronicon",
+          "locator": "IV.59 (Kurze ed., p. 97)"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This repeats what Thietmar's card records, read in Latin in the scanned edition.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Hartvic wrote for King Coloman. Coloman's oath to the citizens of Trogir is dated May 1108, “the twelfth year of my reign”, and the Pozsony annals give him a reign of 22 years. From these the timeline shows Coloman's reign as about 1096–1119; Hartvic gives no year of his own.",
+      "sources": [
+        {
+          "id": "coloman-charters",
+          "locator": "Endlicher ed., p. 376"
+        },
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 58"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "Worked out by Claude from two texts in the same edition. The reign length comes from a short list whose numbers may be miscopied, and the charter comes to the edition second-hand.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c6",
+        "c10"
+      ],
+      "what_differs": "Who gave Stephen his crown. Hartvic and the Hungarian-Polish Chronicle say the pope sent it after an angel's warning; Thietmar says Stephen received crown and blessing by the emperor's favour and urging. The two may describe different parts of one event, but neither text mentions the other's part."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Hartvic names no pope; the Hungarian-Polish Chronicle says Leo. Which pope was it, according to sources from the time?"
+    },
+    {
+      "text": "Was there ever a crown made for the Polish duke? Hartvic's story is written about a century later."
+    },
+    {
+      "text": "Hartvic copies whole sentences that also appear in other Lives of Stephen in the same edition. Which text came first?"
+    }
+  ],
+  "links": [
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "concept": "hartvic"
+    },
+    {
+      "concept": "astrik"
+    },
+    {
+      "concept": "gisela"
+    },
+    {
+      "concept": "king-coloman"
+    },
+    {
+      "concept": "otto-iii"
+    },
+    {
+      "entry": "ws-thietmar-stephen"
+    },
+    {
+      "entry": "ws-pozsony-annals"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

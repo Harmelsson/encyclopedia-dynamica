@@ -1,0 +1,153 @@
+{
+  "id": "ws-status-regni",
+  "title": "The state of the kingdom under Béla III: lands, bishops and the king's income",
+  "short_title": "Kingdom under Béla III",
+  "layer": "written source",
+  "fact_summary": "A short Latin list from the reign of Béla III names his lands (Hungary, Croatia, Dalmatia and Rama), the archbishops and bishops with their incomes, and the king's own yearly revenues in marks: 60,000 from the coinage, 16,000 from salt, 30,000 from tolls and markets.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1172,
+    "to": 1196,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "“In the kingdom of King Béla there are these lands: Hungary, head of the kingdom, Croatia, Dalmatia and Rama.”",
+      "sources": [
+        {
+          "id": "status-regni-bela-iii",
+          "locator": "Endlicher ed., p. 245"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "It lists two archbishoprics in Hungary, Esztergom and Kalocsa, and says Esztergom has 6,000 marks from the king's mint and a tenth of the coinage, “and is the metropolis of Hungary”. It then lists the bishops under each archbishop with their incomes, for example 700 marks for Vác and 2,000 each for Csanád and Transylvania, and two archbishoprics in Dalmatia, one of them Split.",
+      "sources": [
+        {
+          "id": "status-regni-bela-iii",
+          "locator": "Endlicher ed., p. 245–246"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. The Latin see names are given in modern forms by Claude; one number, for Eger, is unreadable in the scan.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "The king's yearly income, in marks: from the coinage 60,000; from salt 16,000; from tolls, crossings and markets 30,000; from the king's foreign guests in Transylvania 15,000; his third from his 72 counts 25,000; from the duke of Slavonia 10,000.",
+      "sources": [
+        {
+          "id": "status-regni-bela-iii",
+          "locator": "Endlicher ed., p. 246"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Each of the 72 counts hosts the king once a year and, before the king rises from the table, gives him a gift of a hundred marks, some of them two hundred.",
+      "sources": [
+        {
+          "id": "status-regni-bela-iii",
+          "locator": "Endlicher ed., p. 246"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Master Roger, writing about 1242, also says “Hungary has seventy-two counties”, which the kings used to grant and take away.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 262"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The list speaks of Béla as the reigning king and its heading names him Béla III; two genetic studies give his reign as 1172–1196.",
+      "sources": [
+        {
+          "id": "status-regni-bela-iii",
+          "locator": "Endlicher ed., p. 245"
+        },
+        {
+          "id": "nagy-2020",
+          "locator": "Abstract"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "That the Béla of the list is Béla III rests on the heading given in the edition; the text itself says only “King Béla”.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Who wrote the list, and why is the manuscript in Paris? The edition does not say."
+    },
+    {
+      "text": "Are these sums real accounts or boasts? The six revenue figures add up to 156,000 marks a year (Claude's sum)."
+    }
+  ],
+  "links": [
+    {
+      "concept": "bela-iii"
+    },
+    {
+      "entry": "dna-bela-iii"
+    },
+    {
+      "entry": "ws-coloman-charters"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

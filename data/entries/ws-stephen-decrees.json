@@ -1,0 +1,183 @@
+{
+  "id": "ws-stephen-decrees",
+  "title": "King Stephen's laws: Sunday rest, witches, and a church for every ten villages",
+  "short_title": "Stephen's laws",
+  "layer": "written source",
+  "fact_summary": "The laws in King Stephen's name order a church for every ten villages, punish work on Sunday by taking the ox or horse, and send a woman found to be a “striga” (witch) to church to fast, branding her with the church key if caught a second time.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1000,
+    "to": 1038,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Book I, chapter 8: whoever is found working on Sunday with oxen loses the ox, “to be given to the townsfolk to eat”; with horses, he loses the horse, which he may buy back with an ox; with other tools, he loses the tools and his clothes, which he may buy back “with his skin” (cute), that is, by a flogging.",
+      "sources": [
+        {
+          "id": "stephen-decrees",
+          "locator": "Endlicher ed., p. 313"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. “With his skin” is the literal wording; that it means a flogging is Claude's reading.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Chapter 9 orders that everyone, “great and small, men and women”, go to church on Sunday, except those who tend the fires; those who stay away are to be beaten and shorn.",
+      "sources": [
+        {
+          "id": "stephen-decrees",
+          "locator": "Endlicher ed., p. 313–314"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Chapter 33, “On witches” (De strigis): a striga who is found is to be taken to church and handed to the priest to fast and be taught; the second time, after fasting she is branded “in the shape of a cross on the breast, the forehead and between the shoulders” with the heated church key; the third time she is handed to the judges.",
+      "sources": [
+        {
+          "id": "stephen-decrees",
+          "locator": "Endlicher ed., p. 319"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Chapter 34, “On sorcerers” (De maleficis): whoever harms a person's mind or kills by sorcery or poison is handed over to the victim or his kin to judge as they wish. Fortune-tellers “who do it in ashes or such things” are to be flogged by the bishops.",
+      "sources": [
+        {
+          "id": "stephen-decrees",
+          "locator": "Endlicher ed., p. 320"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Book II, chapter 1: “Ten villages shall build a church” (Decem uille ecclesiam edificent), endowed with two plots of land, two servants, a horse and a mare, six oxen, two cows and thirty small animals; the king provides vestments and altar cloths, the bishop the priest and the books.",
+      "sources": [
+        {
+          "id": "stephen-decrees",
+          "locator": "Endlicher ed., p. 320"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Coloman's decree, as compiled by Albricus, chapter 57: “About strigae, who do not exist, let there be no inquiry” (De strigis vero que non sunt, ne ulla questio fiat).",
+      "sources": [
+        {
+          "id": "coloman-decrees",
+          "locator": "Endlicher ed., p. 367"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The laws give no year. They speak in Stephen's name, so the timeline shows his reign as far as the Pozsony annals give it (1000–1038, in Claude's pairing of that list). The oldest manuscript used by the edition is of the twelfth century.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55"
+        },
+        {
+          "id": "stephen-decrees",
+          "locator": "Endlicher ed., p. 310"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "When during his reign the laws were given, and whether all of them are his, is not stated in the edition read.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c3",
+        "c6"
+      ],
+      "what_differs": "Whether witches exist and should be tried. Stephen's law punishes a striga by fasting, branding and finally the judges. The decree of King Coloman, as compiled by Albricus, says there should be no inquiry at all about strigae, “who do not exist”. The two laws are about a century apart; see the page on witches in the early laws."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "What exactly was a “striga” to the lawmakers? The law does not define the word."
+    }
+  ],
+  "links": [
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "concept": "strigae-in-the-laws"
+    },
+    {
+      "entry": "ws-ladislaus-szabolcs"
+    },
+    {
+      "entry": "ws-coloman-albricus"
+    },
+    {
+      "entry": "ws-stephen-admonitions"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

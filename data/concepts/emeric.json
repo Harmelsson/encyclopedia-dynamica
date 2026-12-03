@@ -1,0 +1,68 @@
+{
+  "id": "emeric",
+  "title": "Emeric, son of Stephen",
+  "kind": "person",
+  "aliases": [
+    "Duke Emeric",
+    "Emericus"
+  ],
+  "fact_summary": "Stephen's son, to whom the Admonitions are addressed as “Duke Emeric”. The Pozsony annals note the death of “Henry, son of King Stephen”, which Claude pairs with 1031.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The Admonitions are headed “On the teaching of good conduct, to Duke Emeric”.",
+      "sources": [
+        {
+          "id": "stephen-admonitions",
+          "locator": "Endlicher ed., p. 299"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The Pozsony annals note: “Henry, son of King Stephen, died”, in a block of notes Claude pairs with the year 1031.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The years and events are printed in separate columns in the scan; the pairing is Claude's.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Is the “Henry” of the annals the same son as “Emeric” of the Admonitions? The names differ in the texts read."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-stephen-admonitions"
+    },
+    {
+      "entry": "ws-pozsony-annals"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "gerard-of-csanad",
+  "title": "Gerard, bishop and martyr",
+  "kind": "person",
+  "aliases": [
+    "Saint Gerard",
+    "Bishop Gerard",
+    "Gerhardus"
+  ],
+  "fact_summary": "A bishop from Venice, killed at Pest in 1047 during a pagan uprising, according to his Life. The Pozsony annals also note his ordination and his killing.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "His Life says he converted the whole province of Csanád (Chanadiensem), built a cathedral of St George, and had it endowed by King Stephen.",
+      "sources": [
+        {
+          "id": "vita-gerardi",
+          "locator": "Endlicher ed., p. 227"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. The scan prints the province's name unclearly.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "It says he was stoned at the port of Pest, thrown from the hill Kreenfeld and killed “in the year of the Lord 1047”.",
+      "sources": [
+        {
+          "id": "vita-gerardi",
+          "locator": "Endlicher ed., p. 229"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "The Pozsony annals note “Gerard was ordained bishop” (paired by Claude with 1030) and “Bishops Gerard and Modestus are killed” (paired with 1047).",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55–56"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The years and events are printed in separate columns in the scan; the pairing is Claude's.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "When was his Life written, and from what? The edition gives no date."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-vita-gerardi-martyrdom"
+    },
+    {
+      "entry": "ws-pozsony-annals"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

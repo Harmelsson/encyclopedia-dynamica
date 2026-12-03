@@ -1,0 +1,72 @@
+{
+  "id": "hunor-and-magor",
+  "title": "Hunor and Mogor, ancestors in Kézai",
+  "kind": "person",
+  "aliases": [
+    "Hunor",
+    "Mogor",
+    "Magor"
+  ],
+  "fact_summary": "In Simon of Kéza's chronicle, two sons of the giant Menroth who followed a hind into the Maeotic marshes and became ancestors of the Huns or Hungarians.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Kézai names them sons of Menroth and his wife Eneth, “from whom the Huns or Hungarians are sprung”.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 86"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "He tells how they followed a hind into the Maeotic marshes and settled there, and that 108 clans came from them.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 86–88"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Is this story older than Kézai? He does not say where he found it."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-kezai-huns"
+    },
+    {
+      "concept": "simon-of-keza"
+    },
+    {
+      "concept": "huns"
+    },
+    {
+      "concept": "scythia"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

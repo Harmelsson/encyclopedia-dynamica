@@ -84,6 +84,23 @@
         "by": "Claude",
         "on": "2026-11-13"
       }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Simon of Kéza, writing after 1241, has the Huns in Scythia choose captains “in the year of the Lord 700”, one of them “Ethela, son of Bendacuz”, and tells of a war between his sons Chaba and Aladarius after his death.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 89–100"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
@@ -109,12 +126,41 @@
     },
     {
       "concept": "widukind-of-corvey"
+    },
+    {
+      "entry": "ws-kezai-huns"
+    },
+    {
+      "concept": "csaba"
+    },
+    {
+      "concept": "simon-of-keza"
+    },
+    {
+      "concept": "szekelys"
     }
   ],
   "review": {
     "status": "checked",
     "by": "Claude",
-    "on": "2026-11-13",
+    "on": "2026-12-03",
     "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
-  }
+  },
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c4"
+      ],
+      "what_differs": "When Attila lived. Anonymus has him enter Pannonia in 451; Kézai has the Huns choosing him as captain in 700."
+    }
+  ],
+  "change_notes": [
+    {
+      "on": "2026-12-03",
+      "by": "Claude",
+      "note": "Added Kézai's account (c4) and its disagreement with Anonymus over the date (x1)."
+    }
+  ]
 }

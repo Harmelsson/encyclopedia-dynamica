@@ -87,6 +87,40 @@
         "by": "Claude",
         "on": "2026-11-13"
       }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Bishop Hartvic's Life of Stephen, written about a century later for King Coloman, tells it differently: the pope, warned by an angel, gave Stephen's envoy the crown already made for the Polish duke (see Hartvic's card).",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 172–173"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "The Pozsony annals date Stephen's crowning to the year 1000.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "dating_methods": [
@@ -127,10 +161,7 @@
   ],
   "open_questions": [
     {
-      "text": "In which year, and where, was the crown received? No source that gives the date has been read yet."
-    },
-    {
-      "text": "Thietmar credits the emperor. Who sent the crown, and what do Hungarian sources say?"
+      "text": "Where was the crown received? No source read so far names the place."
     },
     {
       "text": "Why does Thietmar call him Waic and not Stephen?"
@@ -154,12 +185,35 @@
     },
     {
       "entry": "dna-bela-iii"
+    },
+    {
+      "entry": "ws-hartvic-crown"
+    },
+    {
+      "entry": "ws-pozsony-annals"
     }
   ],
   "review": {
     "status": "checked",
     "by": "Claude",
-    "on": "2026-11-13",
+    "on": "2026-12-03",
     "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
-  }
+  },
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c5"
+      ],
+      "what_differs": "Who gave the crown. Thietmar says Stephen received crown and blessing by the emperor's favour and urging; Hartvic says the pope sent it. Neither mentions the other's part."
+    }
+  ],
+  "change_notes": [
+    {
+      "on": "2026-12-03",
+      "by": "Claude",
+      "note": "Two open questions asked for the year of the crowning and for what the Hungarian sources say. The Pozsony annals (c6) and Hartvic's Life (c5) have now been read; the disagreement with Hartvic is shown as a contradiction (x1). The question about the place stays open."
+    }
+  ]
 }

@@ -567,6 +567,193 @@
         "copy": "https://archive.org/details/textsversionsofj00hakluoft",
         "read_in": "Latin text, in the machine-read text of the scan, with Hakluyt's English of 1598 alongside. English renderings on this map are Claude's own unless marked as Hakluyt's."
       }
+    },
+    {
+      "id": "hartvic-vita",
+      "type": "primary text",
+      "reference": "Bishop Hartvic (Hartuicus), Vita sancti Stephani regis (Life of Saint Stephen the King), dedicated to King Coloman of Hungary. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 163–192, printed from a twelfth-century parchment manuscript formerly in Frankfurt, then in the Hungarian Museum in Pest.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "later",
+      "distance_note": "Written for King Coloman, who ordered it, according to the dedication (Endlicher ed., p. 163). Coloman's charter for Trogir of 1108 calls that year the twelfth of his reign (p. 376), and the reign list in the Pozsony annals gives him 22 years (p. 58), so Hartvic wrote roughly 60 to 120 years after Stephen's crowning.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "cronica-hungaro-polonica",
+      "type": "primary text",
+      "reference": "Anonymous, Cronica Hungarorum iuncta et mixta cum cronicis Polonorum et vita sancti Stephani (Chronicle of the Hungarians, joined and mixed with the chronicles of the Poles and the life of Saint Stephen), often called the Hungarian-Polish Chronicle. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 60–82, printed from a thirteenth-century manuscript in Warsaw.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "later",
+      "distance_note": "The text opens with the same dedication to King Coloman as Hartvic's Life, under the name “Chartuicius” (Endlicher ed., p. 60), and copies whole sentences of it, but adds Polish matter. The surviving manuscript is of the thirteenth century. When the added parts were written is not stated in the edition read.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "chronicon-posoniense",
+      "type": "primary text",
+      "reference": "Chronicon Posoniense (Pozsony Annals): short notes listed year by year, with a list of the kings' reign lengths. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 55–59.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "later",
+      "distance_note": "The surviving copy is a twelfth- or thirteenth-century manuscript of the church of St Martin in Pozsony (Bratislava), per the edition's heading (the scan is hard to read at that point). The year notes run from 997 into the 1200s. Whether the early notes were written close to the events or copied later is not stated in the edition read.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened. In the scan the years and the events are printed in separate columns, and the machine-read text lists them apart; where this map pairs a year with an event, the pairing is Claude's.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "stephen-admonitions",
+      "type": "primary text",
+      "reference": "Libellus de institutione morum (Book on the teaching of good conduct), also called the Admonitions: advice addressed in the name of King Stephen to his son, Duke Emeric. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 299–309.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "later",
+      "distance_note": "The text speaks as Stephen to his son. The edition prints it from a fifteenth-century paper manuscript in the Palatine library in Vienna (Endlicher ed., p. 299), so the surviving copy is some 400 years later than Stephen. Who actually wrote it, and when, is not stated in the edition read.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "stephen-decrees",
+      "type": "primary text",
+      "reference": "Decrees of King Stephen of Hungary, in two books (Decretorum libri II). Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 310–324.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "later",
+      "distance_note": "Laws given in Stephen's name. The edition prints them from a twelfth-century parchment manuscript of the abbey of Admont in Styria and a fifteenth-century paper manuscript in Vienna (Endlicher ed., p. 310), so the oldest copy used is about a century after Stephen.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "ladislaus-decrees",
+      "type": "primary text",
+      "reference": "Decree I of King Ladislaus of Hungary: the canons of the synod held at Szabolcs (Zaboicz) in 1092. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 325–333.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "later",
+      "distance_note": "The prologue gives the date and place of the synod (Endlicher ed., p. 326). The edition prints the text from a fifteenth-century paper manuscript in Vienna (p. 325), so the surviving copy is some 350 years later.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "coloman-decrees",
+      "type": "primary text",
+      "reference": "Decree of King Coloman of Hungary as compiled by Albricus (Decretum Colomanni regis ab Albrico compilatum), with Coloman's law for the Jews of his kingdom. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 358–372.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "later",
+      "distance_note": "Albricus addresses his compilation to Archbishop Seraphin and says he was asked to set down the decrees of a council held under Coloman (Endlicher ed., pp. 358–360). The edition prints both texts from fifteenth-century paper manuscripts in Vienna (pp. 358, 371).",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "vita-gerardi",
+      "type": "primary text",
+      "reference": "Vita sancti Gerardi, Moresanae ecclesiae episcopi (Life of Saint Gerard, bishop of the church of Marosvár or Csanád), the longer Life. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 205–234.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "later",
+      "distance_note": "The Life tells of Gerard's death in 1047 and of later miracles. The edition prints it from a manuscript of the Palatine library in Vienna (Endlicher ed., p. 205). When it was written is not stated in the edition read.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "status-regni-bela-iii",
+      "type": "primary text",
+      "reference": "Status regni Hungariae sub Bela III rege (The state of the kingdom of Hungary under King Béla III): a short list of the king's lands, archbishops, bishops and yearly revenues. Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 245–246.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "It speaks of Béla as the reigning king (“In regno Bele regis”) and survives in a twelfth-century manuscript of the royal library in Paris, per the edition (Endlicher ed., p. 245).",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "coloman-charters",
+      "type": "primary text",
+      "reference": "Charters of King Coloman of Hungary for Dalmatia: his oath to the citizens of Trogir (1108) and his privilege for the clergy of the church of Rab (Arbe, 1111). Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 376–378.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "contemporary",
+      "distance_note": "Both documents carry their own dates (Endlicher ed., pp. 376–377). Endlicher prints them not from the originals but from the work of Ioannes Lucius on the kingdom of Dalmatia (“E Lucio de regno Dalmatiae”).",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. Newer editions exist but have not been opened. The texts come to Endlicher second-hand, from Lucius' book of the 1600s.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
+    },
+    {
+      "id": "anonymus-endlicher",
+      "type": "primary text",
+      "reference": "Anonymus (the anonymous notary of King Béla), Gesta Hungarorum (Deeds of the Hungarians). Latin text in S. L. Endlicher (ed.), Rerum Hungaricarum monumenta Arpadiana (St. Gallen, 1849), pp. 1–54, printed from a parchment manuscript in the Palatine library in Vienna.",
+      "link": "https://archive.org/details/rerumhungaricar00hispgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "later",
+      "distance_note": "The same work as the one read in Martyn Rady's English translation (see that source). This record is for the Latin text in Endlicher's edition, used where the Latin wording matters.",
+      "edition_used": "Endlicher 1849, in the Internet Archive scan of the Oxford copy. The edition's heading gives the manuscript's century as the fourteenth, read from the scan; newer editions exist but have not been opened.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
+        "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). English renderings on this map are Claude's own."
+      }
     }
   ]
 }

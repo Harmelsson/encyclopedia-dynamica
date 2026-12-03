@@ -1,0 +1,129 @@
+{
+  "id": "king-coloman",
+  "title": "Coloman, king of Hungary, Croatia and Dalmatia",
+  "kind": "person",
+  "aliases": [
+    "King Coloman",
+    "Columbanus",
+    "Colomannus"
+  ],
+  "fact_summary": "King after Ladislaus. His oath to Trogir is dated 1108, the twelfth year of his reign, and the Pozsony annals give him 22 years. He ordered Hartvic's Life of Stephen, and his laws say strigae do not exist.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The Pozsony annals say that when King Ladislaus and his brother Duke Lambert died, “Coloman and his brother Almus succeed”, and later that Almus and his son Béla were blinded and Coloman died, followed by his son Stephen.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 56–57"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "In his oath to the citizens of Trogir, dated May 1108, “the twelfth year of my reign”, he calls himself “king of Hungary, Croatia and Dalmatia”.",
+      "sources": [
+        {
+          "id": "coloman-charters",
+          "locator": "Endlicher ed., p. 376"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "The Pozsony annals' list of reigns gives him 22 years.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 58"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Read in the scan; the numeral reads cleanly, but such lists are easily miscopied.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Albricus, who compiled his decrees, calls him “our most Christian King Columbanus” and says he relaxed Stephen's harsher laws once the faith had grown strong.",
+      "sources": [
+        {
+          "id": "coloman-decrees",
+          "locator": "Endlicher ed., p. 359"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Hartvic dedicates his Life of Stephen to him, saying the king ordered it.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 163"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "When exactly did his reign begin and end? Only the reckoning from the Trogir oath and the reign list has been read."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-coloman-charters"
+    },
+    {
+      "entry": "ws-coloman-albricus"
+    },
+    {
+      "entry": "ws-hartvic-crown"
+    },
+    {
+      "entry": "ws-pozsony-annals"
+    },
+    {
+      "concept": "ladislaus-i"
+    },
+    {
+      "concept": "strigae-in-the-laws"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

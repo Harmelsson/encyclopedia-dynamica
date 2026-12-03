@@ -1,0 +1,67 @@
+{
+  "id": "adalbert-of-prague",
+  "title": "Bishop Adalbert, martyred in 997",
+  "kind": "person",
+  "aliases": [
+    "Bishop Adalbert"
+  ],
+  "fact_summary": "The bishop whose martyrdom opens the Pozsony annals, in 997. The Hungarian-Polish Chronicle says a Bishop Adalbert baptised Stephen.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The Pozsony annals begin: “997. Bishop Adalbert was martyred.”",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The Hungarian-Polish Chronicle says “the worthy Bishop Adalbert” baptised the infant and named him Stephen.",
+      "sources": [
+        {
+          "id": "cronica-hungaro-polonica",
+          "locator": "Endlicher ed., p. 67"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Are these the same Adalbert, and is he Adalbert of Prague? The texts read give no see. (He is not Adalbert of Magdeburg, who continued Regino's chronicle and has his own page.)"
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-pozsony-annals"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "concept": "adalbert-of-magdeburg"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

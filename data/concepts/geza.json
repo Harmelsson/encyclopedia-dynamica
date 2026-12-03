@@ -1,0 +1,93 @@
+{
+  "id": "geza",
+  "title": "Géza (Geyza), prince of the Hungarians, father of Stephen",
+  "kind": "person",
+  "aliases": [
+    "Geyza",
+    "Prince Géza"
+  ],
+  "fact_summary": "The ruler of the Hungarians before Stephen. The Pozsony annals date his death to 998, the Hungarian-Polish Chronicle to 997.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The Pozsony annals: “998. Geyza, prince of the Hungarians, died.”",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The Hungarian-Polish Chronicle: Géza left this world “in the year of the Lord's incarnation 997”.",
+      "sources": [
+        {
+          "id": "cronica-hungaro-polonica",
+          "locator": "Endlicher ed., p. 67"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Hartvic counts Stephen's embassy for the crown from Géza's death: “in the fourth year after his father's death”.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 172"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c2"
+      ],
+      "what_differs": "The year of his death: 998 in the Pozsony annals, 997 in the Hungarian-Polish Chronicle."
+    }
+  ],
+  "links": [
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "entry": "ws-pozsony-annals"
+    },
+    {
+      "entry": "ws-hartvic-crown"
+    },
+    {
+      "concept": "arpad-dynasty"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

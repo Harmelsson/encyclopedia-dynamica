@@ -1,0 +1,201 @@
+{
+  "id": "ws-vita-gerardi-martyrdom",
+  "title": "The Life of Saint Gerard: the pagan uprising of 1047 and Gerard's death at Pest",
+  "short_title": "Gerard's martyrdom",
+  "layer": "written source",
+  "fact_summary": "The Life of Saint Gerard tells that, in a revolt against King Peter, crowds at Pest asked to live by pagan rites, and that Bishop Gerard and his companions, on their way to meet Dukes Endre and Levente, were stoned at the Danube crossing at Pest. Gerard was thrown from the hill called Kreenfeld and killed in 1047.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1047,
+    "to": 1047,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The Life says that when great discord arose between King Peter and the Hungarians, they sent envoys to Poland for the sons of Wazul, Endre, Béla and Levente. Béla stayed; Endre and Levente came, and the whole multitude of Hungarians gathered to them at Pest.",
+      "sources": [
+        {
+          "id": "vita-gerardi",
+          "locator": "Endlicher ed., p. 227–228"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "There, it says, the crowd asked to be allowed to live in the rite of the pagans, kill the bishops and clergy, destroy churches and worship idols, and were allowed. The first to dedicate himself to demons shaved his head in the pagan way; all did the same, and began to eat horse meat.",
+      "sources": [
+        {
+          "id": "vita-gerardi",
+          "locator": "Endlicher ed., p. 228"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. The scan prints this first man's name unclearly; later the text calls the leader of the killers Vata.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Gerard, with Bishops Bestrid, Budi and Beneta and Count Zonug, left Alba (Székesfehérvár) for Buda to welcome Endre and Levente. At a place called Diód he said mass in the church of St Sabina and told the others they would all be martyred that day, except Beneta.",
+      "sources": [
+        {
+          "id": "vita-gerardi",
+          "locator": "Endlicher ed., p. 228–229"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "At the port of Pest, “Vata and his accomplices, full of demons”, stoned the bishops. They overturned Gerard's cart, put him in a two-wheeled cart and sent it down “from the hill Kreenfeld”, pierced his breast with a lance while he still breathed, and crushed his head on a stone, “in the year of the Lord 1047”.",
+      "sources": [
+        {
+          "id": "vita-gerardi",
+          "locator": "Endlicher ed., p. 229"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Bishop Budi was also stoned to death; Bestrid died of his wounds on the third day; Beneta was rescued by Duke Endre; Count Zonug and the bishops' households were killed.",
+      "sources": [
+        {
+          "id": "vita-gerardi",
+          "locator": "Endlicher ed., p. 229–230"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "The Pozsony annals, in the note Claude pairs with 1047, say that “Bishops Gerard and Modestus are killed, and King Peter is blinded by treachery, and Andrew is raised as king”.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55–56"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The years and the events are printed in separate columns in the scan. Claude paired them in order; the pairing fits other dated sources for 997–1000 and 1047, but a slip of one line would move every event in the block.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The Life gives the year directly: 1047.",
+      "sources": [
+        {
+          "id": "vita-gerardi",
+          "locator": "Endlicher ed., p. 229"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "d2",
+      "kind": "evidence",
+      "text": "The Life also says Gerard went to his martyrdom “in the eleventh year after the death of the holy King Stephen”.",
+      "sources": [
+        {
+          "id": "vita-gerardi",
+          "locator": "Endlicher ed., p. 227"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c5",
+        "c6"
+      ],
+      "what_differs": "Who died with Gerard. The Life names Bishops Budi and Bestrid; the Pozsony annals name a Bishop Modestus, whom the Life does not mention."
+    },
+    {
+      "id": "x2",
+      "claims": [
+        "d1",
+        "d2"
+      ],
+      "what_differs": "The year. The Life gives 1047, but also says “the eleventh year after Stephen's death”; if Stephen died in 1038, as Claude's pairing of the Pozsony annals has it, the eleventh year would be about 1048–1049. Either one of the counts is loose, or the pairing is off."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Where exactly was the hill “Kreenfeld”? The Life places it at the Danube crossing at Pest, but the text read does not say more."
+    },
+    {
+      "text": "When was this Life written? The edition gives no date."
+    }
+  ],
+  "links": [
+    {
+      "concept": "gerard-of-csanad"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "entry": "ws-pozsony-annals"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}
