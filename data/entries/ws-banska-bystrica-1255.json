@@ -1,0 +1,146 @@
+{
+  "id": "ws-banska-bystrica-1255",
+  "title": "Miners' town of Bistricia: gold, silver and the Saxon duel, 1255",
+  "short_title": "Banská Bystrica, 1255",
+  "layer": "written source",
+  "fact_summary": "In 1255 Béla IV gave the guests of the new town of Bistricia near Lypzhew a liberty: they could search for gold, silver and other metals throughout the county of Zolum, paying a tenth of the gold and an eighth of other metals, and fight duels with round shields and swords “as the custom of the Saxons holds”.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1255,
+    "to": 1255,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 3,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The liberty is for “our guests of the new town of Bistricia near Lypzhew”. They elect their parish priest, to be presented to the archbishop of Esztergom, and each year elect a mayor or judge, before whom alone they answer anywhere in Hungary.",
+      "sources": [
+        {
+          "id": "banska-bystrica-1255",
+          "locator": "Endlicher ed., p. 489"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "They may search for gold, silver and all other metals throughout the county of Zolum, in lands, woods and fields. From a gold mine they pay a tenth, from silver and all other metals an eighth.",
+      "sources": [
+        {
+          "id": "banska-bystrica-1255",
+          "locator": "Endlicher ed., p. 489–490"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "In a case judged by duel, if the accuser is of their liberty or nation, the duel is fought “with a round shield and swords, as the custom of the Saxons holds” (prout Saxonum obtinet consuetudo); if the accuser is an outsider, the king decides the manner.",
+      "sources": [
+        {
+          "id": "banska-bystrica-1255",
+          "locator": "Endlicher ed., p. 490"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "They are free of the counts of Zolum, go to war under the king's banner when he goes in person, and enjoy the same freedom from toll “as our guests of Schelmicz-banya”.",
+      "sources": [
+        {
+          "id": "banska-bystrica-1255",
+          "locator": "Endlicher ed., p. 490–491"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Given by Master Smaragdus, provost of Alba and vice-chancellor, in 1255, the twentieth year of the reign.",
+      "sources": [
+        {
+          "id": "banska-bystrica-1255",
+          "locator": "Endlicher ed., p. 491"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: it gives the year 1255 and the twentieth year of the reign.",
+      "sources": [
+        {
+          "id": "banska-bystrica-1255",
+          "locator": "Endlicher ed., p. 491"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Is this Bistricia the town now called Banská Bystrica, and Schelmicz-banya the town now called Banská Štiavnica? The charter's mentions of the county of Zolum and of Lypzhew suggest so, but the identifications are Claude's, not the text's."
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "entry": "ws-spis-saxons-1271"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "id": "ws-gyor-1271",
+  "title": "Győr's guests moved into the castle, with the rights of Alba, 1271",
+  "short_title": "Győr, 1271",
+  "layer": "written source",
+  "fact_summary": "In 1271 Stephen V moved the guests of Győr into the castle of Győr with the same liberty as the citizens of Alba, freed them from the count of Győr, and ordered all merchants travelling between Austria and Hungary to set down their goods at Győr for exchange.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1271,
+    "to": 1271,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 3,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Stephen says it pleased him “to move our guests of Iaurinum into the castle of Iaurinum, to stay in that castle from now on, in the same liberty that our citizens and guests of Alba enjoy”, free of the judgment of the count of Győr.",
+      "sources": [
+        {
+          "id": "gyor-1271",
+          "locator": "Endlicher ed., p. 526"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "They elect a mayor from the castle, to be confirmed by the king, and have a free market inside and outside the castle; the count of Győr keeps only the toll of the Saturday market in the village of Győr.",
+      "sources": [
+        {
+          "id": "gyor-1271",
+          "locator": "Endlicher ed., p. 526–527"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "“All merchants coming down from Austria into Hungary, and going from Hungary into Austria, shall set down their goods in the castle of Iaurinum to make exchange.”",
+      "sources": [
+        {
+          "id": "gyor-1271",
+          "locator": "Endlicher ed., p. 528"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "“Because the poverty of these guests of Győr is plain to us”, the one part of the liberty of Alba they do not get is the duty to go to war with the king or a baron. They also have a free landing place on the Danube.",
+      "sources": [
+        {
+          "id": "gyor-1271",
+          "locator": "Endlicher ed., p. 528"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Given by Master Benedict, provost of Arad and vice-chancellor, in 1271, the second year of the reign.",
+      "sources": [
+        {
+          "id": "gyor-1271",
+          "locator": "Endlicher ed., p. 528–529"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: it gives the year 1271 and the second year of the reign.",
+      "sources": [
+        {
+          "id": "gyor-1271",
+          "locator": "Endlicher ed., p. 528–529"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "stephen-v"
+    },
+    {
+      "entry": "ws-gyor-toll-1255"
+    },
+    {
+      "entry": "ws-trnava-1238"
+    },
+    {
+      "entry": "ws-sopron-1277"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

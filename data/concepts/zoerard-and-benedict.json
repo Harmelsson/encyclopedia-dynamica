@@ -42,6 +42,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "The Legend of Saint Ladislaus says that under Ladislaus, with papal authority, “the blessed Andrew and Benedict” were raised as saints together with Stephen, Emeric and Gerard.",
+      "sources": [
+        {
+          "id": "legenda-ladislai",
+          "locator": "Endlicher ed., p. 240"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "links": [
@@ -50,6 +67,9 @@
     },
     {
       "concept": "maurus"
+    },
+    {
+      "entry": "ws-legenda-ladislai"
     }
   ],
   "review": {

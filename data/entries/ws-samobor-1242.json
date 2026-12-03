@@ -1,0 +1,166 @@
+{
+  "id": "ws-samobor-1242",
+  "title": "Samobor's liberty from Béla's brother Coloman, confirmed 1242",
+  "short_title": "Samobor, 1242",
+  "layer": "written source",
+  "fact_summary": "In 1242 the guests of Samobor near the castle of Osekich asked Béla IV to confirm the liberty given them by “Coloman … our late dearest brother”, whom he calls king, on the model of the guests of Petrinja. Béla copied its terms: their own mayor, and a hundredfold repayment of any damage done by the ban.",
+  "place": {
+    "lon": 17.383,
+    "lat": 45.832,
+    "precision": "approximate",
+    "role": "issued at",
+    "label": "Virovitica (Wereuze)",
+    "note": "Pinned by Claude at Virovitica in Croatia, because the charter is given “in the village of Wereuze”, which Claude reads as Verőce, the town now called Virovitica. That reading is Claude's own; the edition does not identify the place. The pin marks where the charter was issued, not Zagreb or Samobor."
+  },
+  "time": {
+    "from": 1242,
+    "to": 1242,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 2,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Béla says “our guests of Zamobor, near the castle of Osekich”, asked him to confirm the liberty granted them “by the grace and foresight of Coloman, king of pious memory, our late dearest brother”, after the liberty given to the guests of Petrinja, and that he saw its text in his brother's privilege.",
+      "sources": [
+        {
+          "id": "samobor-1242",
+          "locator": "Endlicher ed., p. 456"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "No judge but the mayor they freely elect may judge them. If the ban does them damage worth one mark, he is to repay it a hundredfold; they owe the ban only lodging in their houses and are to be paid for anything else.",
+      "sources": [
+        {
+          "id": "samobor-1242",
+          "locator": "Endlicher ed., p. 456–457"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Each year they pay the king a hundred pensae as tax and thirty pensae for the toll of the market.",
+      "sources": [
+        {
+          "id": "samobor-1242",
+          "locator": "Endlicher ed., p. 457"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "“Given in the village of Wereuze” in 1242, in the eighth year of the reign.",
+      "sources": [
+        {
+          "id": "samobor-1242",
+          "locator": "Endlicher ed., p. 457"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Master Roger calls him “Duke Coloman, the king's brother”, at the battle on the Sajó.",
+      "sources": [
+        {
+          "id": "rogerius-carmen",
+          "locator": "Endlicher ed., p. 275"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: given “in the village of Wereuze” in 1242, in the eighth year of the reign.",
+      "sources": [
+        {
+          "id": "samobor-1242",
+          "locator": "Endlicher ed., p. 457"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c5"
+      ],
+      "what_differs": "What Coloman, Béla's brother, is called. Here Béla calls him king, and by then he was dead. Master Roger, writing of the battle on the Sajó in 1241, calls him Duke Coloman. Neither text explains the title."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Of what was Béla's brother Coloman king? The charter does not say."
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "duke-coloman"
+    },
+    {
+      "entry": "ws-zagreb-gradec-1242"
+    },
+    {
+      "entry": "ws-rogerius-sajo"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

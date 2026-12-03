@@ -1,0 +1,152 @@
+{
+  "id": "ws-spis-saxons-1271",
+  "title": "The Saxons of Spiš: 300 marks and fifty lances, 1271",
+  "short_title": "Spiš Saxons, 1271",
+  "layer": "written source",
+  "fact_summary": "Soon after Béla IV's death, his son Stephen V renewed the liberty of the Saxon guests of Spiš: they paid 300 marks of fine silver a year, sent fifty armed lancers, and elected their own count, who judged their cases at Leuocha, “the chief town of the province”.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1271,
+    "to": 1271,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 3,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Stephen says that “when, by the passing of the lord Béla, illustrious king of Hungary, our dearest father, the government of the kingdom came to us by right of succession”, it pleased him to renew the liberty “of our faithful guests, the Saxons of Scepus”.",
+      "sources": [
+        {
+          "id": "spis-saxons-1271",
+          "locator": "Endlicher ed., p. 522"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Each year at the feast of St Martin they pay 300 marks of fine silver, by the weight of Buda, and are then free of all other levies. When the king goes to war, inside or outside the kingdom, they come with fifty armed lancers under the royal banner.",
+      "sources": [
+        {
+          "id": "spis-saxons-1271",
+          "locator": "Endlicher ed., p. 523"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "“Because they have often shed their blood in our battles”, they may elect among themselves a count or judge, who with the count of the province judges their cases “in Leuocha, the chief town of the province”, by their own law.",
+      "sources": [
+        {
+          "id": "spis-saxons-1271",
+          "locator": "Endlicher ed., p. 523"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "They may not be summoned before the king outside the province, “above all because they are simple men and cannot get on in the law of the nobles, being intent on farming and labour”. They may fish, hunt, clear woods for ploughland, and search for ores and metals in the mountains.",
+      "sources": [
+        {
+          "id": "spis-saxons-1271",
+          "locator": "Endlicher ed., p. 524–525"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Given by Master Benedict, provost of Arad and vice-chancellor, in 1271, on the eighth day before the Kalends of December (24 November, Claude's reckoning), in the fourteenth indiction and the second year of the reign.",
+      "sources": [
+        {
+          "id": "spis-saxons-1271",
+          "locator": "Endlicher ed., p. 525"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: it gives the eighth day before the Kalends of December 1271, the fourteenth indiction and the second year of the reign.",
+      "sources": [
+        {
+          "id": "spis-saxons-1271",
+          "locator": "Endlicher ed., p. 525"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Is “Leuocha” the town now called Levoča? The identification is Claude's; the charter calls it only the chief town of the province."
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "stephen-v"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "entry": "ws-kezmarok-1269"
+    },
+    {
+      "entry": "ws-banska-bystrica-1255"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

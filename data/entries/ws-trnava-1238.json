@@ -1,0 +1,149 @@
+{
+  "id": "ws-trnava-1238",
+  "title": "Trnava made a town of guests, 1238",
+  "short_title": "Trnava, 1238",
+  "layer": "written source",
+  "fact_summary": "Béla IV gave the place called Zombathely in the county of Pozsony, “most suitable for gathering guests”, a liberty: the guests belonged to the crown alone, chose their own mayor, fought no judicial duels, and paid toll on the same terms as the citizens of Alba.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1238,
+    "to": 1238,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 3,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Béla says that “in the county of Pozsony the place called Zombathely seems most suitable for gathering guests”, and grants a liberty to those living there and to those who wish to come in future. They belong specially to the royal crown and may not be given to anyone's jurisdiction.",
+      "sources": [
+        {
+          "id": "trnava-1238",
+          "locator": "Endlicher ed., p. 445"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "They go to war only when the king goes in person, sending one fully equipped soldier for every hundred households. No judicial duel is to be fought among them; a case is settled by the oath of twelve men.",
+      "sources": [
+        {
+          "id": "trnava-1238",
+          "locator": "Endlicher ed., p. 445"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "They answer only to the king or to the mayor they elect, who judges all cases, civil and criminal. “In the payment of toll they are to be counted under the same law as the citizens of Alba.”",
+      "sources": [
+        {
+          "id": "trnava-1238",
+          "locator": "Endlicher ed., p. 445"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "The mayor, with twelve of the better men of the town, may punish crimes with death, except where a nobleman is accused. They elect their parish priest freely and pay their tithes in sheaves “after the custom of the Germans”, and free people may come from anywhere to live among them.",
+      "sources": [
+        {
+          "id": "trnava-1238",
+          "locator": "Endlicher ed., p. 446"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Given by Master Stephen, chancellor, in 1238, “the third year of our reign”.",
+      "sources": [
+        {
+          "id": "trnava-1238",
+          "locator": "Endlicher ed., p. 447"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: it gives the year 1238 and the third year of the reign.",
+      "sources": [
+        {
+          "id": "trnava-1238",
+          "locator": "Endlicher ed., p. 447"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "What were the rights of “the citizens of Alba”, which this charter and others use as a model? That charter is not among the documents read."
+    },
+    {
+      "text": "Is Zombathely in the county of Pozsony the town now called Trnava? Endlicher prints the charter from the archive of Tyrnavia, but the text itself names only Zombathely."
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "entry": "ws-gyor-1271"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

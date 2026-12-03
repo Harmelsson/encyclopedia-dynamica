@@ -1,0 +1,155 @@
+{
+  "id": "ws-sopron-1277",
+  "title": "Sopron's citizens gave their sons as hostages to keep the castle, 1277",
+  "short_title": "Sopron, 1277",
+  "layer": "written source",
+  "fact_summary": "In 1277 King Ladislaus confirmed the liberties of Sopron given by Béla IV and Stephen V. He praised the citizens for keeping the castle against the king of Bohemia, who had seized many castles while Ladislaus was a child: they had handed their sons to that king as hostages, and got the castle back while their sons stayed with him.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1277,
+    "to": 1277,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 3,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Ladislaus says the citizens of Supronium asked him to keep the liberty granted by “our dearest forebears, Béla our grandfather and Stephen our father”.",
+      "sources": [
+        {
+          "id": "sopron-1277",
+          "locator": "Endlicher ed., p. 545"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "He praises their loyalty “in keeping our castle of Sopron and in all else against the king of the Bohemians, the chief enemy of our kingdom, who in our tender age did not fear to commit much wasting and plunder in our kingdom and had many of our castles seized by force and fraud”. Forced by necessity, they had handed their sons to the king of Bohemia as hostages, and “restored the castle to us unharmed, their sons remaining with that king”.",
+      "sources": [
+        {
+          "id": "sopron-1277",
+          "locator": "Endlicher ed., p. 545–546"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Their mayor, elected each year on the feast of St George, judges all cases, even of bloodshed and killing, “after the manner of the citizens of Alba and of the other guests in our kingdom”.",
+      "sources": [
+        {
+          "id": "sopron-1277",
+          "locator": "Endlicher ed., p. 546"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "When he was travelling “to the lord Rudolf, king of the Romans, for the reform of the state of our kingdom” and stopped at Sopron, he saw the old damage to the castle and gave the citizens a twentieth of the grain tithes of the county for its repair.",
+      "sources": [
+        {
+          "id": "sopron-1277",
+          "locator": "Endlicher ed., p. 546"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "They have a free market every Tuesday; merchants from outside the kingdom pay the usual toll. Given by Master Thomas, bishop-elect of Alba and vice-chancellor, in 1277, the sixth year of the reign.",
+      "sources": [
+        {
+          "id": "sopron-1277",
+          "locator": "Endlicher ed., p. 547–548"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: it gives the year 1277 and the sixth year of the reign.",
+      "sources": [
+        {
+          "id": "sopron-1277",
+          "locator": "Endlicher ed., p. 548"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Which king of Bohemia is meant? The charter does not name him."
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "ladislaus-1270s"
+    },
+    {
+      "concept": "stephen-v"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "entry": "ws-pozsony-1291"
+    },
+    {
+      "entry": "ws-cuman-laws-1279"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "id": "ws-zagreb-gradec-1242",
+  "title": "A free town on the hill of Grech at Zagreb, 1242",
+  "short_title": "Zagreb, Grech hill, 1242",
+  "layer": "written source",
+  "fact_summary": "In November 1242, the year after the Mongol invasion, Béla IV founded a free town on the hill of Grech at Zagreb “for the security of the border”. Its guests elected their own judge every year, held markets twice a week, sent ten soldiers for the king's campaigns, and promised to wall the hill at their own cost.",
+  "place": {
+    "lon": 17.383,
+    "lat": 45.832,
+    "precision": "approximate",
+    "role": "issued at",
+    "label": "Virovitica (Vereucha)",
+    "note": "Pinned by Claude at Virovitica in Croatia, because the charter is given “apud Vereucha”, which Claude reads as Verőce, the town now called Virovitica. That reading is Claude's own; the edition does not identify the place. The pin marks where the charter was issued, not Zagreb or Samobor."
+  },
+  "time": {
+    "from": 1242,
+    "to": 1242,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Béla writes that it pleased him “to build a free town in Zagreb on the hill of Grech (in monte Grech) and to call guests there, and to fortify that part of the kingdom for the security of the border”, with the approval of Dionysius, ban of all Slavonia, and the other princes.",
+      "sources": [
+        {
+          "id": "zagreb-gradec-1242",
+          "locator": "Endlicher ed., p. 452"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "If the guests are robbed anywhere in Hungary, Dalmatia, Croatia or Slavonia, the lord of the land where it happened must repay them or produce the robber. They pay no tolls within the king's lands.",
+      "sources": [
+        {
+          "id": "zagreb-gradec-1242",
+          "locator": "Endlicher ed., p. 452"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Fines are set for insults, slaps, pulling hair and wounding. No case is to be decided by judicial duel, but by witnesses and oaths. The citizens may freely elect a judge each year, to be presented to the king.",
+      "sources": [
+        {
+          "id": "zagreb-gradec-1242",
+          "locator": "Endlicher ed., p. 452–454"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "A market is to be held on Mondays and Thursdays, with a daily market besides. When the king leads an army to the coast, to Carinthia or to Austria, the town sends ten armed soldiers; when he comes, it gives him twelve oxen, a thousand loaves and four barrels of wine. It is free of these services for five years.",
+      "sources": [
+        {
+          "id": "zagreb-gradec-1242",
+          "locator": "Endlicher ed., p. 454–455"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "“Of their own free will” the citizens took on themselves to wall the hill of Grech with a very strong wall at their own cost.",
+      "sources": [
+        {
+          "id": "zagreb-gradec-1242",
+          "locator": "Endlicher ed., p. 455"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Sealed with a golden bull and “given apud Vereucha” by Master Benedict, provost of Alba, chancellor and archbishop-elect of Kalocsa, in 1242, on the sixteenth day before the Kalends of December (16 November, Claude's reckoning), in the eighth year of the reign.",
+      "sources": [
+        {
+          "id": "zagreb-gradec-1242",
+          "locator": "Endlicher ed., p. 455"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: given “apud Vereucha” on the sixteenth day before the Kalends of December 1242, in the eighth year of the reign.",
+      "sources": [
+        {
+          "id": "zagreb-gradec-1242",
+          "locator": "Endlicher ed., p. 455"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "How far did the Mongol invasion of 1241–1242 lead to this foundation? The charter speaks of the security of the border but does not mention the Tartars."
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "entry": "ws-samobor-1242"
+    },
+    {
+      "entry": "ws-pest-privilege-1244"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

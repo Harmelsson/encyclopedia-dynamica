@@ -1,0 +1,132 @@
+{
+  "id": "ws-gyor-toll-1255",
+  "title": "What German and Hungarian carts paid at Győr, 1255",
+  "short_title": "Győr tolls, 1255",
+  "layer": "written source",
+  "fact_summary": "In 1255 Béla IV told the count of Győr and the toll-takers at Győr, Abda and Fizegtu to take no more than the old rates, which the bishop of Győr had written down: a German cart paid twice what a Hungarian cart did, and a cart of the Latin guests paid a ferto.",
+  "place": {
+    "precision": "unknown",
+    "label": "Given “in Chburgou”, a place Claude has not identified"
+  },
+  "time": {
+    "from": 1255,
+    "to": 1255,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 2,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Béla writes to the count of Győr and the toll-takers “of Iaurinum, of Abada and of Fizegtu” that he has received the letter of the venerable father O., bishop of Győr, on the form of the tolls “as observed of old”.",
+      "sources": [
+        {
+          "id": "gyor-toll-1255",
+          "locator": "Endlicher ed., p. 491"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "From every German cart coming into Hungary the toll-takers take four deniers and the count two; from Hungarian carts the toll-takers take two deniers, and the count one for every two carts.",
+      "sources": [
+        {
+          "id": "gyor-toll-1255",
+          "locator": "Endlicher ed., p. 491–492"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "From a hundred marks of pepper they take one mark of pepper, and from a hundred gloves two gloves; from a cart of the Latin guests (hospitum latinorum), a ferto. German travellers on foot pay nothing.",
+      "sources": [
+        {
+          "id": "gyor-toll-1255",
+          "locator": "Endlicher ed., p. 492"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "He forbids them, on pain of heavy punishment, to take more than the old form. “Given in Chburgou, on the feast of St George”, 1255.",
+      "sources": [
+        {
+          "id": "gyor-toll-1255",
+          "locator": "Endlicher ed., p. 492–493"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: given “in Chburgou” on the feast of St George 1255.",
+      "sources": [
+        {
+          "id": "gyor-toll-1255",
+          "locator": "Endlicher ed., p. 493"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Who were the “Latin guests”, whose carts paid much more than German or Hungarian ones? The letter does not say."
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "entry": "ws-gyor-1271"
+    },
+    {
+      "entry": "ws-pest-toll-1255"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

@@ -7,7 +7,7 @@
     "Saint Ladislaus",
     "Ladizlaus"
   ],
-  "fact_summary": "King before Coloman. He presided over the synod of Szabolcs in 1092; the Pozsony annals give him a reign of 16 years.",
+  "fact_summary": "King before Coloman. He presided over the synod of Szabolcs in 1092; the Pozsony annals give him a reign of 16 years. A later Legend says he died on campaign against the Bohemians and was canonized in 1192.",
   "claims": [
     {
       "id": "c1",
@@ -42,6 +42,40 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "The Legend of Saint Ladislaus says he took the government of the kingdom while King Salomon was held in prison, but “did not hurry to be anointed, nor to be crowned king”.",
+      "sources": [
+        {
+          "id": "legenda-ladislai",
+          "locator": "Endlicher ed., p. 238"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "The Legend says he died on campaign against the Bohemians, was buried at Várad as he had asked, and was canonized “in the year of the Lord 1192”.",
+      "sources": [
+        {
+          "id": "legenda-ladislai",
+          "locator": "Endlicher ed., p. 241–243"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "links": [
@@ -56,6 +90,9 @@
     },
     {
       "concept": "strigae-in-the-laws"
+    },
+    {
+      "entry": "ws-legenda-ladislai"
     }
   ],
   "review": {

@@ -1,0 +1,132 @@
+{
+  "id": "ws-esztergom-toll-1288",
+  "title": "Merchants who went round Esztergom to dodge its toll, 1288",
+  "short_title": "Esztergom toll, 1288",
+  "layer": "written source",
+  "fact_summary": "In March 1288 King Ladislaus, saying he had lately come to his senses at Esztergom about his past wrongs, ruled for the chapter of Esztergom that merchants from Buda and Pest going to Győr must pay the Esztergom toll even if they went round the city by Dorog or Bánhida, and that German, Bohemian and Polish merchants paid on coloured cloth like everyone else.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1288,
+    "to": 1288,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 2,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Ladislaus says that “when lately at Esztergom we came to our senses about our past transgressions” (nuper nobis apud Strigonium resipiscere preteritis nostris de transgressionibus), the canons of Esztergom showed him their charters on the toll of Esztergom, once the king's and later given to their church, confirmed by King Emeric and by Béla, whom he calls “our renowned grandfather”.",
+      "sources": [
+        {
+          "id": "esztergom-toll-1288",
+          "locator": "Endlicher ed., p. 605–606"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Some merchants, to avoid the toll, would not enter the city and went past by Dorog or Bánhida (Banhida) on their way from Buda or Pest towards Győr. He rules that they must pay the full Esztergom toll at Győr, as if they had passed through the middle of the city, and that the church's toll-taker is to have a place in the toll-house of Győr.",
+      "sources": [
+        {
+          "id": "esztergom-toll-1288",
+          "locator": "Endlicher ed., p. 606–608"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Merchants “from beyond the Rhine or from France”, or from Venice, paid toll on all their goods, but merchants of Vienna, Regensburg and the near side of the Rhine paid only one pondus on a whole bale of coloured cloth. He rules that merchants of Austria, Vienna, Regensburg, all Bavarians, Saxons, Bohemians and Poles pay like the others.",
+      "sources": [
+        {
+          "id": "esztergom-toll-1288",
+          "locator": "Endlicher ed., p. 607–608"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Given by Thomas, bishop of Vác and chancellor, in 1288, in the sixteenth year of the reign, on the twelfth day before the Kalends of April (21 March, Claude's reckoning).",
+      "sources": [
+        {
+          "id": "esztergom-toll-1288",
+          "locator": "Endlicher ed., p. 609"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: it gives the twelfth day before the Kalends of April 1288 and the sixteenth year of the reign.",
+      "sources": [
+        {
+          "id": "esztergom-toll-1288",
+          "locator": "Endlicher ed., p. 609"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "What were the “past transgressions” the king says he repented of at Esztergom? The charter does not say."
+    }
+  ],
+  "links": [
+    {
+      "concept": "ladislaus-1270s"
+    },
+    {
+      "concept": "venice"
+    },
+    {
+      "entry": "ws-gyor-toll-1255"
+    },
+    {
+      "entry": "ws-gyor-1271"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

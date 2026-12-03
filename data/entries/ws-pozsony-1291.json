@@ -1,0 +1,150 @@
+{
+  "id": "ws-pozsony-1291",
+  "title": "Pozsony rebuilt after the German wars, 1291",
+  "short_title": "Pozsony, 1291",
+  "layer": "written source",
+  "fact_summary": "In December 1291 Andrew III gave a liberty to the guests of Pozsony, who had been scattered and burned out in the war between King Ladislaus and the king of Bohemia and by Duke Albert of Austria. They elected a judge with ten sworn men, were freed from tolls across the county, and the Jews of the town were given the same liberty as the citizens.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1291,
+    "to": 1291,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 3,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Andrew says the guests of the town of Pozsony had been scattered “by the savagery or fury of the Germans, in the time of the war between the lord King Ladislaus, our cousin (fratrem nostrum patruelem), and the king of the Bohemians, and also by Albert, duke of Austria and Styria”, and had suffered great loss by the burning of their houses.",
+      "sources": [
+        {
+          "id": "pozsony-1291",
+          "locator": "Endlicher ed., p. 623"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Each year from the feast of St George they elect a mayor or judge, who with ten sworn fellow citizens judges all cases among them. They pay nothing on their vineyards old or new, and no toll at the landing place of Pozsony towards Hainburg, at Chalow, at Zeuleus, at the crossing of the Morava or anywhere else in the county.",
+      "sources": [
+        {
+          "id": "pozsony-1291",
+          "locator": "Endlicher ed., p. 623–624"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "“The Jews living in that town are to have the same liberty as the citizens themselves”, saving the rights of the archbishop of Esztergom and the provost of Pozsony.",
+      "sources": [
+        {
+          "id": "pozsony-1291",
+          "locator": "Endlicher ed., p. 625"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Anyone from any village may come to live in Pozsony, and his lord may not stop him if he pays the usual land rent. Merchants of cloth, oxen and fish from any kingdom are to stop in the town and offer their goods for sale.",
+      "sources": [
+        {
+          "id": "pozsony-1291",
+          "locator": "Endlicher ed., p. 625–626"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Given by Master Theodore, provost of Alba and vice-chancellor, in 1291, on the fourth day before the Nones of December (2 December, Claude's reckoning), in the fourth indiction and the second year of the reign.",
+      "sources": [
+        {
+          "id": "pozsony-1291",
+          "locator": "Endlicher ed., p. 626–627"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: it gives the fourth day before the Nones of December 1291, the fourth indiction and the second year of the reign.",
+      "sources": [
+        {
+          "id": "pozsony-1291",
+          "locator": "Endlicher ed., p. 626–627"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "andrew-iii"
+    },
+    {
+      "concept": "ladislaus-1270s"
+    },
+    {
+      "concept": "jews-in-hungary"
+    },
+    {
+      "entry": "ws-sopron-1277"
+    },
+    {
+      "entry": "ws-jews-privilege-1251"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "ws-szatmar-germans-1230",
+  "title": "German settlers at Szatmár, who said they came with Queen Kejsle, 1230",
+  "short_title": "Szatmár Germans, 1230",
+  "layer": "written source",
+  "fact_summary": "In 1230 Andrew II granted a liberty to the German settlers of Szatmárnémeti on the river Szamos, “who said they had come to Hungary in the fidelity of Queen Kejsle”. Their mayor was to serve in the army with four archers “after the manner of the Saxons”.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1230,
+    "to": 1230,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 3,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Andrew grants the liberty, on the counsel of his barons and following his father King Béla, to “our Teutonic guests of Zathmar Nemethi living by the river Zamos, who said they had come to Hungary in the fidelity of the lady Queen Kejsle” (in fide domine regine Kejsle ad Hungariam conuenisse).",
+      "sources": [
+        {
+          "id": "szatmar-germans-1230",
+          "locator": "Endlicher ed., p. 426–427"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "“After the manner of the Saxons” (more Saxonum) their mayor is to go on campaign with the king, armed, with four archers. Only the king and the master of the treasury may judge them, and they may choose their own mayor with the agreement of greater and lesser alike.",
+      "sources": [
+        {
+          "id": "szatmar-germans-1230",
+          "locator": "Endlicher ed., p. 427"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Their landing place on the river is free of toll, so that neither the count of the castle of Szatmár nor the count of the king's chamber may trouble them over the toll of the bridge. They may keep any priest they want, free of the archdeacon of Sasvar, with Bishop Reinold of Transylvania agreeing.",
+      "sources": [
+        {
+          "id": "szatmar-germans-1230",
+          "locator": "Endlicher ed., p. 427"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Sealed with the king's golden bull and given by Ugrin, archbishop of Kalocsa and chancellor, in 1230, “the twenty-seventh year of our reign”.",
+      "sources": [
+        {
+          "id": "szatmar-germans-1230",
+          "locator": "Endlicher ed., p. 428"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: it gives the year 1230 and the twenty-seventh year of the reign.",
+      "sources": [
+        {
+          "id": "szatmar-germans-1230",
+          "locator": "Endlicher ed., p. 428"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Is the “Queen Kejsle” of this charter the Gisla who was Stephen's wife? The charter gives only the name. If so, the guests were claiming a tradition more than two hundred years old."
+    }
+  ],
+  "links": [
+    {
+      "concept": "hospites"
+    },
+    {
+      "concept": "andrew-ii"
+    },
+    {
+      "concept": "gisela"
+    },
+    {
+      "entry": "ws-andreanum-1224"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

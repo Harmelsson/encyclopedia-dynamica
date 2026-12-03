@@ -74,6 +74,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Andrew III's charter for Pozsony (1291) says “the Jews living in that town are to have the same liberty as the citizens themselves”, saving the rights of the archbishop of Esztergom and the provost of Pozsony.",
+      "sources": [
+        {
+          "id": "pozsony-1291",
+          "locator": "Endlicher ed., p. 625"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "contradictions": [
@@ -101,6 +118,9 @@
     },
     {
       "entry": "ws-ladislaus-szabolcs"
+    },
+    {
+      "entry": "ws-pozsony-1291"
     }
   ],
   "review": {

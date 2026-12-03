@@ -1,0 +1,201 @@
+{
+  "id": "ws-legenda-ladislai",
+  "title": "The Legend of Saint Ladislaus: the king who did not hurry to be crowned",
+  "short_title": "Legend of Ladislaus",
+  "layer": "written source",
+  "fact_summary": "An anonymous Life of King Ladislaus says he took the throne while King Salomon was held in prison, but did not hurry to be anointed or crowned; that under him Stephen, Emeric, Gerard and the hermits Andrew and Benedict were raised as saints; that he died on campaign against the Bohemians; and that he himself was canonized in 1192.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1192,
+    "to": 1500,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "It says Ladislaus's father was Béla I, king, brother of Andrew I, king, and that his brother “Magnus”, called Géza by his people, would have been honoured as a saint long ago “if there had not been fraternal discord between him and King Salomon”.",
+      "sources": [
+        {
+          "id": "legenda-ladislai",
+          "locator": "Endlicher ed., p. 235"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "After often defeating King Salomon and his supporters, and only when Salomon was “held in prison custody”, Ladislaus took the government of the kingdom with the consent of the princes and of all Hungary. “He did not hurry to be anointed, nor to be crowned king”, but had the royal insignia carried before him.",
+      "sources": [
+        {
+          "id": "legenda-ladislai",
+          "locator": "Endlicher ed., p. 238"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "When robbers of the Bissenians (Byssenorum) broke into the borders of Hungary and carried off men and women, he pursued them into a great wilderness; when the army was starving, he prayed, and a herd of deer and wild oxen walked tamely into the middle of the camp.",
+      "sources": [
+        {
+          "id": "legenda-ladislai",
+          "locator": "Endlicher ed., p. 239–240"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "“Having obtained the authority of the supreme pontiff”, he had the bodies of St Stephen the king, of his son St Emeric, of St Gerard the martyr, and of the blessed Andrew and Benedict raised as saints.",
+      "sources": [
+        {
+          "id": "legenda-ladislai",
+          "locator": "Endlicher ed., p. 240"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "It says the dukes of the Franks, Lotharingians and Alemans, setting out on pilgrimage to Jerusalem, asked him to be their leader; but before they came he went on campaign against the Bohemians, fell suddenly ill, and died. For three years, it says, the Hungarians held no dances and silenced all music.",
+      "sources": [
+        {
+          "id": "legenda-ladislai",
+          "locator": "Endlicher ed., p. 240–241"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "His body was being taken to Várad, where he had asked to be buried; when the bearers thought of turning to the nearer church of Alba because of the summer heat, the cart, it says, went towards Várad on its own while they slept.",
+      "sources": [
+        {
+          "id": "legenda-ladislai",
+          "locator": "Endlicher ed., p. 241–242"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "“In the year of the Lord 1192 his holy body was gloriously canonized.” Before that, it says, Stephen, son of Coloman, then king,, sent a dispute over a silver dish to Walter, bishop of Várad, who had it settled at Ladislaus's tomb.",
+      "sources": [
+        {
+          "id": "legenda-ladislai",
+          "locator": "Endlicher ed., p. 243"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The legend mentions the canonization of 1192, so it was written, or finished, after that year. The edition's manuscript is of the fifteenth century. The timeline shows 1192–1500 for these two clues.",
+      "sources": [
+        {
+          "id": "legenda-ladislai",
+          "locator": "Endlicher ed., p. 243"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "Worked out by Claude from a date in the text and from the age of the manuscript; neither gives the year of writing.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Who are “the dukes of the Franks, Lotharingians and Alemans” going to Jerusalem? The legend gives no names."
+    },
+    {
+      "text": "Are the “blessed Andrew and Benedict” the hermits Zoerard-Andrew and Benedict of Maurus's Life? The legend gives only the names."
+    }
+  ],
+  "links": [
+    {
+      "concept": "ladislaus-i"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "concept": "emeric"
+    },
+    {
+      "concept": "gerard-of-csanad"
+    },
+    {
+      "concept": "zoerard-and-benedict"
+    },
+    {
+      "concept": "pechenegs"
+    },
+    {
+      "entry": "ws-legenda-emerici"
+    },
+    {
+      "entry": "ws-ladislaus-szabolcs"
+    },
+    {
+      "entry": "ws-regestrum-varad"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}
