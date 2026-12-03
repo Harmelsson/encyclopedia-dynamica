@@ -1,0 +1,107 @@
+{
+  "id": "assembly-at-alba",
+  "title": "The yearly assembly at Alba (Székesfehérvár)",
+  "kind": "concept",
+  "aliases": [
+    "assembly at Alba"
+  ],
+  "fact_summary": "Royal decrees from 1222 to 1291 promise a yearly gathering at Alba, on the feast of the holy king Stephen, where the king or his deputy would hear complaints. What it was to be changes from decree to decree.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The Golden Bull of 1222: every year on the feast of the holy king the court is to be held at Alba; if the king cannot come, the palatine will hear cases in his place.",
+      "sources": [
+        {
+          "id": "golden-bull-1222",
+          "locator": "Endlicher ed., p. 413"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Andrew II's decree of 1231 repeats this, adds that the oppressed may complain there without fear, and that the prelates are to be present to hear the complaints of the poor.",
+      "sources": [
+        {
+          "id": "andrew-ii-decree-1231",
+          "locator": "Endlicher ed., p. 429"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Béla IV's decree of 1267: one of the three rulers is to come to Alba each year on the feast of the holy king, and two or three nobles from each county are to meet there.",
+      "sources": [
+        {
+          "id": "bela-iv-decree-1267",
+          "locator": "Endlicher ed., p. 514"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Andrew III's decree of 1291: once a year all barons and nobles must come to Alba to an assembly on the state of the kingdom and inquire how each baron has governed his counties.",
+      "sources": [
+        {
+          "id": "andrew-iii-decree-1291",
+          "locator": "Endlicher ed., p. 619"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Did these assemblies actually meet every year? The decrees promise them; none of the documents read records one taking place at Alba."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-golden-bull-1222"
+    },
+    {
+      "entry": "ws-andrew-ii-decree-1231"
+    },
+    {
+      "entry": "ws-bela-iv-decree-1267"
+    },
+    {
+      "entry": "ws-andrew-iii-decree-1291"
+    },
+    {
+      "concept": "golden-bull"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

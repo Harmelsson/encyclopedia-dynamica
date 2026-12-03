@@ -1,0 +1,200 @@
+{
+  "id": "ws-andrew-iii-decree-1291",
+  "title": "Andrew III's coronation promises, 1291",
+  "short_title": "Decree of 1291",
+  "layer": "written source",
+  "fact_summary": "After his coronation at Alba, Andrew III issued a decree in February 1291. He promised to restore church rights, to give no county away for ever, to give offices to no foreigners or commoners, to keep Ladislaus's just gifts but revoke the unjust ones, to abolish all tolls made in Ladislaus's time, and to meet all barons and nobles at Alba every year.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1291,
+    "to": 1291,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Andrew says that he was crowned “at Alba, in our cathedral place”, with the consent of the archbishops, bishops, barons and all the nobles, and had succeeded to the government “by right and order of birth”. The year of the coronation is left blank in the printed text.",
+      "sources": [
+        {
+          "id": "andrew-iii-decree-1291",
+          "locator": "Endlicher ed., p. 615"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "He will give no county of the kingdom for ever to churches, prelates, barons or nobles, and will give no offices, counties or castles “to newcomers or guests, or to pagans or commoners”.",
+      "sources": [
+        {
+          "id": "andrew-iii-decree-1291",
+          "locator": "Endlicher ed., p. 615–616"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "“Because the lord King Ladislaus, our brother, was of tender age, and the Tartars often invaded the kingdom of Hungary”, and the fathers and brothers of some nobles were killed defending it, Ladislaus's just gifts for service will be kept; his undue and unjust grants will be revoked.",
+      "sources": [
+        {
+          "id": "andrew-iii-decree-1291",
+          "locator": "Endlicher ed., p. 616"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "If a foreign power invades, “the nobles of our kingdom, and the Transylvanian Saxons who hold estates and behave in the manner of nobles”, are bound to stand by the king. “All tolls made in the time of King Ladislaus are to be rooted out completely.”",
+      "sources": [
+        {
+          "id": "andrew-iii-decree-1291",
+          "locator": "Endlicher ed., p. 617–618"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "“Once every year all the barons and nobles of our kingdom must come to Alba to an assembly” on the state of the kingdom, to inquire how each baron has kept the law in his counties and to receive reward or punishment.",
+      "sources": [
+        {
+          "id": "andrew-iii-decree-1291",
+          "locator": "Endlicher ed., p. 619"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Towers or castles built on churches, or elsewhere to do harm, are to be pulled down. The voivode of Transylvania may not lodge on the nobles or Saxons of Transylvania, nor the ban of Slavonia on the nobles of the lands by the Drava.",
+      "sources": [
+        {
+          "id": "andrew-iii-decree-1291",
+          "locator": "Endlicher ed., p. 618–620"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "Andrew III's charter for Pozsony, December 1291, calls him “the lord King Ladislaus, our cousin (fratrem nostrum patruelem)”.",
+      "sources": [
+        {
+          "id": "pozsony-1291",
+          "locator": "Endlicher ed., p. 623"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: given by Master Theodore, provost of Alba and vice-chancellor, in 1291, “on the eighth day before the Kalends of March” (22 February, Claude's reckoning), “in the first year of our reign”.",
+      "sources": [
+        {
+          "id": "andrew-iii-decree-1291",
+          "locator": "Endlicher ed., p. 620–621"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c3",
+        "c7"
+      ],
+      "what_differs": "What Andrew III calls Ladislaus. In this decree he is “our brother” (frater noster); in the Pozsony charter of the same year he is “our cousin”, literally “our brother on the father's side” (fratrem nostrum patruelem). The decree may be using the shorter form of the same word; the texts do not say."
+    }
+  ],
+  "links": [
+    {
+      "concept": "andrew-iii"
+    },
+    {
+      "concept": "ladislaus-1270s"
+    },
+    {
+      "concept": "assembly-at-alba"
+    },
+    {
+      "concept": "transylvanian-saxons"
+    },
+    {
+      "concept": "mongols"
+    },
+    {
+      "entry": "ws-bela-iv-decree-1267"
+    },
+    {
+      "entry": "ws-constitutions-1298"
+    },
+    {
+      "entry": "ws-pozsony-1291"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

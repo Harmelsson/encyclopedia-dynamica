@@ -58,6 +58,27 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "His charter for the Germans of Szatmárnémeti calls 1230 the twenty-seventh year of his reign, and his decree of 1231 calls 1231 the twenty-ninth.",
+      "sources": [
+        {
+          "id": "szatmar-germans-1230",
+          "locator": "Endlicher ed., p. 428"
+        },
+        {
+          "id": "andrew-ii-decree-1231",
+          "locator": "Endlicher ed., p. 433"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "contradictions": [
@@ -68,6 +89,15 @@
         "c2"
       ],
       "what_differs": "His regnal years: 1222 is the 17th year in one document, while 1224 is the 21st in another."
+    },
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c2",
+        "c4"
+      ],
+      "what_differs": "When his reign began. By Claude's reckoning, the decree of 1222 (seventeenth year) points to a start around 1205–1206, the charters of 1224 and 1230 (twenty-first and twenty-seventh years) to around 1203–1204, and the decree of 1231 (twenty-ninth year) to around 1202–1203. The documents do not explain the difference."
     }
   ],
   "open_questions": [
@@ -90,6 +120,12 @@
     },
     {
       "concept": "bela-iv"
+    },
+    {
+      "entry": "ws-andrew-ii-decree-1231"
+    },
+    {
+      "entry": "ws-szatmar-germans-1230"
     }
   ],
   "review": {

@@ -1,0 +1,175 @@
+{
+  "id": "ws-andrew-ii-decree-1231",
+  "title": "Andrew II's second decree: the archbishop may excommunicate the king, 1231",
+  "short_title": "Decree of 1231",
+  "layer": "written source",
+  "fact_summary": "In 1231 Andrew II renewed the liberties first set out in the Golden Bull, after “bitterness” between him and the nobles. Instead of a right to resist, this decree lets the archbishop of Esztergom excommunicate the king or his sons if they break it.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1231,
+    "to": 1231,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "It opens: because the liberty of the nobles and others “established by the holy king Stephen” had been much reduced by some kings, the nobles had often pressed for reform, “especially since between us and them it has often come, for this reason, to no small bitterness”.",
+      "sources": [
+        {
+          "id": "andrew-ii-decree-1231",
+          "locator": "Endlicher ed., p. 428–429"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Chapter 1: on the feast of the holy king the king is to hold court at Alba, so that the oppressed may bring complaints without fear; if he cannot come, the palatine hears cases in his place. Chapter 2: the prelates are to be present to hear the complaints of the poor.",
+      "sources": [
+        {
+          "id": "andrew-ii-decree-1231",
+          "locator": "Endlicher ed., p. 429"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Chapter 31: “Jews and Saracens are not to be put in charge of the coinage, the salt or other public offices.” Chapter 23: noble guests coming to the kingdom are not to be raised to high offices unless they wish to settle, “for by such men the riches of the kingdom are carried away”.",
+      "sources": [
+        {
+          "id": "andrew-ii-decree-1231",
+          "locator": "Endlicher ed., p. 432"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Chapter 27: the castle-warriors are to keep the liberty granted by the holy king, “and likewise guests of whatever nation, according to the liberty granted them at the beginning”.",
+      "sources": [
+        {
+          "id": "andrew-ii-decree-1231",
+          "locator": "Endlicher ed., p. 432"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "The king and his sons swore to it, and agreed that if they or their successors broke this liberty, “the archbishop of Esztergom, after lawful warning, shall have power to bind us and them with the chain of excommunication”.",
+      "sources": [
+        {
+          "id": "andrew-ii-decree-1231",
+          "locator": "Endlicher ed., p. 433"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "The Golden Bull of 1222 instead gives bishops and nobles “the free right to resist and contradict” a king who goes against it, “without any mark of disloyalty”.",
+      "sources": [
+        {
+          "id": "golden-bull-1222",
+          "locator": "Endlicher ed., p. 416"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: “in the year of the Lord's incarnation 1231, in the twenty-ninth year of our reign”.",
+      "sources": [
+        {
+          "id": "andrew-ii-decree-1231",
+          "locator": "Endlicher ed., p. 433"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Why does the 1231 decree replace the right of resistance with excommunication by the archbishop? The text gives no reason."
+    }
+  ],
+  "links": [
+    {
+      "concept": "andrew-ii"
+    },
+    {
+      "concept": "golden-bull"
+    },
+    {
+      "concept": "assembly-at-alba"
+    },
+    {
+      "concept": "jews-in-hungary"
+    },
+    {
+      "entry": "ws-golden-bull-1222"
+    },
+    {
+      "entry": "ws-bereg-oath-1233"
+    },
+    {
+      "entry": "ws-bela-iv-decree-1267"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

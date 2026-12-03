@@ -58,6 +58,40 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "His decree of February 1291 says he was crowned “at Alba, in our cathedral place”, and succeeded “by right and order of birth”.",
+      "sources": [
+        {
+          "id": "andrew-iii-decree-1291",
+          "locator": "Endlicher ed., p. 615"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "The copy of the 1298 constitutions printed by Endlicher is headed as made “in the time of the coronation of King Andrew, called of Venice (dicti de Ueneciis)”.",
+      "sources": [
+        {
+          "id": "constitutions-1298",
+          "locator": "Endlicher ed., p. 630"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "links": [
@@ -72,6 +106,18 @@
     },
     {
       "concept": "ladislaus-1270s"
+    },
+    {
+      "entry": "ws-andrew-iii-decree-1291"
+    },
+    {
+      "entry": "ws-torda-1291"
+    },
+    {
+      "entry": "ws-toll-abolition-1297"
+    },
+    {
+      "concept": "venice"
     }
   ],
   "review": {

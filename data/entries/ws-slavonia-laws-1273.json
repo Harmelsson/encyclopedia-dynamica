@@ -1,0 +1,145 @@
+{
+  "id": "ws-slavonia-laws-1273",
+  "title": "The laws of Slavonia, written down for Ban Matthew, 1273",
+  "short_title": "Laws of Slavonia, 1273",
+  "layer": "written source",
+  "fact_summary": "In 1273 the nobles and castle-warriors of Slavonia gave Matthew, ban of all Slavonia, the laws of the kingdom and banate in writing, and he confirmed them at Zagreb. They set fines and court deadlines, limited judicial duels, and capped what the collectors of the marten tax could demand.",
+  "place": {
+    "lon": 15.977,
+    "lat": 45.813,
+    "precision": "approximate",
+    "role": "issued at",
+    "label": "Zagreb",
+    "note": "Pinned by Claude at Zagreb, because the laws are “given at Zagreb”. The pin is approximate."
+  },
+  "time": {
+    "from": 1273,
+    "to": 1273,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 3,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Matthew, ban of all Slavonia, says that at the general assembly of the kingdom of Slavonia the nobles and castle-warriors showed him “the laws of the kingdom and banate written below, set down in writing”, asking that his judges keep them, and he accepted them.",
+      "sources": [
+        {
+          "id": "slavonia-laws-1273",
+          "locator": "Endlicher ed., p. 536–537"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "A man summoned in a case about land, theft, violence, killing or disloyalty has seven terms of fifteen days to answer; if he still stays away, the plaintiff is put in possession of his goods.",
+      "sources": [
+        {
+          "id": "slavonia-laws-1273",
+          "locator": "Endlicher ed., p. 537"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Whoever accuses another of treason or of having false coin struck, and cannot prove it, suffers the same penalty (talionis). Where a case is to be settled by oath, the judge may not order a duel unless both sides freely choose one.",
+      "sources": [
+        {
+          "id": "slavonia-laws-1273",
+          "locator": "Endlicher ed., p. 538–539"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "When an enemy invades or the king goes to war in person, all the nobles of Slavonia must go to the army, but may serve with whichever barons they choose.",
+      "sources": [
+        {
+          "id": "slavonia-laws-1273",
+          "locator": "Endlicher ed., p. 539"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Collectors of the marten-skin tax (mardurinarum) may travel only with twelve men and fourteen horses, and receive fixed food, “as is contained in the privilege of the lord Béla, king of happy memory”.",
+      "sources": [
+        {
+          "id": "slavonia-laws-1273",
+          "locator": "Endlicher ed., p. 540"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: “given at Zagreb, on the Thursday next after the octave of Easter, in the year 1273”.",
+      "sources": [
+        {
+          "id": "slavonia-laws-1273",
+          "locator": "Endlicher ed., p. 541"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "entry": "ws-zagreb-castle-1279"
+    },
+    {
+      "entry": "ws-zagreb-gradec-1242"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

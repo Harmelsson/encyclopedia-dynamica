@@ -1,0 +1,136 @@
+{
+  "id": "ws-census-roman-see",
+  "title": "What churches in Hungary owed to Rome: the Liber censuum list",
+  "short_title": "Payments owed to Rome",
+  "layer": "written source",
+  "fact_summary": "A list from the papal chamberlain Cencius's book of dues names the few churches in Hungary that paid a yearly due to Rome, such as the hospital of St Stephen in the see of Esztergom (an ounce of gold) and a new house “of the Teutons” in Borsa “beyond the snowy mountains” (a mark of gold).",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1192,
+    "to": 1224,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 2,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Under the archdiocese of Esztergom: “the hospital of St Stephen, one ounce of gold, which is called Obon”, and the monastery of the Holy Saviour of Scaiczad, two romanati.",
+      "sources": [
+        {
+          "id": "census-roman-see",
+          "locator": "Endlicher ed., p. 247"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Under the diocese of Veszprém: the church of St Stephen the king at the castle of Belegrade, one mark of gold, “which is a hospital”; the monastery of Somogy (Simigiense), a ferto or two ounces of gold.",
+      "sources": [
+        {
+          "id": "census-roman-see",
+          "locator": "Endlicher ed., p. 247"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Under the diocese of Transylvania: “the new house of the Teutons in Borsa beyond the snowy mountains owes the chamber one mark of gold as due, and note that this house began to pay dues in the eighth year of the pontificate of the lord Pope Honorius III”.",
+      "sources": [
+        {
+          "id": "census-roman-see",
+          "locator": "Endlicher ed., p. 247"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "For the dioceses of Eger, Nitra, Vác, Győr, Kalocsa, Várad and Csanád the list names no payer.",
+      "sources": [
+        {
+          "id": "census-roman-see",
+          "locator": "Endlicher ed., p. 247"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Endlicher heads the list “1192”. The list itself mentions the eighth year of Pope Honorius III, which is later. The timeline shows the span from 1192 to about 1224 for this reason; the end of the span is Claude's rough reckoning of Honorius's eighth year, not a date in the text.",
+      "sources": [
+        {
+          "id": "census-roman-see",
+          "locator": "Endlicher ed., p. 247"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "Two clues that do not fit one date: the edition's heading and a note inside the list. The end year rests on Claude's own reckoning.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "d1",
+        "c3"
+      ],
+      "what_differs": "The date of the list. Endlicher's heading gives 1192, but the note on the Teutonic house in Borsa speaks of the eighth year of Pope Honorius III. Either the list was added to later, or the heading's year applies to only part of it."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Where were Scaiczad, Belegrade and Borsa? The list gives only the names."
+    }
+  ],
+  "links": [
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "entry": "ws-status-regni"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

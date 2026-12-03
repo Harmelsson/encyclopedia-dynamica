@@ -91,6 +91,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Andrew II's decree of 1231: “Jews and Saracens are not to be put in charge of the coinage, the salt or other public offices.”",
+      "sources": [
+        {
+          "id": "andrew-ii-decree-1231",
+          "locator": "Endlicher ed., p. 432"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "contradictions": [
@@ -121,6 +138,9 @@
     },
     {
       "entry": "ws-pozsony-1291"
+    },
+    {
+      "entry": "ws-andrew-ii-decree-1231"
     }
   ],
   "review": {

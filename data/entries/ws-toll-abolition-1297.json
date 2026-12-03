@@ -1,0 +1,112 @@
+{
+  "id": "ws-toll-abolition-1297",
+  "title": "Andrew III abolishes the new tolls, 1297",
+  "short_title": "Tolls abolished, 1297",
+  "layer": "written source",
+  "fact_summary": "In 1297 Andrew III abolished all newly made tolls taken in unaccustomed places, ordered toll-takers to charge only what had been charged in the time of a Béla, king before him, and said any baron who forced tolls on his own lands would lose his office.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was issued is not stated in the text read"
+  },
+  "time": {
+    "from": 1297,
+    "to": 1297,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 2,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "For the good of the kingdom he abolishes “the newly established tolls that are taken in unaccustomed places”, so that all merchants crossing the kingdom may pass freely.",
+      "sources": [
+        {
+          "id": "toll-abolition-1297",
+          "locator": "Endlicher ed., p. 629"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Toll-takers are to take only the just toll “as it used to be taken in the time of the lord Béla, king of happy memory, our dearest grandfather (aui nostri)”. Anyone who does otherwise will be punished in goods and person, and the estates where the false toll was taken will pass to the king.",
+      "sources": [
+        {
+          "id": "toll-abolition-1297",
+          "locator": "Endlicher ed., p. 629–630"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Any baron who has toll taken by force on his estates loses his office by that very fact.",
+      "sources": [
+        {
+          "id": "toll-abolition-1297",
+          "locator": "Endlicher ed., p. 630"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The document dates itself: given by Master Gregory, provost of Alba and vice-chancellor, in 1297, “in the eighth year of our reign”.",
+      "sources": [
+        {
+          "id": "toll-abolition-1297",
+          "locator": "Endlicher ed., p. 630"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Which Béla does Andrew III mean by “our grandfather”? The word auus can also mean an earlier forebear, and the charter does not say."
+    }
+  ],
+  "links": [
+    {
+      "concept": "andrew-iii"
+    },
+    {
+      "entry": "ws-andrew-iii-decree-1291"
+    },
+    {
+      "entry": "ws-esztergom-toll-1288"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}
