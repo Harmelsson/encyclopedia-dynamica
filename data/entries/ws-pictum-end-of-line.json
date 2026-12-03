@@ -1,0 +1,158 @@
+{
+  "id": "ws-pictum-end-of-line",
+  "title": "The Illuminated Chronicle on the death of Andrew III, 1301, and the split that followed",
+  "short_title": "Chronicle: Andrew III dies, 1301",
+  "layer": "written source",
+  "fact_summary": "The Illuminated Chronicle says Andrew III died in the castle of Buda in 1301, on the feast of St Felix in Pincis and was buried with the Friars Minor. The barons then split: some backed the boy Charles, sent by the pope, while others went to King Wenceslaus of Bohemia, a great-grandson of Béla IV through his mother, so as not to take a king given by the Church.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1301,
+    "to": 1301,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 5,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The pope sent one legate after another against Andrew for Charles, but they achieved nothing. Meanwhile, “in the year of the Lord 1301, on the feast of St Felix in Pincis, King Andrew rested in the Lord in the castle of Buda, and was buried in the church of St John the Evangelist at the Friars Minor”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 230"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "After Andrew's death the barons split in two the same year: Matthew, Omodeus and Ugrinus, “the most powerful princes in the kingdom”, and many nobles held to the boy Charles “and called him king in word, not in deed”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 230"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Dominic, son of Stephen Porch, Demetrius, Henry son of Henry, with John, archbishop of Kalocsa, and the bishops of Eger, Várad, Vác, Csanád, Bosnia and Szepes, went in July to King Wenceslaus of Bohemia, “lest the free kingdom should lose its liberty by taking a king given by the Church”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 230"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "They went to him because King Othocarus, killed by Ladislaus, had married a daughter of the lady Anna, daughter of Béla IV, and had by her a son, Wenceslaus, who reigned in Bohemia for many years.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 230"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "A 2021 genetic study, in its introduction, says the paternal line ran from Álmos “to King Andrew III of Hungary, who died in 1301 AD, signing the dynasty's end”.",
+      "sources": [
+        {
+          "id": "wang-2021",
+          "locator": "Introduction"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The study's summary of the history, not its own finding.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The chronicle gives the year 1301 and the feast of St Felix in Pincis. It is a chronicle finished after 1330, not a document of the time.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 230"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "A date given by a later chronicle.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Did anyone at the time call Andrew III the last of the Árpád line? The chronicle tells of his death and the split that followed but does not say this in the passages read."
+    }
+  ],
+  "links": [
+    {
+      "concept": "andrew-iii"
+    },
+    {
+      "concept": "arpad-dynasty"
+    },
+    {
+      "concept": "charles-robert"
+    },
+    {
+      "concept": "ottokar"
+    },
+    {
+      "entry": "ws-pictum-andrew-iii"
+    },
+    {
+      "entry": "ws-pictum-wenceslaus-otto"
+    },
+    {
+      "entry": "ws-constitutions-1298"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

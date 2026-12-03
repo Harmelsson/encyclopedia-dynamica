@@ -1,0 +1,200 @@
+{
+  "id": "ws-pictum-andrew-iii",
+  "title": "The Illuminated Chronicle on Andrew “of Venice”, grandson of Andrew II",
+  "short_title": "Chronicle: Andrew of Venice",
+  "layer": "written source",
+  "fact_summary": "The Illuminated Chronicle says Andrew III, “Duke Andrew of Venice”, was crowned eighteen days after Ladislaus's murder. It traces him to a posthumous son of Andrew II by a daughter of the marquis of Este, who married in Venice. It also says some nobles asked Pope Boniface VIII for another king, who sent the eleven-year-old Charles in 1299.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1290,
+    "to": 1299,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "“After the death of this king, in the same year, on the eighteenth day, Andrew, duke of Venice, is crowned”; he had been brought into Hungary while Ladislaus was still alive.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 227–228"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "It tells that Andrew II, returning from the Holy Land, stayed with the marquis of Este in Italy and married his beautiful daughter the same day. After Andrew II's death she showed the princes she was pregnant, went home to Este, and bore a son, baptised Stephen.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 228"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "This Stephen fled from his grandfather to King James of Aragon, who had married his sister, a daughter of Andrew II; was chosen podestà at Ravenna; and at Venice married the daughter of a rich citizen. Their son was named Andrew “after the name of his father's father”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 228–229"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Andrew came into Hungary while Ladislaus lived, with the help of his rich uncles, “because he was a duke who ought to have a portion in the kingdom of King Andrew, by title of his grandfather” (titulo aui sui). In the second year of his reign he made war on Austria.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 229"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Some nobles, John and Henry the ban, sons of Henry, and Ugrinus, son of Pouch, asked Pope Boniface VIII for a king. The pope sent “a boy of eleven years named Charles” into Hungary in 1299, while Andrew was still alive.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 229"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Charles's descent: Stephen V's daughter Mary married Charles the Lame, king of Sicily; their son was Charles Martel, who by Clementia, daughter of the emperor Rudolf, had a son called Carobertus, “as if Charles Robert”, whom the Hungarians called Charles.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 229"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "Andrew III's own charter of 1297 speaks of tolls “as in the time of the lord Béla, king of happy memory, our dearest grandfather (aui nostri)”.",
+      "sources": [
+        {
+          "id": "toll-abolition-1297",
+          "locator": "Endlicher ed., p. 629–630"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The chronicle dates the coronation to the eighteenth day after Ladislaus's death in 1290, and Charles's coming to 1299.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 227–229"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Dates given by a later chronicle.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c4",
+        "c7"
+      ],
+      "what_differs": "Who Andrew III's grandfather was. The chronicle makes him the grandson of King Andrew II. Andrew III's own charter of 1297 calls a King Béla “our grandfather” (auus), a word that can also mean an earlier forebear."
+    }
+  ],
+  "links": [
+    {
+      "concept": "andrew-iii"
+    },
+    {
+      "concept": "andrew-ii"
+    },
+    {
+      "concept": "venice"
+    },
+    {
+      "concept": "charles-robert"
+    },
+    {
+      "concept": "stephen-v"
+    },
+    {
+      "entry": "ws-andrew-iii-decree-1291"
+    },
+    {
+      "entry": "ws-toll-abolition-1297"
+    },
+    {
+      "entry": "ws-pictum-end-of-line"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

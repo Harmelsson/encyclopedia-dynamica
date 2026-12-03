@@ -1451,6 +1451,23 @@
         "copy": "https://archive.org/details/rerumhungaricar00hispgoog",
         "read_in": "Latin original, in the machine-read text of the Internet Archive scan of Endlicher's 1849 edition (Oxford copy). The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
       }
+    },
+    {
+      "id": "chronicon-pictum",
+      "type": "primary text",
+      "reference": "Chronicon pictum Vindobonense (the Illuminated Chronicle, a painted manuscript of the Palatine library in Vienna), an anonymous Latin chronicle of the Hungarians that runs to 1330. Latin text in M. Florianus (ed.), Historiae Hungaricae fontes domestici, pars I: Scriptores, vol. II: Chronica Hungarorum (Leipzig, 1883), which follows Franz Toldy's edition of the Vienna manuscript (Pest, 1867). The passages on 1260–1305 used here are on pp. 224–233.",
+      "link": "https://archive.org/details/chronicahungaro00florgoog",
+      "language": "Latin",
+      "status": "current",
+      "distance": "later",
+      "distance_note": "The chronicle carries its story down to the king's campaign of 1330, so it was finished after that: at least a generation after the events of 1260–1305 on these cards. It gives no year of writing in the parts read.",
+      "edition_used": "Florianus 1883, in the Internet Archive scan of the Harvard copy (Google digitization). Florianus prints Toldy's text with variant readings in footnotes; Toldy's own edition and the manuscript have not been opened. Page numbers are those printed in the book, several of them garbled in the scan.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "copy": "https://archive.org/details/chronicahungaro00florgoog",
+        "read_in": "Latin text, in the machine-read text of the scan, read through the Internet Archive's full-text page. The letter recognition makes slips, so Latin is quoted only where it reads cleanly. English renderings on this map are Claude's own and have not been compared with a published translation."
+      }
     }
   ]
 }

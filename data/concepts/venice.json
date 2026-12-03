@@ -58,6 +58,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "The Illuminated Chronicle calls Andrew III “Andrew, duke of Venice” and says his father Stephen married the daughter of a rich citizen of Venice.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 227–229"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "links": [
@@ -72,6 +89,9 @@
     },
     {
       "concept": "andrew-iii"
+    },
+    {
+      "entry": "ws-pictum-andrew-iii"
     }
   ],
   "review": {

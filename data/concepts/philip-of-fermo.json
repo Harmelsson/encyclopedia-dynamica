@@ -41,6 +41,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "The Illuminated Chronicle says he came against King Ladislaus, who lived “in the Cuman and not the Catholic way”, ordered beards shaved, hair cut and Cuman caps thrown away, excommunicated the king, and went home having achieved nothing.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 227"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "links": [
@@ -49,6 +66,9 @@
     },
     {
       "entry": "ws-synod-buda-1279"
+    },
+    {
+      "entry": "ws-pictum-ladislaus"
     }
   ],
   "review": {

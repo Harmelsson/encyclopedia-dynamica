@@ -1,0 +1,133 @@
+{
+  "id": "ws-pictum-stephen-v",
+  "title": "The Illuminated Chronicle on Béla IV's death and Stephen V's two years",
+  "short_title": "Chronicle: Béla IV to Stephen V",
+  "layer": "written source",
+  "fact_summary": "The Illuminated Chronicle, finished after 1330, says Béla IV and his son Stephen lost a battle to King Ottokar of Bohemia in 1260, that Béla died in 1270 on the Isle of Buda, and that Stephen V beat Ottokar on the river Rabcha but reigned only two years.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1260,
+    "to": 1272,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 3,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "In 1260 Béla gathered a great army against “Othocarus, king of the Bohemians”, near the Morava, together with his son Stephen and Alpra, duke of the Cumans, “but, beaten, he fled towards Haymburg”. The chronicle calls Béla “a man of peace, but in armies and battles hardly fortunate”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 224"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Béla died in 1270, on the feast of the Finding of the Holy Cross, “in the island of Buda”, and was buried at Esztergom in the church of the Friars Minor beside his wife Maria, “daughter of the emperor of the Greeks”, and his son Duke Béla.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 224–225"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. The year is printed MCCLXX; a footnote records that other copies read MCCLXXV.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "From 1270 his son Stephen “began to reign over all Hungary”. He beat Othacarus, king of the Bohemians, who had come with Bohemians, Austrians and others, “before the river Rapcha”, took Budun, a city of the Bulgarians, and made their king serve him.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 225"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "“He reigned two years and died in the third year of his reign in the Great Island”, and was buried in the church of the Blessed Virgin on the Isle of Buda, “in the place of the Beguines”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 225"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The chronicle gives the years 1260 and 1270 and a reign of two years for Stephen. These are dates in a chronicle finished after 1330, not in documents of the time.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 224–225"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Dates given by a later chronicle.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "concept": "bela-iv"
+    },
+    {
+      "concept": "stephen-v"
+    },
+    {
+      "concept": "ottokar"
+    },
+    {
+      "concept": "cumans"
+    },
+    {
+      "entry": "ws-spis-saxons-1271"
+    },
+    {
+      "entry": "ws-pictum-ladislaus"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

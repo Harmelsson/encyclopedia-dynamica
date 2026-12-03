@@ -1,0 +1,110 @@
+{
+  "id": "holy-crown",
+  "title": "The crown of the kingdom",
+  "kind": "concept",
+  "aliases": [
+    "holy crown",
+    "crown of the kingdom"
+  ],
+  "fact_summary": "The crown used to make kings of Hungary. The sources read here tell different stories about where it came from, and the Illuminated Chronicle tells how rival kings after 1301 carried it off, and how one of them lost it on a road at night.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Hartvic says that in the fourth year after Géza's death Ascricus went to Rome and brought back a crown first made for the Polish duke.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 172"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The Greater Legend of Stephen says only that, “apostolic letters of blessing having been brought”, Stephen was crowned in the fifth year after his father's death, with no story of where the crown came from.",
+      "sources": [
+        {
+          "id": "legenda-maior-stephani",
+          "locator": "Endlicher ed., p. 145"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "The Illuminated Chronicle says King Wenceslaus of Bohemia took his son home in 1303 “with the crown of the kingdom”, and that Otto, duke of Bavaria, later obtained it, was crowned with it at Alba in 1305, and rode through Buda wearing “the holy crown”.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 231–232"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "It says Otto of Bavaria had the crown hidden in a wooden flask, which fell from his saddle at night and was found on the road the next evening.",
+      "sources": [
+        {
+          "id": "chronicon-pictum",
+          "locator": "Florianus ed., p. 233"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the chronicle says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c2"
+      ],
+      "what_differs": "Where Stephen's crown came from. Hartvic: a crown made for the Polish duke, brought from Rome. The Greater Legend: apostolic letters, and no story of the crown's origin. Neither text says whether this was the crown later called holy."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-hartvic-crown"
+    },
+    {
+      "entry": "ws-legenda-maior-stephen"
+    },
+    {
+      "entry": "ws-pictum-wenceslaus-otto"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}
