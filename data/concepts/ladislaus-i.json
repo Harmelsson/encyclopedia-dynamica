@@ -1,0 +1,67 @@
+{
+  "id": "ladislaus-i",
+  "title": "Ladislaus I, king of Hungary",
+  "kind": "person",
+  "aliases": [
+    "Ladislaus I",
+    "Saint Ladislaus",
+    "Ladizlaus"
+  ],
+  "fact_summary": "King before Coloman. He presided over the synod of Szabolcs in 1092; the Pozsony annals give him a reign of 16 years.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The synod of Szabolcs met in 1092 “presided over by the most Christian king of the Hungarians, Ladislaus”.",
+      "sources": [
+        {
+          "id": "ladislaus-decrees",
+          "locator": "Endlicher ed., p. 326"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The Pozsony annals note that “King Ladislaus died, and his brother Duke Lambert”, and that Coloman and Almus succeeded; their list of reigns gives Ladislaus 16 years.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 56–58"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "Read in the scan; no year is paired with his death because the columns do not line up clearly there.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-ladislaus-szabolcs"
+    },
+    {
+      "entry": "ws-pozsony-annals"
+    },
+    {
+      "concept": "king-coloman"
+    },
+    {
+      "concept": "strigae-in-the-laws"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

@@ -76,6 +76,23 @@
         "by": "Claude",
         "on": "2026-12-03"
       }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "He derives the Huns or Hungarians from Hunor and Mogor, sons of the giant Menroth, and dates the Hungarians' return to Pannonia to 872.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 86, 102"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
@@ -87,6 +104,9 @@
     }
   ],
   "links": [
+    {
+      "entry": "ws-kezai-huns"
+    },
     {
       "entry": "ws-rogerius-sajo"
     },
@@ -101,6 +121,15 @@
     },
     {
       "concept": "bela-iv"
+    },
+    {
+      "concept": "hunor-and-magor"
+    },
+    {
+      "concept": "csaba"
+    },
+    {
+      "concept": "szekelys"
     }
   ],
   "review": {

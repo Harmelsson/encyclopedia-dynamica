@@ -1,0 +1,146 @@
+{
+  "id": "ws-coloman-charters",
+  "title": "King Coloman's oath to Trogir, 1108, and privilege for Rab, 1111",
+  "short_title": "Coloman's Dalmatian charters",
+  "layer": "written source",
+  "fact_summary": "In 1108 Coloman, “king of Hungary, Croatia and Dalmatia”, swore to the citizens of Trogir that they would pay him no tribute, could choose their own bishop and count, and need let no Hungarian or foreigner live in their town. In 1111 he gave the clergy of Dalmatia the same freedom as the clergy of Hungary.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1108,
+    "to": 1111,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The oath is dated “in the year of the Lord's incarnation 1108, in the fifth month, on the 25th day, in the twelfth year of my reign”, and begins: “I, Coloman, king of Hungary, Croatia and Dalmatia”.",
+      "sources": [
+        {
+          "id": "coloman-charters",
+          "locator": "Endlicher ed., p. 376"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "He swears on the holy cross to his “faithful citizens of Trogir” firm peace; that they will not be tributaries to him, his son or his successors; that he will ordain the bishop or count whom clergy and people elect; and that they may keep their ancient law.",
+      "sources": [
+        {
+          "id": "coloman-charters",
+          "locator": "Endlicher ed., p. 376"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Of the dues for entering the city from outside, the king is to have two parts and the count of the city the third, and the bishop a tenth. “In your city I will let no Hungarian or foreigner live, except whom your will wishes.” Anyone who finds his rule too heavy may leave freely with his family and goods.",
+      "sources": [
+        {
+          "id": "coloman-charters",
+          "locator": "Endlicher ed., p. 376–377"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "The oath was confirmed by Archbishop Laurence and the counts of Hungary; the palatine count John and counts of Fehér (Albanensis), Borsod, Vasvár and Nógrád sign it.",
+      "sources": [
+        {
+          "id": "coloman-charters",
+          "locator": "Endlicher ed., p. 377"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. The county names are Claude's modern forms of the Latin.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "The privilege for the church of Rab (Arbe) is dated 1111 and confirms its parishes “as it has always had them by privilege of King Crescimir”. Coloman decrees that the clergy of Dalmatia shall enjoy the freedom of the clergy of Hungary, being judged only by their bishops and archdeacons, and that tithes be collected “as in Hungary”.",
+      "sources": [
+        {
+          "id": "coloman-charters",
+          "locator": "Endlicher ed., p. 377–378"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Both charters carry their own year: 1108 (with month, day and the year of the reign) and 1111 (with the indiction).",
+      "sources": [
+        {
+          "id": "coloman-charters",
+          "locator": "Endlicher ed., p. 376–377"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "The dates are written in the documents as printed. Endlicher took them from Lucius' book, not from the originals.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Where was the Trogir oath sworn, and do the original documents survive? Endlicher printed both texts from a book of the 1600s."
+    }
+  ],
+  "links": [
+    {
+      "concept": "king-coloman"
+    },
+    {
+      "entry": "ws-coloman-albricus"
+    },
+    {
+      "entry": "ws-status-regni"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

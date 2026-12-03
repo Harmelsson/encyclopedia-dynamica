@@ -1,0 +1,125 @@
+{
+  "id": "strigae-in-the-laws",
+  "title": "Witches (strigae) in the early Hungarian laws",
+  "kind": "concept",
+  "aliases": [
+    "strigae",
+    "striga",
+    "strige"
+  ],
+  "fact_summary": "Three sets of laws read for this map treat the “striga” (a witch) differently: Stephen's laws punish her, Ladislaus's synod of 1092 leaves her to the bishop, and Coloman's decree says strigae do not exist.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Stephen's laws: a striga is sent to church to fast and be taught; the second time she is branded with the heated church key in the shape of a cross; the third time she is handed to the judges.",
+      "sources": [
+        {
+          "id": "stephen-decrees",
+          "locator": "Endlicher ed., p. 319"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Ladislaus's synod of Szabolcs (1092): “Harlots and strigae shall be judged as seems just to the bishop.”",
+      "sources": [
+        {
+          "id": "ladislaus-decrees",
+          "locator": "Endlicher ed., p. 331"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Coloman's decree, compiled by Albricus: “About strigae, who do not exist, let there be no inquiry.”",
+      "sources": [
+        {
+          "id": "coloman-decrees",
+          "locator": "Endlicher ed., p. 367"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Stephen's laws treat harmful sorcery separately: those who harm or kill by sorcery or poison are handed to the victim or his kin; fortune-tellers using ashes are flogged by the bishops.",
+      "sources": [
+        {
+          "id": "stephen-decrees",
+          "locator": "Endlicher ed., p. 320"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c3"
+      ],
+      "what_differs": "Whether strigae are real and punishable. Stephen's law punishes them; Coloman's decree, about a century later, denies they exist and forbids trying anyone for it. Ladislaus's synod in between neither punishes nor denies, but hands the matter to the bishop."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Did these laws change what happened to women accused in practice? The law texts alone cannot say."
+    },
+    {
+      "text": "What did the word “striga” mean to each lawmaker? None of the laws defines it."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-stephen-decrees"
+    },
+    {
+      "entry": "ws-ladislaus-szabolcs"
+    },
+    {
+      "entry": "ws-coloman-albricus"
+    },
+    {
+      "concept": "king-coloman"
+    },
+    {
+      "concept": "ladislaus-i"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

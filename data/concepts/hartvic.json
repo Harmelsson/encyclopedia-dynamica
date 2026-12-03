@@ -1,0 +1,69 @@
+{
+  "id": "hartvic",
+  "title": "Hartvic, bishop and biographer of Saint Stephen",
+  "kind": "person",
+  "aliases": [
+    "Hartvic",
+    "Hartuicus",
+    "Chartuicius"
+  ],
+  "fact_summary": "A bishop who wrote a Life of Saint Stephen at the order of King Coloman. The see he held is not named in the text read.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "He opens the Life: “To his lord Coloman, most excellent king, Hartvic, bishop”, and says the king ordered him to write the life of the blessed King Stephen.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 163"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The Hungarian-Polish Chronicle opens with nearly the same dedication, under the name “Chartuicius, bishop”.",
+      "sources": [
+        {
+          "id": "cronica-hungaro-polonica",
+          "locator": "Endlicher ed., p. 60"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Which see did Hartvic hold? The dedication says only “bishop”."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-hartvic-crown"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "concept": "king-coloman"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "id": "ws-kezai-huns",
+  "title": "Simon of Kéza: Hunor and Magor, Csaba, and the Székelys",
+  "short_title": "Kézai on Huns and Székelys",
+  "layer": "written source",
+  "fact_summary": "Simon of Kéza's chronicle derives the Huns or Hungarians from Hunor and Mogor, sons of the giant Menroth, tells how 3,000 Huns stayed behind after Attila's death and called themselves Székelys (Zaculi), and dates the Hungarians' return to Pannonia to 872.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1241,
+    "to": 1300,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Kézai writes that the giant Menroth, after the confusion of tongues, went to the land of Evilath, “now called Persia”, and there had two sons, Hunor and Mogor, by his wife Eneth, “from whom the Huns or Hungarians are sprung”.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 86"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Out hunting, the brothers followed a hind into the Maeotic marshes, where it vanished; finding the land good for raising cattle, they asked their father's leave and settled there.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 86–87"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "He says 108 clans (centum et octo progenies) descended from Hunor and Mogor in the Maeotic marsh.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 88"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "“In the year of the Lord 700” (anno Domini septingentesimo), he writes, the Huns, grown as many as the sand in Scythia, chose captains; one of them was “Ethela, son of Bendacuz”, of the clan of Erd, and they made Kadar of the Turda clan their judge.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 89"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "After Ethela's death, he says, the Huns split between Chaba, Ethela's son by a daughter of the Greek emperor Honorius, and Aladarius, son of Cremildis of Germany. Chaba's army was crushed in a fifteen-day battle at Sicambria, “which the Huns still call the battle of Crumhelt”, and Chaba fled with 15,000 Huns to Greece.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 100"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "“There remained also 3,000 men of the Huns” who escaped that battle and stayed “in the field of Chigle until Árpád”, calling themselves “not Huns but Zaculi”. When the Hungarians came back, they met them in Ruthenia and got a share of Pannonia, “not in the plain of Pannonia but in the border mountains, with the Blacki (Vlachs)”, from whom, “it is said”, they took their letters.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 100"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. That Zaculi are the Székelys is how the name is usually read; Kézai himself does not use the Hungarian form.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "He adds that the Zaculi believed Chaba died in Greece, so that people still say to someone leaving: “May you come back when Chaba returns from Greece.”",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 101"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c8",
+      "kind": "evidence",
+      "text": "He dates the return: “In the 872nd year from the incarnation of Jesus Christ, the Huns or Hungarians again entered Pannonia”, passing through the lands of the Bessi, the White Cumans and the city of Kiev.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 102"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c9",
+      "kind": "evidence",
+      "text": "Anonymus, writing earlier, says Attila entered Pannonia in 451, and dates the Hungarians' departure from Scythia to 884.",
+      "sources": [
+        {
+          "id": "anonymus-rady",
+          "locator": "ch. 1 (Rady trans., pp. 6–7); ch. 7 (Rady trans., p. 12)"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This repeats what the cards on Anonymus record, read in Rady's English translation.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Kézai gives no year of writing. He mentions the defeat at the Sajó in 1241, so he wrote after it; the end of the range shown is only the end of this map's period, not a date from a source.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 119–120"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "Only the earliest possible year is known from the text read.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c4",
+        "c9"
+      ],
+      "what_differs": "When the Huns of Attila lived. Kézai has the Huns choosing Ethela as a captain in the year 700; Anonymus has Attila entering Pannonia in 451. Kézai's date is about 250 years later."
+    },
+    {
+      "id": "x2",
+      "claims": [
+        "c8",
+        "c9"
+      ],
+      "what_differs": "When the Hungarians came. Kézai says they re-entered Pannonia in 872; Anonymus says the seven leaders only set out from Scythia in 884."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Where did Kézai get the Hunor and Mogor story? He names no source for it."
+    },
+    {
+      "text": "Which “letters” of the Székelys does he mean? He says only that they are said to use them."
+    }
+  ],
+  "links": [
+    {
+      "concept": "simon-of-keza"
+    },
+    {
+      "concept": "hunor-and-magor"
+    },
+    {
+      "concept": "csaba"
+    },
+    {
+      "concept": "szekelys"
+    },
+    {
+      "concept": "attila"
+    },
+    {
+      "concept": "huns"
+    },
+    {
+      "entry": "ws-anonymus-gesta"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

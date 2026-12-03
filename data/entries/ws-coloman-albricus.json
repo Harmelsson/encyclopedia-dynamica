@@ -1,0 +1,203 @@
+{
+  "id": "ws-coloman-albricus",
+  "title": "King Coloman's laws: “strigae, who do not exist”",
+  "short_title": "Coloman's laws",
+  "layer": "written source",
+  "fact_summary": "A cleric called Albricus wrote down the decrees of a council under King Coloman. He says Stephen's laws were strict because the kingdom was still pagan, and that Coloman relaxed them. One decree forbids any inquiry about strigae, “who do not exist”. A separate law of Coloman sets rules for loans between Christians and Jews.",
+  "place": {
+    "precision": "unknown",
+    "label": "Where it was written is not stated in the text read"
+  },
+  "time": {
+    "from": 1096,
+    "to": 1119,
+    "precision": "range"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Albricus addresses his work to “Seraphin, archbishop” and says he was asked to set down “the decrees of the whole kingdom's senate”.",
+      "sources": [
+        {
+          "id": "coloman-decrees",
+          "locator": "Endlicher ed., p. 358"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "He writes that the law given by “our holy father Stephen” was harsher in some matters, because in Stephen's time “his whole kingdom served barbarian cults” and the newly Christian people still kicked against the faith; King Coloman (whom he calls Columbanus), seeing the faith grown strong, decided to loosen the chain of the law.",
+      "sources": [
+        {
+          "id": "coloman-decrees",
+          "locator": "Endlicher ed., p. 359"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "He says Coloman gathered the great men of the kingdom, reviewed Stephen's legal text with the whole council, and “took nothing away but added to it, not as a founder but as one who builds on top”.",
+      "sources": [
+        {
+          "id": "coloman-decrees",
+          "locator": "Endlicher ed., p. 360"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Albricus asks the archbishop to correct his text, since the archbishop knows him to be “less ready in the kind of language of this people” (in huius populi lingue genere minus me promptum).",
+      "sources": [
+        {
+          "id": "coloman-decrees",
+          "locator": "Endlicher ed., p. 360"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering. What he means by “the language of this people” is not explained in the text.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Chapter 57: “About strigae, who do not exist, let there be no inquiry” (De strigis vero que non sunt, ne ulla questio fiat). Chapter 58: women who kill their newborn child are to do penance before the archdeacon.",
+      "sources": [
+        {
+          "id": "coloman-decrees",
+          "locator": "Endlicher ed., p. 367"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Coloman's law for the Jews: no Jew may buy, sell or keep a Christian slave “of whatever language or nation”. For a loan of two or three pensae the lender takes a pledge before Christian and Jewish witnesses; above three pensae, the sum and the witnesses' names are to be written in a charter sealed by both parties.",
+      "sources": [
+        {
+          "id": "coloman-decrees",
+          "locator": "Endlicher ed., p. 371"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "Stephen's law, Book I chapter 33, sends a striga to church to fast, has her branded with the heated church key the second time, and hands her to the judges the third time.",
+      "sources": [
+        {
+          "id": "stephen-decrees",
+          "locator": "Endlicher ed., p. 319"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "Neither text gives a year. The timeline shows Coloman's reign as worked out from his Trogir oath (May 1108, his twelfth year) and the 22 years the Pozsony annals give him: about 1096–1119.",
+      "sources": [
+        {
+          "id": "coloman-charters",
+          "locator": "Endlicher ed., p. 376"
+        },
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 58"
+        }
+      ],
+      "certainty": "disputed or uncertain",
+      "certainty_reason": "Worked out by Claude; see the card on Coloman's charters.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c5",
+        "c7"
+      ],
+      "what_differs": "Whether strigae are real. Coloman's decree says they do not exist and forbids inquiry; Stephen's law, about a century earlier, punishes them by fasting and branding. Ladislaus's synod of 1092 leaves them to the bishop's judgement."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Who was Albricus? He calls himself one of the least servants and says he was not fluent in the people's language, but gives no other clue."
+    }
+  ],
+  "links": [
+    {
+      "concept": "king-coloman"
+    },
+    {
+      "concept": "strigae-in-the-laws"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "entry": "ws-stephen-decrees"
+    },
+    {
+      "entry": "ws-ladislaus-szabolcs"
+    },
+    {
+      "entry": "ws-coloman-charters"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

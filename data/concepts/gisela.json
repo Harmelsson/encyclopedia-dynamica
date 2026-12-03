@@ -1,0 +1,68 @@
+{
+  "id": "gisela",
+  "title": "Gisla (Gisela), queen of Stephen",
+  "kind": "person",
+  "aliases": [
+    "Gisla",
+    "Gisela"
+  ],
+  "fact_summary": "Stephen's wife. Hartvic calls her the sister of the emperor Henry and says she was anointed and crowned as queen.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Hartvic says Stephen married “Gisla”, sister of the emperor Henry “who for his gentle ways was called the Pious”, “above all for the sake of having children”, and had her anointed and crowned.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 174"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Thietmar calls Stephen (Waic) “son-in-law of Henry, duke of the Bavarians”.",
+      "sources": [
+        {
+          "id": "thietmar-chronicon",
+          "locator": "IV.59 (Kurze ed., p. 97)"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what Thietmar says, read in Latin in the scanned edition.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Hartvic calls her brother an emperor, Thietmar calls her father a duke. Are both right, at different times? No source linking the two has been read."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-hartvic-crown"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "entry": "ws-thietmar-stephen"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

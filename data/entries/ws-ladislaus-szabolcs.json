@@ -1,0 +1,156 @@
+{
+  "id": "ws-ladislaus-szabolcs",
+  "title": "The synod of Szabolcs, 1092: King Ladislaus's church laws",
+  "short_title": "Synod of Szabolcs, 1092",
+  "layer": "written source",
+  "fact_summary": "On 21 May 1092, King Ladislaus held a synod at Szabolcs with all the bishops, abbots and great men of his kingdom. Its laws fined offerings made at wells, trees, springs and stones, and left the judging of strigae to the bishop.",
+  "place": {
+    "lon": 21.497,
+    "lat": 48.181,
+    "precision": "approximate",
+    "role": "issued at",
+    "label": "Szabolcs, where the synod met",
+    "note": "Pinned by Claude at the village of Szabolcs in north-east Hungary. The text names the place “Zaboicz”; reading it as Szabolcs is Claude's, from the spelling, and has not been checked in a study."
+  },
+  "time": {
+    "from": 1092,
+    "to": 1092,
+    "precision": "exact"
+  },
+  "min_zoom": 3,
+  "importance": 4,
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "The prologue says that “in the year of his incarnation 1092, on the twelfth day before the Kalends of June, in the city of Zaboicz, a holy synod was held, presided over by the most Christian king of the Hungarians, Ladislaus, with all the bishops and abbots of his kingdom, and with all the great men, in the witness of all the clergy and people”.",
+      "sources": [
+        {
+          "id": "ladislaus-decrees",
+          "locator": "Endlicher ed., p. 326"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "Chapter 22, “On the rite of the heathen”: “Whoever sacrifices by wells in the rite of the heathen, or brings offerings to trees and springs and stones, shall pay for his guilt with an ox.”",
+      "sources": [
+        {
+          "id": "ladislaus-decrees",
+          "locator": "Endlicher ed., p. 330"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "Chapter 35: “Harlots and strigae shall be judged as seems just to the bishop” (Meretrices et strige, secundum quod episcopo iuste uisum fuerit, ita diiudicentur).",
+      "sources": [
+        {
+          "id": "ladislaus-decrees",
+          "locator": "Endlicher ed., p. 331"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "Chapter 9: merchants “whom they call Ismaelites”, if found after baptism to have gone back to their old law, are to be moved from their homes to other villages; those found blameless stay.",
+      "sources": [
+        {
+          "id": "ladislaus-decrees",
+          "locator": "Endlicher ed., p. 327–328"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "Chapter 10: if Jews take Christian wives or keep Christians as servants, these are to be taken from them and set free.",
+      "sources": [
+        {
+          "id": "ladislaus-decrees",
+          "locator": "Endlicher ed., p. 328"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says. The passage was read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "dating_methods": [
+    {
+      "id": "d1",
+      "kind": "evidence",
+      "text": "The prologue dates the synod to 1092, the twelfth day before the Kalends of June, which is 21 May in the Roman way of counting days.",
+      "sources": [
+        {
+          "id": "ladislaus-decrees",
+          "locator": "Endlicher ed., p. 326"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "The date is written in the text. Turning the Roman day into 21 May is simple counting by Claude.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Who were the “Ismaelites”? The law says only that they were merchants."
+    },
+    {
+      "text": "Offerings at wells, trees, springs and stones: what do archaeology and other texts say about such practices in Hungary?"
+    }
+  ],
+  "links": [
+    {
+      "concept": "ladislaus-i"
+    },
+    {
+      "concept": "strigae-in-the-laws"
+    },
+    {
+      "entry": "ws-stephen-decrees"
+    },
+    {
+      "entry": "ws-coloman-albricus"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

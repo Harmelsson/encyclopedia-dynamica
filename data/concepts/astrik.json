@@ -1,0 +1,79 @@
+{
+  "id": "astrik",
+  "title": "Ascricus (Astrik, Anastasius), the bishop who fetched the crown",
+  "kind": "person",
+  "aliases": [
+    "Ascricus",
+    "Astricus",
+    "Astrius"
+  ],
+  "fact_summary": "The churchman whom the Lives of Stephen send to Rome to ask the pope for a crown. Hartvic makes him bishop of Kalocsa; the Hungarian-Polish Chronicle calls him bishop of Esztergom.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Hartvic says Stephen made the abbot Ascricus bishop of Kalocsa, and later sent him, “who was also called Anastasius”, to Rome.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 171–172"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "The Hungarian-Polish Chronicle calls the envoy “Astrius, bishop of the church of Esztergom” (presul Strigoniensis ecclesie Astrius).",
+      "sources": [
+        {
+          "id": "cronica-hungaro-polonica",
+          "locator": "Endlicher ed., p. 69"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c2"
+      ],
+      "what_differs": "Which see the envoy held: Kalocsa in Hartvic, Esztergom in the Hungarian-Polish Chronicle."
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Are Ascricus and Anastasius one man, as Hartvic says? No other source for this has been read."
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-hartvic-crown"
+    },
+    {
+      "concept": "stephen-of-hungary"
+    },
+    {
+      "concept": "hartvic"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

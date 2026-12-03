@@ -1,0 +1,88 @@
+{
+  "id": "csaba",
+  "title": "Csaba (Chaba), son of Attila, in Kézai",
+  "kind": "person",
+  "aliases": [
+    "Csaba",
+    "Chaba"
+  ],
+  "fact_summary": "In Simon of Kéza's chronicle, a son of Attila by a Greek emperor's daughter, who lost the war of succession and fled to Greece. Kézai says the Székelys (Zaculi) still waited for his return.",
+  "claims": [
+    {
+      "id": "c1",
+      "kind": "evidence",
+      "text": "Kézai calls Chaba Ethela's son by a daughter of the Greek emperor Honorius, and says he lost a fifteen-day battle at Sicambria to Aladarius and fled with 15,000 Huns to Greece.",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 100"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c2",
+      "kind": "evidence",
+      "text": "He says the Zaculi thought Chaba had died in Greece, so people say to someone leaving: “May you come back when Chaba returns from Greece.”",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 101"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c3",
+      "kind": "evidence",
+      "text": "He names Chaba's sons Edemen and Ed: Edemen came into Pannonia with the Hungarians, with his mother's people, the Corosmini; Ed stayed in Scythia. “From this Chaba”, he adds, “the lineage of Aba is descended.”",
+      "sources": [
+        {
+          "id": "kezai-gesta",
+          "locator": "Endlicher ed., p. 101"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    }
+  ],
+  "open_questions": [
+    {
+      "text": "Does any source older than Kézai mention Csaba?"
+    }
+  ],
+  "links": [
+    {
+      "entry": "ws-kezai-huns"
+    },
+    {
+      "concept": "attila"
+    },
+    {
+      "concept": "szekelys"
+    },
+    {
+      "concept": "simon-of-keza"
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "by": "Claude",
+    "on": "2026-12-03",
+    "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
+  }
+}

@@ -778,6 +778,110 @@
         "height": 565,
         "read_on": "2026-12-03"
       }
+    },
+    {
+      "id": "illuminated-chronicle-stephen-regalia",
+      "for": [
+        "stephen-of-hungary",
+        "ws-hartvic-crown"
+      ],
+      "file": "File:Képes krónika - 41.oldal - István király uralkodói díszben.jpg",
+      "kind": "later illustration",
+      "shows": "A crowned, haloed king with a sceptre and an orb, painted inside a large initial letter at the start of a chapter. The file name calls him King Stephen in royal regalia. It is a 14th-century painter's idea, not a portrait.",
+      "shows_basis": "The Commons file name (in Hungarian) says it is page 41 of the Képes krónika (Illuminated Chronicle). On the Commons page for another painting of the same manuscript (page 125), Commons dates the manuscript to about 1360, which makes the picture some 250 to 350 years later than the people it shows. That the king is Stephen comes from the file name; the painting itself carries no name that Claude could read.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "note": "Claude looked at the picture and read its Commons file name. Its author, licence and credit line were read from Commons by the credits tool; its Commons description was not read, so what it shows rests on the picture and the file name."
+      },
+      "commons": {
+        "page": "https://commons.wikimedia.org/wiki/File:K%C3%A9pes_kr%C3%B3nika_-_41.oldal_-_Istv%C3%A1n_kir%C3%A1ly_uralkod%C3%B3i_d%C3%ADszben.jpg",
+        "author": "Márk Kálti",
+        "credit": "Self-photographed",
+        "licence": "Public domain",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/K%C3%A9pes_kr%C3%B3nika_-_41.oldal_-_Istv%C3%A1n_kir%C3%A1ly_uralkod%C3%B3i_d%C3%ADszben.jpg/960px-K%C3%A9pes_kr%C3%B3nika_-_41.oldal_-_Istv%C3%A1n_kir%C3%A1ly_uralkod%C3%B3i_d%C3%ADszben.jpg",
+        "width": 800,
+        "height": 983,
+        "read_on": "2026-12-03"
+      }
+    },
+    {
+      "id": "illuminated-chronicle-coloman-crowned",
+      "for": [
+        "king-coloman",
+        "ws-coloman-albricus"
+      ],
+      "file": "File:Képes krónika - 101.oldal - Kálmánt királlyá koronázzák.jpg",
+      "kind": "later illustration",
+      "shows": "A bishop in a mitre places a crown on the head of a bearded man, with clergy and laymen around them, inside the initial C. Below, the text begins “Colomanus itaque filius regis” (Coloman, then, son of King…).",
+      "shows_basis": "The Commons file name (in Hungarian) says it is page 101 of the Képes krónika (Illuminated Chronicle). On the Commons page for another painting of the same manuscript (page 125), Commons dates the manuscript to about 1360, which makes the picture some 250 to 350 years later than the people it shows, and that Coloman is being crowned king. Claude read “Colomanus” in the text below the picture.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "note": "Claude looked at the picture and read its Commons file name. Its author, licence and credit line were read from Commons by the credits tool; its Commons description was not read, so what it shows rests on the picture and the file name."
+      },
+      "commons": {
+        "page": "https://commons.wikimedia.org/wiki/File:K%C3%A9pes_kr%C3%B3nika_-_101.oldal_-_K%C3%A1lm%C3%A1nt_kir%C3%A1lly%C3%A1_koron%C3%A1zz%C3%A1k.jpg",
+        "author": "Márk Kálti",
+        "credit": "Self-photographed",
+        "licence": "Public domain",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/K%C3%A9pes_kr%C3%B3nika_-_101.oldal_-_K%C3%A1lm%C3%A1nt_kir%C3%A1lly%C3%A1_koron%C3%A1zz%C3%A1k.jpg/960px-K%C3%A9pes_kr%C3%B3nika_-_101.oldal_-_K%C3%A1lm%C3%A1nt_kir%C3%A1lly%C3%A1_koron%C3%A1zz%C3%A1k.jpg",
+        "width": 800,
+        "height": 828,
+        "read_on": "2026-12-03"
+      }
+    },
+    {
+      "id": "illuminated-chronicle-almos-blinded",
+      "for": [
+        "king-coloman",
+        "ws-pozsony-annals"
+      ],
+      "file": "File:Képes krónika - 106.oldal - Álmos herceg és kisfia, Béla megvakítása.jpg",
+      "kind": "later illustration",
+      "shows": "Soldiers hold down a man on the ground while another blinds him, and a kneeling soldier bends over a small child; a seated bearded figure watches on the left. The red heading reads “Dux Almus et filius eius exoculantur” (Duke Almus and his son are blinded). The Pozsony annals record the same event in one line.",
+      "shows_basis": "The Commons file name (in Hungarian) says it is page 106 of the Képes krónika (Illuminated Chronicle). On the Commons page for another painting of the same manuscript (page 125), Commons dates the manuscript to about 1360, which makes the picture some 250 to 350 years later than the people it shows, showing the blinding of Duke Álmos and his little son Béla. Claude read the red Latin heading in the picture. Who the seated figure is, the picture does not say.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "note": "Claude looked at the picture and read its Commons file name. Its author, licence and credit line were read from Commons by the credits tool; its Commons description was not read, so what it shows rests on the picture and the file name."
+      },
+      "commons": {
+        "page": "https://commons.wikimedia.org/wiki/File:K%C3%A9pes_kr%C3%B3nika_-_106.oldal_-_%C3%81lmos_herceg_%C3%A9s_kisfia,_B%C3%A9la_megvak%C3%ADt%C3%A1sa.jpg",
+        "author": "Márk Kálti",
+        "credit": "Self-photographed",
+        "licence": "Public domain",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/K%C3%A9pes_kr%C3%B3nika_-_106.oldal_-_%C3%81lmos_herceg_%C3%A9s_kisfia%2C_B%C3%A9la_megvak%C3%ADt%C3%A1sa.jpg/960px-K%C3%A9pes_kr%C3%B3nika_-_106.oldal_-_%C3%81lmos_herceg_%C3%A9s_kisfia%2C_B%C3%A9la_megvak%C3%ADt%C3%A1sa.jpg",
+        "width": 800,
+        "height": 778,
+        "read_on": "2026-12-03"
+      }
+    },
+    {
+      "id": "illuminated-chronicle-ladislaus",
+      "for": [
+        "ladislaus-i",
+        "ws-ladislaus-szabolcs"
+      ],
+      "file": "File:Képes krónika - 93.oldal - Szent László, a lovagkirály.jpg",
+      "kind": "later illustration",
+      "shows": "A crowned, haloed king in armour with a banner, an orb and a sword, painted inside a large initial at the start of a chapter. The file name calls him Saint Ladislaus, the knight king. It is a 14th-century painter's idea, not a portrait.",
+      "shows_basis": "The Commons file name (in Hungarian) says it is page 93 of the Képes krónika (Illuminated Chronicle). On the Commons page for another painting of the same manuscript (page 125), Commons dates the manuscript to about 1360, which makes the picture some 250 to 350 years later than the people it shows. That the king is Ladislaus comes from the file name; Claude could not read his name in the picture.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03",
+        "note": "Claude looked at the picture and read its Commons file name. Its author, licence and credit line were read from Commons by the credits tool; its Commons description was not read, so what it shows rests on the picture and the file name."
+      },
+      "commons": {
+        "page": "https://commons.wikimedia.org/wiki/File:K%C3%A9pes_kr%C3%B3nika_-_93.oldal_-_Szent_L%C3%A1szl%C3%B3,_a_lovagkir%C3%A1ly.jpg",
+        "author": "Márk Kálti",
+        "credit": "Self-photographed",
+        "licence": "Public domain",
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/K%C3%A9pes_kr%C3%B3nika_-_93.oldal_-_Szent_L%C3%A1szl%C3%B3%2C_a_lovagkir%C3%A1ly.jpg/960px-K%C3%A9pes_kr%C3%B3nika_-_93.oldal_-_Szent_L%C3%A1szl%C3%B3%2C_a_lovagkir%C3%A1ly.jpg",
+        "width": 800,
+        "height": 843,
+        "read_on": "2026-12-03"
+      }
     }
   ]
 }

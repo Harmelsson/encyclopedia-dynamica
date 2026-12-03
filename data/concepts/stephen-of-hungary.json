@@ -1,13 +1,13 @@
 {
   "id": "stephen-of-hungary",
-  "title": "Stephen (Waic), king of the Hungarians",
+  "title": "Stephen (Waic), first king of the Hungarians",
   "kind": "person",
   "aliases": [
     "King Stephen",
     "Stephen I",
     "Waic"
   ],
-  "fact_summary": "The ruler whom Thietmar of Merseburg calls Waic and says received a crown and blessing. The sources read so far give neither the year nor the place.",
+  "fact_summary": "The first crowned king of the Hungarians. The Pozsony annals date his crowning to the year 1000 and, in Claude's pairing of their columns, his death to 1038. Hungarian Lives say the pope sent his crown; Thietmar credits the emperor.",
   "claims": [
     {
       "id": "c1",
@@ -59,14 +59,103 @@
         "by": "Claude",
         "on": "2026-11-13"
       }
+    },
+    {
+      "id": "c4",
+      "kind": "evidence",
+      "text": "The Pozsony annals: “In the thousandth year, Stephen was crowned king of the Hungarians.”",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c5",
+      "kind": "evidence",
+      "text": "The same annals, in a note Claude pairs with 1038, say “King Stephen died, and Peter was raised to be king”.",
+      "sources": [
+        {
+          "id": "chronicon-posoniense",
+          "locator": "Endlicher ed., p. 55"
+        }
+      ],
+      "certainty": "reasonably supported",
+      "certainty_reason": "The years and events are printed in separate columns in the scan; the pairing is Claude's.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c6",
+      "kind": "evidence",
+      "text": "Hartvic's Life, written for King Coloman, says Stephen sent Bishop Ascricus to Rome “in the fourth year after his father's death”, and that the pope gave him the crown prepared for the Polish duke, with a cross to be carried before him.",
+      "sources": [
+        {
+          "id": "hartvic-vita",
+          "locator": "Endlicher ed., p. 172–173"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c7",
+      "kind": "evidence",
+      "text": "The Hungarian-Polish Chronicle says Géza died in 997, and that a Bishop Adalbert had baptised the infant and named him Stephen.",
+      "sources": [
+        {
+          "id": "cronica-hungaro-polonica",
+          "locator": "Endlicher ed., p. 67"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
+    },
+    {
+      "id": "c8",
+      "kind": "evidence",
+      "text": "Laws in his name order a church for every ten villages and punish Sunday work and witchcraft, and a book of advice in his name tells his son that “a kingdom of one language and one custom is weak and fragile”.",
+      "sources": [
+        {
+          "id": "stephen-decrees",
+          "locator": "Endlicher ed., p. 313–320"
+        },
+        {
+          "id": "stephen-admonitions",
+          "locator": "Endlicher ed., p. 306"
+        }
+      ],
+      "certainty": "well established",
+      "certainty_reason": "This records what the source says, read in Latin in the scanned edition linked under Sources; the English is Claude's own rendering.",
+      "checked": {
+        "by": "Claude",
+        "on": "2026-12-03"
+      }
     }
   ],
   "open_questions": [
     {
-      "text": "When and where was he crowned, and by whose authority? No source giving the date has been read yet."
+      "text": "Where was he crowned? None of the sources read names the place."
     },
     {
-      "text": "What do the Hungarian lives of Stephen say, and when were they written?"
+      "text": "Which pope sent the crown? Hartvic names none; the Hungarian-Polish Chronicle says Leo."
     }
   ],
   "links": [
@@ -74,7 +163,34 @@
       "entry": "ws-thietmar-stephen"
     },
     {
+      "entry": "ws-hartvic-crown"
+    },
+    {
+      "entry": "ws-pozsony-annals"
+    },
+    {
+      "entry": "ws-stephen-decrees"
+    },
+    {
+      "entry": "ws-stephen-admonitions"
+    },
+    {
       "concept": "thietmar-of-merseburg"
+    },
+    {
+      "concept": "hartvic"
+    },
+    {
+      "concept": "geza"
+    },
+    {
+      "concept": "gisela"
+    },
+    {
+      "concept": "emeric"
+    },
+    {
+      "concept": "astrik"
     },
     {
       "concept": "arpad-dynasty"
@@ -89,7 +205,32 @@
   "review": {
     "status": "checked",
     "by": "Claude",
-    "on": "2026-11-13",
+    "on": "2026-12-03",
     "note": "Checked by Claude against open copies of every source. Marc spot-checks a sample."
-  }
+  },
+  "contradictions": [
+    {
+      "id": "x1",
+      "claims": [
+        "c1",
+        "c6"
+      ],
+      "what_differs": "Who gave him his crown: the emperor's favour, says Thietmar; the pope, warned by an angel, say Hartvic and the Hungarian-Polish Chronicle."
+    },
+    {
+      "id": "x2",
+      "claims": [
+        "c4",
+        "c7"
+      ],
+      "what_differs": "The year of his crowning. The Pozsony annals say 1000. The Hungarian-Polish Chronicle puts Géza's death in 997 and the embassy for the crown in the fourth year after, which would be about 1001. Hartvic gives no year."
+    }
+  ],
+  "change_notes": [
+    {
+      "on": "2026-12-03",
+      "by": "Claude",
+      "note": "Two earlier open questions asked when and where he was crowned, and what the Hungarian Lives say. The Pozsony annals (c4, c5), Hartvic's Life (c6) and the Hungarian-Polish Chronicle (c7) have now been read; they give the year 1000 or about 1001 but still no place, and disagree with Thietmar about who sent the crown (x1, x2). Title and summary updated."
+    }
+  ]
 }
